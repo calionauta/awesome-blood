@@ -1,0 +1,81 @@
+# Machine-readable index of the Blood ecosystem for agents and blood-pip.
+name: awesome-blood
+description: Machine-readable index of the Blood ecosystem for agents and blood-pip.
+blood_versions_tested:
+- 0.0.21
+- 0.0.22
+categories:
+- standard-library-extensions
+- graphics-and-ui
+- networking
+- agent-infrastructure
+- tools-and-package-management
+- learning-resources
+- community
+official:
+- name: blood
+  repo: https://github.com/anomalyco/blood
+  category: official
+- name: blood-lang.org
+  repo: https://blood-lang.org
+  category: learning-resources
+packages:
+- name: blood_kit
+  repo: https://github.com/monikalnbo/blood-kit
+  category: standard-library-extensions
+  modules:
+  - math
+  - string
+  - collections
+  - json
+  - time
+  - random
+  - log
+  - crypto
+  - schema
+  - test
+  - eval
+  - trace
+  version: 0.1.0
+  tests: 92
+  install: blood pkg add github:monikalnbo/blood-kit@v0.1.0
+- name: blood_graphics
+  repo: https://github.com/monikalnbo/blood-graphics
+  category: graphics-and-ui
+  modules:
+  - render
+  - model
+  - ui
+  version: 0.1.0
+  tests: 17
+  install: blood pkg add github:monikalnbo/blood-graphics@v0.1.0
+- name: blood_net
+  repo: https://github.com/monikalnbo/blood-net
+  category: networking
+  modules:
+  - http
+  - mcp
+  - llm
+  version: 0.1.0
+  tests: 22
+  install: blood pkg add github:monikalnbo/blood-net@v0.1.0
+- name: blood_agent
+  repo: https://github.com/monikalnbo/blood-agent
+  category: agent-infrastructure
+  modules:
+  - agent
+  - tools
+  - memory
+  - rag
+  - workflow
+  version: 0.1.0
+  tests: 38
+  install: blood pkg add github:monikalnbo/blood-agent@v0.1.0
+- name: blood-pip
+  repo: https://github.com/monikalnbo/blood-pip
+  category: tools-and-package-management
+  modules:
+  - package-manager
+  version: 0.1.0
+  tests: null
+  install: python3 blood_pip.py install blood_kit --target my-app

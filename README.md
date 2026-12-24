@@ -8,7 +8,7 @@ libraries, tools and learning resources for the language AI agents write.
 Blood code is mostly AI-generated with little human review, so this list
 favours packages that an agent can pick up and use correctly on the first
 try: predictable APIs, machine-readable docs, and tests that actually run.
-A machine-readable version of this index lives in [`index.json`](index.json)
+A machine-readable version of this index lives in [`index.yaml`](index.yaml)
 for agents and for [blood-pip](https://github.com/monikalnbo/blood-pip).
 
 > Blood is pre-alpha (0.0.22 at the time of writing). APIs may change;
@@ -104,7 +104,7 @@ for agents and for [blood-pip](https://github.com/monikalnbo/blood-pip).
 No community entries yet — this section is where yours goes. If you have
 built a Blood package, tool or resource, open a PR (see
 [Contributing](#contributing)). Entries are mirrored into
-[`index.json`](index.json) so agents and blood-pip can consume them.
+[`index.yaml`](index.yaml) so agents and blood-pip can consume them.
 
 ## Early launch incentive
 
@@ -134,7 +134,7 @@ Additions and corrections are welcome via pull request.
   `README.zh-CN.md`, in the same format as existing entries:
   name (link), CI badge if any, one-to-three sentence description,
   test count, tested Blood versions, install command.
-- Add the same entry to `index.json` (name, repo, category, modules,
+- Add the same entry to `index.yaml` (name, repo, category, modules,
   version) — CI validates the JSON and link formats.
 - Alphabetical order within a category.
 

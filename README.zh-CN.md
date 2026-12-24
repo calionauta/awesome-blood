@@ -7,7 +7,7 @@ Agent 写代码的语言收录库、工具与学习资源。
 
 Blood 代码基本由 AI 生成、很少有人类审核，所以本清单偏好 Agent 能
 一次用对的包：API 可预测、文档机器可读、测试真的能跑。机器可读
-版本见 [`index.json`](index.json)，供 Agent 和
+版本见 [`index.yaml`](index.yaml)，供 Agent 和
 [blood-pip](https://github.com/monikalnbo/blood-pip) 消费。
 
 > Blood 仍是 pre-alpha（撰写时 0.0.22）。API 可能变化；下面每条
@@ -99,7 +99,7 @@ Blood 代码基本由 AI 生成、很少有人类审核，所以本清单偏好 
 
 暂无社区条目——这一节就是留给你的。做了 Blood 包、工具或资源，
 欢迎提 PR（见[参与贡献](#参与贡献)）。条目会同步进
-[`index.json`](index.json)，供 Agent 和 blood-pip 消费。
+[`index.yaml`](index.yaml)，供 Agent 和 blood-pip 消费。
 
 ## 前期启动激励
 
@@ -125,7 +125,7 @@ PR/issue 里公开支付信息。
 - 在 `README.md` 和 `README.zh-CN.md` 的对应分类下按现有格式添加：
   名称（链接）、CI 徽章（如有）、一到三句描述、测试数、实测
   Blood 版本、安装命令。
-- 同步把条目加进 `index.json`（包名/仓库/分类/模块/版本）——
+- 同步把条目加进 `index.yaml`（包名/仓库/分类/模块/版本）——
   CI 会校验 JSON 合法性与链接格式。
 - 分类内按字母序排列。
 

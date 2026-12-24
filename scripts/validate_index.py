@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Validate index.json: schema, categories, repo URL format, README sync."""
-import json
+"""Validate index.yaml: schema, categories, repo URL format, README sync."""
 import re
 import sys
 from pathlib import Path
+
+import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 URL_RE = re.compile(r"^https://[^\s)]+$")
@@ -13,9 +14,9 @@ GITHUB_RE = re.compile(r"^https://github\.com/[\w.-]+/[\w.-]+$")
 def main() -> int:
     errors = []
     try:
-        index = json.loads((ROOT / "index.json").read_text(encoding="utf-8"))
+        index = yaml.safe_load((ROOT / "index.yaml").read_text(encoding="utf-8"))
     except Exception as e:
-        print(f"index.json is not valid JSON: {e}")
+        print(f"index.yaml is not valid YAML: {e}")
         return 1
 
     categories = set(index.get("categories", []))
