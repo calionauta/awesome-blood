@@ -1,0 +1,28 @@
+name: Sync ecosystem index
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch new Blood projects from registry, topics and lists
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          pip install pyyaml
+          python3 scripts/sync_index.py
+          python3 scripts/validate_index.py
+      - name: Commit if changed
+        run: |
+          git config user.name "awesome-blood-sync"
+          git config user.email "sync@users.noreply.github.com"
+          git add index.yaml README.md README.zh-CN.md
+          git diff --cached --quiet || git commit -m "Daily ecosystem sync" && git push

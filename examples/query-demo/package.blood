@@ -1,0 +1,5 @@
+Package {
+    name: "query_demo"
+    version: "0.1.0"
+    entry: "query_demo.main"
+}

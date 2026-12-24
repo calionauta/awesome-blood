@@ -26,6 +26,21 @@ Ucok23, AkashPriyadarshii), official issues
 Deduplicated by repository; each entry in `index.yaml` records its
 sources.
 
+## Fast by design
+
+Blood is a high-performance language; this index keeps up. A daily
+automated sync ([`scripts/sync_index.py`](scripts/sync_index.py), run by
+GitHub Actions) re-scans the blood.supply registry, GitHub topics and
+every community awesome list, so new projects land here within a day of
+appearing anywhere — faster and wider than any single list. Query the
+whole index locally in well under a second:
+
+    python3 scripts/query.py discord
+    python3 scripts/query.py --category networking --author monikalnbo
+
+Agents can consume [`index.yaml`](index.yaml) directly; a Blood-native
+lookup example lives in [`examples/query-demo`](examples/query-demo).
+
 ## Official resources
 
 - [anomalyco/blood](https://github.com/anomalyco/blood) — The Blood language: compiler, standard library, first-party packages.

@@ -23,6 +23,20 @@ AkashPriyadarshii）、官方 issue
 [blood-lang.org](https://blood-lang.org)，以及网络搜索到的文章。
 按仓库去重，每条在 `index.yaml` 里标注来源。
 
+## 以快取胜
+
+Blood 是高性能语言，这个索引跟得上。每日自动同步
+（[`scripts/sync_index.py`](scripts/sync_index.py)，GitHub Actions
+运行）重扫 blood.supply 注册表、GitHub topic 和所有社区 awesome
+清单，新项目在任何地方出现后一天内就会收录进来——比任何单一清单都
+更快更全。本地查询全索引不到一秒：
+
+    python3 scripts/query.py discord
+    python3 scripts/query.py --category networking --author monikalnbo
+
+Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
+[`examples/query-demo`](examples/query-demo)。
+
 ## 官方资源
 
 - [anomalyco/blood](https://github.com/anomalyco/blood) — Blood 语言本体：编译器、标准库、官方包。

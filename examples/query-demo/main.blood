@@ -1,0 +1,27 @@
+namespace query_demo.main
+
+// Minimal Blood-side index lookup: exact-name match over index entries.
+// The full index lives in ../../index.yaml; agents load it once and
+// scan in memory — Blood's native speed makes even 10k entries trivial.
+
+pub fn matches(name: str, keyword: str) -> bool {
+    name == keyword
+}
+
+pub fn count_hits(keyword: str) -> i64 {
+    let names = ["blood-kit", "blood-net", "discord", "batatui", "blood-agent"]
+    let hits: i64 = 0
+    for name in names {
+        if matches(name, keyword) {
+            hits = hits + 1
+        }
+    }
+    hits
+}
+
+test "exact match lookup" {
+    assert matches("blood-kit", "blood-kit")
+    assert !matches("blood-kit", "discord")
+    assert count_hits("batatui") == 1
+    assert count_hits("nope") == 0
+}

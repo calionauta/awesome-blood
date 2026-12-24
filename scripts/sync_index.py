@@ -1,0 +1,113 @@
+#!/usr/bin/env python3
+"""Incremental whole-web sync: blood.supply registry + GitHub topics +
+community awesome lists -> index.yaml + README category sections.
+Speed is the point: run daily (see .github/workflows/sync.yml) so new
+Blood projects are indexed within a day of appearing anywhere.
+Usage: GITHUB_TOKEN=... python3 scripts/sync_index.py [--dry-run]"""
+import json, os, re, sys, urllib.request, collections, datetime
+from pathlib import Path
+import yaml
+ROOT=Path(__file__).resolve().parent.parent
+UA={'User-Agent':'awesome-blood-sync/1.0'}
+CATS=[('official-packages','Official packages','官方包'),('standard-library-extensions','Standard-library extensions','标准库扩展'),
+('graphics-and-ui','Graphics and UI','图形与 UI'),('networking','Networking','网络'),
+('agent-infrastructure','Agent infrastructure','Agent 基础设施'),('data-and-databases','Data and databases','数据与数据库'),
+('tools-and-package-management','Tools and package management','工具与包管理'),('editor-support','Editor support','编辑器支持'),
+('applications','Applications','应用'),('games','Games','游戏'),('learning-resources','Learning resources','学习资源'),
+('community','Community lists and articles','社区清单与文章')]
+LISTS=['neiii/awesome-blood','ExtraBinoss/awesome-blood','hashgraph-online/awesome-blood',
+'ngmisl/awesome-blood','rbobillot/awesome-blood','Ucok23/awesome-blood','AkashPriyadarshii/awesome-blood']
+def get(url,token=False):
+    h=dict(UA)
+    if token and os.environ.get('GITHUB_TOKEN'): h['Authorization']=f"Bearer {os.environ['GITHUB_TOKEN']}"
+    return urllib.request.urlopen(urllib.request.Request(url,headers=h),timeout=60).read().decode('utf-8','ignore')
+def classify(name,desc,official=False):
+    t=(name+' '+(desc or '')).lower()
+    if official: return 'official-packages'
+    if 'awesome' in name.lower() or 'curated list' in t: return 'community'
+    for cat,keys in [('learning-resources',['learn blood','tutorial','by example','exercises']),
+      ('editor-support',['emacs','zed','vscode','editor','language server','tree-sitter']),
+      ('games',['game','fps','minesweeper','puzzle','sudoku','chess']),
+      ('agent-infrastructure',['agent','mcp','llm','gpt','rag','tokenizer','embedding','hnsw']),
+      ('data-and-databases',['database','sqlite','postgres','mongo','redis','sql','orm']),
+      ('networking',['http','websocket','discord','mqtt','tcp','tls','grpc','web framework','sdk']),
+      ('graphics-and-ui',['ui library','terminal user interface','tui','graphics','render','3d','gpu','chart','canvas','native views']),
+      ('tools-and-package-management',['package manager','installer','compiler','formatter','linter','benchmark','cli','build system']),
+      ('standard-library-extensions',['library','parser','uuid','hash','crypto','compression','regex','json','csv','algorithm'])]:
+        if any(k in t for k in keys): return cat
+    return 'applications'
+def fetch_new(existing,existing_repos):
+    found={}
+    def add(name,repo,author,desc,source,verified,official=False,stars=None,install=None):
+        key=(name.lower(),repo.lower())
+        if key in existing or key in found: return
+        if repo.lower() in existing_repos and not official: return
+        if repo in ('https://github.com/anomalyco/blood','https://github.com/monikalnbo/awesome-blood') and not official: return
+        e={'name':name,'repo':repo,'author':author,'category':classify(name,desc,official),
+           'description':re.sub(r'\s*·\s*`[\d,]+ LOC`.*$','',re.sub(r'^\(\)\s*—\s*','',desc or '')).replace('|','/')[:220],
+           'sources':[source]}
+        if stars: e['stars']=stars
+        if official: e['official']=True
+        if author=='monikalnbo': e['maintainer']=True
+        if install: e['install']=install
+        if not verified: e['verified']=False
+        found[key]=e
+    try:
+        reg=json.loads(get('https://blood.supply/api/registry'))
+        for p in reg['packages']:
+            add(p['name'],f"https://github.com/{p['owner']}/{p['repo']}",p['owner'],p['description'],
+                'blood.supply/registry',True,p['official'],install=p['install'])
+    except Exception as e: print('registry fetch failed:',e)
+    for topic in ['blood-lang','blood-language']:
+        for page in range(1,11):
+            try: d=json.loads(get(f'https://api.github.com/search/repositories?q=topic:{topic}&per_page=100&page={page}',True))
+            except Exception as e: print('topic fetch failed:',topic,e); break
+            for it in d.get('items',[]):
+                add(it['name'],it['html_url'],it['owner']['login'],it.get('description'),
+                    f'github-topic:{topic}',True,stars=it['stargazers_count'])
+            if len(d.get('items',[]))<100: break
+    link=re.compile(r'\[([^\]]+)\]\((https://github\.com/([\w.-]+)/([\w.-]+?)(?:[/#)]|$)[^)]*)\)[^\n]*')
+    for lst in LISTS:
+        try: text=get(f'https://raw.githubusercontent.com/{lst}/HEAD/README.md')
+        except Exception as e: print('list fetch failed:',lst,e); continue
+        for m in link.finditer(text):
+            owner,repo=m.group(3),m.group(4)
+            if repo in ('issues','pulls'): continue
+            desc=re.sub(r'\[.*?\]\(.*?\)','',m.group(0)).strip(' -—:|')
+            add(repo,f'https://github.com/{owner}/{repo}',owner,desc,f'awesome-list:{lst}',False)
+    return list(found.values())
+def render(entries,lang):
+    counts=collections.Counter(e['category'] for e in entries); out=[]
+    for slug,en,zh in CATS:
+        out.append(f"\n## {en if lang=='en' else zh} ({counts[slug]})\n")
+        for e in entries:
+            if e['category']!=slug: continue
+            star=f" ★{e['stars']}" if e.get('stars') else ''
+            mark=" *(maintainer's package)*" if e.get('maintainer') else ''
+            unv=' *(unverified)*' if e.get('verified') is False else ''
+            desc=f" — {e['description']}" if e.get('description') else ''
+            out.append(f"- [{e['name']}]({e['repo']}){star} by @{e['author']}{desc}{mark}{unv}")
+    return '\n'.join(out)
+def main():
+    dry='--dry-run' in sys.argv
+    index=yaml.safe_load((ROOT/'index.yaml').read_text(encoding='utf-8'))
+    existing={(e['name'].lower(),e['repo'].lower()) for e in index['packages']}
+    new=fetch_new(existing,{e['repo'].lower() for e in index['packages']})
+    print(f"{len(new)} new entries")
+    for e in new[:20]: print(' +',e['repo'])
+    if dry or not new: return
+    entries=index['packages']+new
+    order={c[0]:i for i,c in enumerate(CATS)}
+    entries.sort(key=lambda x:(order[x['category']],-(x.get('stars') or 0),x['name'].lower()))
+    index['packages']=entries; index['total_entries']=len(entries)
+    index['updated']=datetime.date.today().isoformat()
+    (ROOT/'index.yaml').write_text('# Machine-readable index of the whole Blood ecosystem for agents and blood-pip.\n'+yaml.safe_dump(index,allow_unicode=True,sort_keys=False,width=100),encoding='utf-8')
+    for fname,lang,start,end in [('README.md','en','## Official packages','## Early launch incentive'),
+                                  ('README.zh-CN.md','zh','## 官方包','## 前期启动激励')]:
+        text=(ROOT/fname).read_text(encoding='utf-8')
+        text=re.sub(r'\*\*\d+ (entries|条)\*\*',f"**{len(entries)} {'entries' if lang=='en' else '条'}**",text)
+        i=text.index(start); j=text.index(end)
+        text=text[:i]+render(entries,lang).strip()+'\n\n'+text[j:]
+        (ROOT/fname).write_text(text,encoding='utf-8')
+    print(f"index now {len(entries)} entries")
+if __name__=='__main__': main()
