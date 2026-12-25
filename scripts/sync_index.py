@@ -85,8 +85,9 @@ def render(entries,lang):
             star=f" ★{e['stars']}" if e.get('stars') else ''
             mark=" *(maintainer's package)*" if e.get('maintainer') else ''
             unv=' *(unverified)*' if e.get('verified') is False else ''
+            bv=f" — Blood {' / '.join(e['blood_versions'])}" if e.get('blood_versions') else ''
             desc=f" — {e['description']}" if e.get('description') else ''
-            out.append(f"- [{e['name']}]({e['repo']}){star} by @{e['author']}{desc}{mark}{unv}")
+            out.append(f"- [{e['name']}]({e['repo']}){star} by @{e['author']}{desc}{mark}{unv}{bv}")
     return '\n'.join(out)
 def main():
     dry='--dry-run' in sys.argv

@@ -1956,6 +1956,9 @@ packages:
   description: 'Software graphics for Blood: render/model/ui by module, headless PPM/OBJ export. APACHENC-1.0
     source-available'
   maintainer: true
+  blood_versions:
+  - 0.0.21
+  - 0.0.22
   verified: true
   sources:
   - github-topic:blood-lang
@@ -3913,6 +3916,9 @@ packages:
   description: 'Agent application layer for Blood: agent/tools/memory/rag/workflow by module. APACHENC-1.0
     source-available'
   maintainer: true
+  blood_versions:
+  - 0.0.21
+  - 0.0.22
   verified: true
   sources:
   - github-topic:blood-lang
@@ -3987,6 +3993,9 @@ packages:
   description: 'General-purpose library for Blood (agent-written language): math/string/collections/json/time/random/log/crypto/schema/test/eval/trace
     by module. APACHENC-1.0 source-available'
   maintainer: true
+  blood_versions:
+  - 0.0.21
+  - 0.0.22
   verified: true
   sources:
   - github-topic:blood-lang
@@ -4077,6 +4086,9 @@ packages:
   category: agent-infrastructure
   description: 'Networking for Blood: http/mcp/llm protocol layers by module. APACHENC-1.0 source-available'
   maintainer: true
+  blood_versions:
+  - 0.0.21
+  - 0.0.22
   verified: true
   sources:
   - github-topic:blood-lang
@@ -5827,6 +5839,9 @@ packages:
   description: 'pip-shaped package manager for Blood ecosystem packages: local index, vendored install,
     workspace wiring. APACHENC-1.0 source-available'
   maintainer: true
+  blood_versions:
+  - 0.0.21
+  - 0.0.22
   verified: true
   sources:
   - github-topic:blood-lang
