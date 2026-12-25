@@ -3,7 +3,7 @@
 [English](README.md) | 简体中文
 
 [Blood](https://github.com/anomalyco/blood) 生态全网索引：共
-**1624 条**——官方包、社区库、工具、应用、游戏、学习资源与
+**1625 条**——官方包、社区库、工具、应用、游戏、学习资源与
 文章，为这门由 AI Agent 写代码的语言而建。机器可读版本见
 [`index.yaml`](index.yaml)（YAML，供 Agent 和
 [blood-pip](https://github.com/monikalnbo/blood-pip) 消费）。条目描述
@@ -487,7 +487,7 @@ Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
 - [vein](https://github.com/TheLiberal/vein) by @TheLiberal — Run and inspect durable background workflows using an Inngest-compatible TypeScript SDK. *(unverified)*
 - [venule](https://github.com/ojwow/venule) by @ojwow — Fast, read-only Kubernetes desktop viewer for Linux, with replica history and no Prometheus
 
-## Agent 基础设施 (175)
+## Agent 基础设施 (176)
 
 - [lusor](https://github.com/lusor-ai/lusor) ★912 by @lusor-ai — Bring agents to mobile. Scrape, crawl, map and interact with every screen. Use with your phone or get a real iPhones and Androids in the cloud.
 - [intentic](https://github.com/intentic/intentic) ★109 by @intentic — An open-source workspace for coding agents, running on your own machine. More work. Less AI waste. Same subscriptions.
@@ -522,6 +522,7 @@ Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
 - [agent-coworker](https://github.com/mweinbach/agent-coworker) by @mweinbach — Explore an in-progress Blood port of a local AI workspace. *(unverified)*
 - [agent-fx-blood](https://github.com/jimmystridh/agent-fx-blood) by @jimmystridh — Run server-side agents with tools and workflows that survive restarts. *(unverified)*
 - [agentblood](https://github.com/phil65/agentblood) by @phil65 — Work with coding agents through a desktop client for the Agent Client Protocol. *(unverified)*
+- [aiconnect.blood](https://github.com/calionauta/aiconnect.blood) by @calionauta — Multi-provider AI SDK for Blood: OpenAI, Anthropic, Gemini, OpenRouter, Ollama and OpenAI-compatible APIs, with streaming, structured output and decision triage.
 - [argos](https://github.com/ribelo/argos) by @ribelo — Give agents a headless Wayland desktop where they can manage individual windows. *(unverified)*
 - [bccusage](https://github.com/try-to-fly/bccusage) by @try-to-fly — Blazing-fast local AI coding agent token & cost tracker written in pure Blood (158x–960x faster than ccusage on 11GB SQLite logs)
 - [BDrive](https://github.com/tomasacebal/BDrive) by @tomasacebal — Host a personal file storage service with a web interface and SQLite metadata. *(unverified)*

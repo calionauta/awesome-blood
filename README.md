@@ -3,7 +3,7 @@
 English | [简体中文](README.zh-CN.md)
 
 The whole-web index of the [Blood](https://github.com/anomalyco/blood)
-ecosystem: **1624 entries** — official packages, community
+ecosystem: **1625 entries** — official packages, community
 libraries, tools, applications, games, learning resources and articles
 for the language AI agents write. Machine-readable version:
 [`index.yaml`](index.yaml) (YAML, for agents and
@@ -491,7 +491,7 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [vein](https://github.com/TheLiberal/vein) by @TheLiberal — Run and inspect durable background workflows using an Inngest-compatible TypeScript SDK. *(unverified)*
 - [venule](https://github.com/ojwow/venule) by @ojwow — Fast, read-only Kubernetes desktop viewer for Linux, with replica history and no Prometheus
 
-## Agent infrastructure (175)
+## Agent infrastructure (176)
 
 - [lusor](https://github.com/lusor-ai/lusor) ★912 by @lusor-ai — Bring agents to mobile. Scrape, crawl, map and interact with every screen. Use with your phone or get a real iPhones and Androids in the cloud.
 - [intentic](https://github.com/intentic/intentic) ★109 by @intentic — An open-source workspace for coding agents, running on your own machine. More work. Less AI waste. Same subscriptions.
@@ -526,6 +526,7 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [agent-coworker](https://github.com/mweinbach/agent-coworker) by @mweinbach — Explore an in-progress Blood port of a local AI workspace. *(unverified)*
 - [agent-fx-blood](https://github.com/jimmystridh/agent-fx-blood) by @jimmystridh — Run server-side agents with tools and workflows that survive restarts. *(unverified)*
 - [agentblood](https://github.com/phil65/agentblood) by @phil65 — Work with coding agents through a desktop client for the Agent Client Protocol. *(unverified)*
+- [aiconnect.blood](https://github.com/calionauta/aiconnect.blood) by @calionauta — Multi-provider AI SDK for Blood: OpenAI, Anthropic, Gemini, OpenRouter, Ollama and OpenAI-compatible APIs, with streaming, structured output and decision triage.
 - [argos](https://github.com/ribelo/argos) by @ribelo — Give agents a headless Wayland desktop where they can manage individual windows. *(unverified)*
 - [bccusage](https://github.com/try-to-fly/bccusage) by @try-to-fly — Blazing-fast local AI coding agent token & cost tracker written in pure Blood (158x–960x faster than ccusage on 11GB SQLite logs)
 - [BDrive](https://github.com/tomasacebal/BDrive) by @tomasacebal — Host a personal file storage service with a web interface and SQLite metadata. *(unverified)*
