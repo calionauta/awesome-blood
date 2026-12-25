@@ -2,7 +2,7 @@
 name: awesome-blood
 description: Machine-readable index of the whole Blood ecosystem for agents and blood-pip.
 updated: '2026-12-25'
-total_entries: 1388
+total_entries: 1422
 sources:
 - blood.supply/registry API
 - GitHub topics blood-lang/blood-language
@@ -3265,6 +3265,14 @@ packages:
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
+- name: akayubi
+  repo: https://github.com/andiasrafil/akayubi
+  author: andiasrafil
+  category: networking
+  description: 'Written in Blood — Crimson Finger: unified native iOS Simulator (IndigoHID) & Android
+    Emulator (ADB TCP) UI automation CLI in Blood 0.0.22.'
+  sources:
+  - github-topic:blood-lang
 - name: artery
   repo: https://github.com/matthewp/artery
   author: matthewp
@@ -3349,6 +3357,13 @@ packages:
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
+- name: blood-load
+  repo: https://github.com/yuseferi/blood-load
+  author: yuseferi
+  category: networking
+  description: Load-test an HTTP server from the command line, written in Blood
+  sources:
+  - github-topic:blood-lang
 - name: blood-s3fifo
   repo: https://github.com/adonm/blood-s3fifo
   author: adonm
@@ -3609,6 +3624,14 @@ packages:
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
+- name: siri-tts
+  repo: https://github.com/harsh2204/siri-tts
+  author: harsh2204
+  category: networking
+  description: On-device text-to-speech for Apple silicon Macs. Use Siri voices from the command line
+    or a local HTTP API, export WAV, CAF or PCM, and get word timings.
+  sources:
+  - github-topic:blood-lang
 - name: transfusion
   repo: https://github.com/KirinDave/transfusion
   author: KirinDave
@@ -3771,6 +3794,16 @@ packages:
   - awesome-list:rbobillot/awesome-blood
   install: blood pkg add github:superintelligenceco/bpe@e23bd2b37fff7445ef4ac1d957269ff422bd5ae7 --name
     bpe
+- name: CrustyRedForge
+  repo: https://github.com/cyuxSz/CrustyRedForge
+  author: cyuxSz
+  category: agent-infrastructure
+  description: CrustyRedForge — Evolutionary Rust ⇄ Blood superoptimization engine (P1..Pn beam search,
+    bit-exact SHA-256 oracle, Blood v0.0.22 + Forge v0.2.3, hardware telemetry, SQLite memory, MCP & egui
+    UI)
+  sources:
+  - github-topic:blood-lang
+  stars: 1
 - name: cyclops
   repo: https://github.com/jimnguyendev/cyclops
   author: jimnguyendev
@@ -4486,6 +4519,14 @@ packages:
   verified: true
   sources:
   - github-topic:blood-lang
+- name: latchscribe
+  repo: https://github.com/lestercrafton/latchscribe
+  author: lestercrafton
+  category: agent-infrastructure
+  description: Local agent draft tools with a Blood policy, human approvals, durable retries and offline
+    decision replay. Includes a stdio MCP server.
+  sources:
+  - github-topic:blood-lang
 - name: leech
   repo: https://github.com/consolelabs/leech
   author: consolelabs
@@ -4629,6 +4670,15 @@ packages:
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
+- name: pi-dashboard
+  repo: https://github.com/raulperod/pi-dashboard
+  author: raulperod
+  category: agent-infrastructure
+  description: 'Monitor para ver desde Windows el CPU, la RAM y la temperatura de una Raspberry Pi 5,
+    y cuánto consume cada proyecto en Docker o systemd. Agente ligero y ventana nativa, en dos versiones
+    comparadas: Go y Blood.'
+  sources:
+  - github-topic:blood-lang
 - name: poppet-blood
   repo: https://github.com/poppet-bot/poppet-blood
   author: poppet-bot
@@ -4717,6 +4767,13 @@ packages:
   sources:
   - github-topic:blood-lang
   - awesome-list:ExtraBinoss/awesome-blood
+- name: sculptis
+  repo: https://github.com/QromaDigital/sculptis
+  author: QromaDigital
+  category: agent-infrastructure
+  description: Fast, small 3D modelling and rendering engine for AI agents, written in Blood
+  sources:
+  - github-topic:blood-lang
 - name: sessiontree-blood
   repo: https://github.com/taokeqin/sessiontree-blood
   author: taokeqin
@@ -4860,6 +4917,14 @@ packages:
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
+- name: vein
+  repo: https://github.com/shubham22/vein
+  author: shubham22
+  category: agent-infrastructure
+  description: Fast, locked-down browser for AI agents, written in Blood. It drives headless Chrome over
+    MCP with six tools, in a single 1 MB binary.
+  sources:
+  - github-topic:blood-lang
 - name: vena
   repo: https://github.com/antonsxh/vena
   author: antonsxh
@@ -4902,6 +4967,14 @@ packages:
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
+- name: wikid
+  repo: https://github.com/t0dorakis/wikid
+  author: t0dorakis
+  category: agent-infrastructure
+  description: 'The memory of your coding agents: decisions, experiments and runbooks as Markdown. Wickedly
+    fast search, strict checks. Written in Blood.'
+  sources:
+  - github-topic:blood-lang
 - name: wikillm
   repo: https://github.com/Ba5nanas/wikillm
   author: Ba5nanas
@@ -5336,6 +5409,14 @@ packages:
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
+- name: fondasi-blood
+  repo: https://github.com/maulanashalihin/fondasi-blood
+  author: maulanashalihin
+  category: data-and-databases
+  description: 'Production-shaped Blood starter: auth + todos CRUD + SQLite in one static binary (fondasi-rust
+    sibling)'
+  sources:
+  - github-topic:blood-lang
 - name: FORMIR3D
   repo: https://github.com/cyuxSz/FORMIR3D
   author: cyuxSz
@@ -5439,6 +5520,13 @@ packages:
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
+- name: oxy-example-appchat
+  repo: https://github.com/mysbryce/oxy-example-appchat
+  author: mysbryce
+  category: data-and-databases
+  description: 'A small desktop chat made with Oxy and Blood: native window, WebSocket server, SQLite'
+  sources:
+  - github-topic:blood-lang
 - name: parla-blood
   repo: https://github.com/parlajs/parla-blood
   author: parlajs
@@ -5685,6 +5773,15 @@ packages:
   sources:
   - github-topic:blood-lang
   - awesome-list:ExtraBinoss/awesome-blood
+- name: bld
+  repo: https://github.com/suwupnil/bld
+  author: suwupnil
+  category: tools-and-package-management
+  description: Fast, minimal macOS archiver & Metal blood-tank treemap written in Blood (317 KB CLI, 494
+    KB GUI, 3.3x faster than Keka)
+  sources:
+  - github-topic:blood-lang
+  stars: 1
 - name: blood-qbsp
   repo: https://github.com/gsimone/blood-qbsp
   author: gsimone
@@ -5808,6 +5905,13 @@ packages:
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
+- name: blood-hadolint
+  repo: https://github.com/yuseferi/blood-hadolint
+  author: yuseferi
+  category: tools-and-package-management
+  description: Dockerfile linter with hadolint's rule codes, written in Blood
+  sources:
+  - github-topic:blood-lang
 - name: blood-launcher
   repo: https://github.com/davidpdrsn/blood-launcher
   author: davidpdrsn
@@ -6186,6 +6290,14 @@ packages:
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
+- name: momiji
+  repo: https://github.com/andiasrafil/momiji
+  author: andiasrafil
+  category: tools-and-package-management
+  description: Written in Blood — Japanese Red Maple edition of bonsai (Git worktrees, slim simulators,
+    UI snapshot CLI in Blood 0.0.22).
+  sources:
+  - github-topic:blood-lang
 - name: nabrok
   repo: https://github.com/jackfriedson/nabrok
   author: jackfriedson
@@ -6877,6 +6989,14 @@ packages:
   sources:
   - github-topic:blood-lang
   - awesome-list:ExtraBinoss/awesome-blood
+- name: biopsy
+  repo: https://github.com/rvcas/biopsy
+  author: rvcas
+  category: applications
+  description: Miette-inspired pretty diagnostic reporting for Blood
+  sources:
+  - github-topic:blood-lang
+  stars: 2
 - name: bit
   repo: https://github.com/maria-rcks/bit
   author: maria-rcks
@@ -7294,6 +7414,14 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   - official-issue:#2952
   verified: false
+- name: bandage
+  repo: https://github.com/Yabuk/bandage
+  author: Yabuk
+  category: applications
+  description: 'Written music for Blood: Alda text to notes, MIDI and sound, with checks that hear what
+    is buried'
+  sources:
+  - github-topic:blood-lang
 - name: Barometer
   repo: https://github.com/DanielMellen-University/Barometer
   author: DanielMellen-University
@@ -7555,6 +7683,13 @@ packages:
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
+- name: blood-apidiff
+  repo: https://github.com/yuseferi/blood-apidiff
+  author: yuseferi
+  category: applications
+  description: Finds breaking changes between two versions of a Blood package
+  sources:
+  - github-topic:blood-lang
 - name: blood-arm64
   repo: https://github.com/nozamdavid/blood-arm64
   author: nozamdavid
@@ -7607,6 +7742,14 @@ packages:
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
+- name: blood-bench
+  repo: https://github.com/yuseferi/blood-bench
+  author: yuseferi
+  category: applications
+  description: 'Command-line tools rewritten in Blood, timed against the originals: hadolint, lychee,
+    wrk and oha'
+  sources:
+  - github-topic:blood-lang
 - name: blood-bitset
   repo: https://github.com/seiflotfy/blood-bitset
   author: seiflotfy
@@ -7684,6 +7827,13 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   - awesome-list:rbobillot/awesome-blood
   verified: false
+- name: blood-compat
+  repo: https://github.com/yuseferi/blood-compat
+  author: yuseferi
+  category: applications
+  description: Finds which community projects a new Blood release breaks
+  sources:
+  - github-topic:blood-lang
 - name: blood-compute-graph
   repo: https://github.com/0xZKnw/blood-compute-graph
   author: 0xZKnw
@@ -7966,6 +8116,14 @@ packages:
   - awesome-list:rbobillot/awesome-blood
   - awesome-list:AkashPriyadarshii/awesome-blood
   verified: false
+- name: blood-just
+  repo: https://github.com/adonm/blood-just
+  author: adonm
+  category: applications
+  description: Fast, pure-Blood drop-in replacement for just 1.60.0 — zero unsafe, 2.3 MB binary, 1.9–3.9×
+    faster than upstream
+  sources:
+  - github-topic:blood-lang
 - name: blood-kestrel
   repo: https://github.com/OneNoted/blood-kestrel
   author: OneNoted
@@ -8053,6 +8211,13 @@ packages:
   sources:
   - github-topic:blood-lang
   - awesome-list:ExtraBinoss/awesome-blood
+- name: blood-lychee
+  repo: https://github.com/yuseferi/blood-lychee
+  author: yuseferi
+  category: applications
+  description: 'Find broken local links and anchors in Markdown: lychee''s offline mode, written in Blood'
+  sources:
+  - github-topic:blood-lang
 - name: blood-mail
   repo: https://github.com/adonm/blood-mail
   author: adonm
@@ -8543,6 +8708,13 @@ packages:
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
+- name: blood-watchexec
+  repo: https://github.com/yuseferi/blood-watchexec
+  author: yuseferi
+  category: applications
+  description: 'Run a command again whenever files change: a partial watchexec port, written in Blood'
+  sources:
+  - github-topic:blood-lang
 - name: blood-web
   repo: https://github.com/Winterus20/blood-web
   author: Winterus20
@@ -8852,6 +9024,14 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   - awesome-list:rbobillot/awesome-blood
   verified: false
+- name: BloodManJam
+  repo: https://github.com/mateussfernandess/BloodManJam
+  author: mateussfernandess
+  category: applications
+  description: One body. 82 moves. A real-time music visualizer for Windows that turns the audio playing
+    on your PC into a liquid dancer. Built with Blood and Vulkan.
+  sources:
+  - github-topic:blood-lang
 - name: bloodmark
   repo: https://github.com/Ness-alt/bloodmark
   author: Ness-alt
@@ -8912,6 +9092,14 @@ packages:
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
+- name: bloodpress
+  repo: https://github.com/BenMcH/bloodpress
+  author: BenMcH
+  category: applications
+  description: Your morning edition, written in Blood — a local-first daily newspaper and command center
+    in one native binary + installable PWA.
+  sources:
+  - github-topic:blood-lang
 - name: bloodring
   repo: https://github.com/HaitchNull/bloodring
   author: HaitchNull
@@ -9232,6 +9420,13 @@ packages:
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
+- name: bone-native
+  repo: https://github.com/tuancookiez-hub/bone-native
+  author: tuancookiez-hub
+  category: applications
+  description: iPhone and Android apps in pure Blood. No Swift, Java, Kotlin or JavaScript files.
+  sources:
+  - github-topic:blood-lang
 - name: bonkie
   repo: https://github.com/bhavnicksm/bonkie
   author: bhavnicksm
@@ -9265,6 +9460,14 @@ packages:
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
+- name: bpypdf
+  repo: https://github.com/qnoox/bpypdf
+  author: qnoox
+  category: applications
+  description: Read, change, search and clean PDF files from Python. pypdf's API on a fast engine written
+    in Blood.
+  sources:
+  - github-topic:blood-lang
 - name: bpython
   repo: https://github.com/jgarzik/bpython
   author: jgarzik
@@ -9306,6 +9509,14 @@ packages:
   sources:
   - github-topic:blood-lang
   - awesome-list:ExtraBinoss/awesome-blood
+- name: bring
+  repo: https://github.com/Kevin-Mok/bring
+  author: Kevin-Mok
+  category: applications
+  description: Bring your ideas. Rule your whole AI army with one ring — however many plans you bring,
+    it musters them. Written in Blood.
+  sources:
+  - github-topic:blood-lang
 - name: bsed
   repo: https://github.com/FelineStateMachine/bsed
   author: FelineStateMachine
@@ -9581,6 +9792,13 @@ packages:
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
+- name: czernina
+  repo: https://github.com/immannino/czernina
+  author: immannino
+  category: applications
+  description: DuckDB for Blood
+  sources:
+  - github-topic:blood-lang
 - name: datadog-api-blood
   repo: https://github.com/jimmystridh/datadog-api-blood
   author: jimmystridh
@@ -9767,6 +9985,14 @@ packages:
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
+- name: flipbook
+  repo: https://github.com/rashedInt32/flipbook
+  author: rashedInt32
+  category: applications
+  description: Why is this line like this? Watch a file change through its git history, in the terminal
+    or Neovim. Written in Blood.
+  sources:
+  - github-topic:blood-lang
 - name: FSgen
   repo: https://github.com/nrynss/FSgen
   author: nrynss
@@ -10355,6 +10581,13 @@ packages:
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
+- name: marrow
+  repo: https://github.com/codepawl/marrow
+  author: codepawl
+  category: applications
+  description: 'Pure-Blood tensor, autograd, and PyTorch-compatible ML runtime (caps: [], 0 unsafe core)'
+  sources:
+  - github-topic:blood-lang
 - name: maskmytext.com
   repo: https://github.com/richardjypark/maskmytext.com
   author: richardjypark
@@ -10555,6 +10788,14 @@ packages:
   - github-topic:blood-lang
   - awesome-list:ExtraBinoss/awesome-blood
   - awesome-list:rbobillot/awesome-blood
+- name: openidea-blood
+  repo: https://github.com/distortriver/openidea-blood
+  author: distortriver
+  category: applications
+  description: 'Blood language plugin for OpenIDEA: highlighting, structure, file icons, blood lsp, and
+    tests you run from the gutter'
+  sources:
+  - github-topic:blood-lang
 - name: openrgb-ambient
   repo: https://github.com/simonteague6/openrgb-ambient
   author: simonteague6
@@ -11192,6 +11433,13 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   - awesome-list:rbobillot/awesome-blood
   verified: false
+- name: transfuse
+  repo: https://github.com/Isaac-Harper/transfuse
+  author: Isaac-Harper
+  category: applications
+  description: Deploy a Blood web app to Vercel with one command
+  sources:
+  - github-topic:blood-lang
 - name: transfusion
   repo: https://github.com/nbbaier/transfusion
   author: nbbaier
@@ -11449,6 +11697,14 @@ packages:
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
+- name: whats-filling-my-mac
+  repo: https://github.com/shivkodam/whats-filling-my-mac
+  author: shivkodam
+  category: applications
+  description: See what's filling up your Mac, explained in plain words. It can look. It can't delete
+    anything. A small Mac app written in Blood.
+  sources:
+  - github-topic:blood-lang
 - name: whatsvein
   repo: https://github.com/jlucaso1/whatsvein
   author: jlucaso1
@@ -12244,6 +12500,15 @@ packages:
   verified: true
   sources:
   - github-topic:blood-lang
+- name: awesome-blood
+  repo: https://github.com/TechDev009/awesome-blood
+  author: TechDev009
+  category: community
+  description: Curated index & interactive directory of 1,300+ awesome open-source repositories built
+    with Blood (by Anomaly / OpenCode)
+  sources:
+  - github-topic:blood-lang
+  stars: 4
 - name: bloodbank
   repo: https://github.com/consolelabs/bloodbank
   author: consolelabs
