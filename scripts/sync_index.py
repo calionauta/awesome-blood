@@ -31,15 +31,20 @@ def classify(name,desc,official=False):
     t=(name+' '+(desc or '')).lower()
     if official: return 'official-packages'
     if 'awesome' in name.lower() or 'curated list' in t: return 'community'
+    # End-user apps first: 'editor'/'tui'/'agent' in their blurb does not
+    # make them editor support / UI libraries / agent infrastructure.
+    if any(k in t for k in ['terminal emulator','menu bar monitor','cleanup utility','photo editor',
+      'screenshot editor','markdown editor','notes app','spotify client','clipboard history','obs alternative']):
+        return 'applications'
     for cat,keys in [('learning-resources',['learn blood','tutorial','by example','exercises']),
-      ('editor-support',['emacs','zed','vscode','editor','language server','tree-sitter']),
-      ('games',['game','fps','minesweeper','puzzle','sudoku','chess']),
-      ('agent-infrastructure',['agent','mcp','llm','gpt','rag','tokenizer','embedding','hnsw']),
-      ('data-and-databases',['database','sqlite','postgres','mongo','redis','sql','orm']),
-      ('networking',['http','websocket','discord','mqtt','tcp','tls','grpc','web framework','sdk']),
-      ('graphics-and-ui',['ui library','terminal user interface','tui','graphics','render','3d','gpu','chart','canvas','native views']),
-      ('tools-and-package-management',['package manager','installer','compiler','formatter','linter','benchmark','cli','build system']),
-      ('standard-library-extensions',['library','parser','uuid','hash','crypto','compression','regex','json','csv','algorithm'])]:
+      ('editor-support',['syntax highlighting','jetbrains','neovim','highlight.js','emacs','zed','vscode','language server','tree-sitter']),
+      ('games',['game','fps','minesweeper','puzzle','chess','arcade shooter','blackjack','fantasy console','wordle']),
+      ('data-and-databases',['database','sqlite','postgres','mongo','redis','sql','orm','dataframe','clickhouse']),
+      ('networking',['http','websocket','discord','mqtt','tcp','tls','grpc','web framework','wireguard','rpc']),
+      ('tools-and-package-management',['package manager','installer','compiler','formatter','linter','benchmark','build system','build cache','test runner','code coverage','programming language','interpreter','runtime for',' ci ']),
+      ('agent-infrastructure',['agent','mcp','llm','gpt','rag','tokenizer','embedding','hnsw','ai harness']),
+      ('graphics-and-ui',['ui library','ui framework','terminal user interface','graphics','render','3d engine','gpu','canvas','native views','wayland compositor','icons','theme','font']),
+      ('standard-library-extensions',['library','parser','uuid','hash','crypto','compression','regex','json','csv','algorithm','qr code','template engine','bindings between'])]:
         if any(k in t for k in keys): return cat
     return 'applications'
 

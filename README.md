@@ -162,18 +162,20 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [yaml](https://github.com/anomalyco/blood) by @anomalyco — Load and emit documents using the YAML 1.2.2 core schema.
 - [zip](https://github.com/anomalyco/blood) by @anomalyco — Handle ZIP containers and the files stored inside them.
 
-## Standard-library extensions (57)
+## Standard-library extensions (62)
 
 - [bliggity](https://github.com/Den1zzDev/bliggity) ★13 by @Den1zzDev — Unofficial Blood fork & rewrite of ziggity — 0-subprocess Git reads via maria-rcks/bit and PR JSON via maria-rcks/bh
 - [macml-blood](https://github.com/pottekkat/macml-blood) ★4 by @pottekkat — Blood library for Apple's on-device Vision, Speech, Natural Language, Translation and Foundation Models frameworks on macOS
 - [gush](https://github.com/Grandbusta/gush) ★3 by @Grandbusta — Gush 🩸 Fast npm installs from a shared store. Drop-in npm replacement written in Blood: same package-lock.json, up to 13× faster installs.
 - [bloodvh](https://github.com/lassenordahl/bloodvh) ★2 by @lassenordahl — Bounding volume hierarchy (BVH) library for the Blood language: raycasts, mouse picking, closest points and collision detection for triangle meshes
-- [platelet](https://github.com/treyorr/platelet) ★2 by @treyorr — A fast, lightweight, streaming-first DataFrame library for Python powered by Blood.
+- [bqr](https://github.com/B-Kingston/bqr) ★2 by @B-Kingston — QR codes for Blood: terminal, SVG and PNG. Matches fast_qr.
 - [bjsonpath](https://github.com/vedantdadhich21/bjsonpath) ★1 by @vedantdadhich21 — RFC 9535 JSONPath in Blood — 753/753 compliance, 2.75× faster than Rust serde_json_path
+- [blood-pda](https://github.com/echohtp/blood-pda) ★1 by @echohtp — One import makes Solana PDAs and token addresses in @solana/web3.js many times faster. Written in Blood, runs as WebAssembly.
+- [btmpl](https://github.com/Markgatcha/btmpl) ★1 by @Markgatcha — Jinja2-compatible template engine in Blood: library, CLI, 50-case compat suite, benchmarks
 - [jsonschema-blood](https://github.com/Hebilicious/jsonschema-blood) ★1 by @Hebilicious — Pure-Blood JSON Schema Draft 2020-12 validator
 - [Redspine](https://github.com/lifk/Redspine) ★1 by @lifk — A self-hosted library of record and native Android reader that knows what you have actually read. Written in Blood; personal test project, no guarantees.
 - [telegram-bot.blood](https://github.com/distortriver/telegram-bot.blood) ★1 by @distortriver — Telegram Bot API library for the Blood language: every method and type, long polling, webhooks, file uploads and offline tests
-- [vein](https://github.com/codebam/vein) ★1 by @codebam — Native Wayland compositor library in Blood (Smithay-equivalent)
+- [transfuse](https://github.com/jzluo/transfuse) ★1 by @jzluo — Bindings between Python and Blood
 - [4ad-blood](https://github.com/tombell/4ad-blood) by @tombell — A Blood library for parsing simple dice rolling syntax, with basic modifier support.
 - [bgron](https://github.com/vzkn/bgron) by @vzkn — Flatten JSON into searchable lines and turn filtered results back into JSON. *(unverified)*
 - [bigatoken](https://github.com/bhavnicksm/bigatoken) by @bhavnicksm — Encode text into tokens with byte-level byte pair encoding. *(unverified)*
@@ -182,6 +184,7 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [blood-brotli](https://github.com/arch-fan/blood-brotli) by @arch-fan — Brotli (RFC 7932) encoder in pure Blood, also usable as a C library
 - [blood-docs](https://github.com/dbettin/blood-docs) by @dbettin — Browse an unofficial standard library reference and try Blood examples in a WebAssembly playground. *(unverified)*
 - [blood-dotenv](https://github.com/oieduardorabelo/blood-dotenv) by @oieduardorabelo — A dotenv library for Blood. Read environment variables with .env file fallback, or parse .env text directly.
+- [blood-fft](https://github.com/GuardedAirplane/blood-fft) by @GuardedAirplane — Fast Fourier transforms in Blood with reusable plans, single and double precision, multidimensional arrays and parallel batches.
 - [blood-flashcards](https://github.com/jearthman/blood-flashcards) by @jearthman — Study flashcards offline and update decks from JSON without losing review history. *(unverified)*
 - [blood-folio](https://github.com/OneNoted/blood-folio) by @OneNoted — Edit Excel, OpenDocument and CSV spreadsheets offline. *(unverified)*
 - [blood-inet](https://github.com/adonm/blood-inet) by @adonm — Pure-Blood (caps: []) IPv4 and IPv6 CIDR parsing, containment, and subnet math library
@@ -190,13 +193,15 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [blood-jsonschema](https://github.com/NusretOzates/blood-jsonschema) by @NusretOzates — Check JSON schemas and validate documents against the 2020-12 specification. *(unverified)*
 - [blood-jwt](https://github.com/jamesward/blood-jwt) by @jamesward — Experiment with signing and verifying JSON Web Tokens using rotating key sets. *(unverified)*
 - [blood-shuttle](https://github.com/OneNoted/blood-shuttle) by @OneNoted — Generate LR parsers and inspect live parse trees to diagnose grammar conflicts. *(unverified)*
+- [bloodbatch](https://github.com/Winterus20/bloodbatch) by @Winterus20 — Deterministic deduplication, chunking, worker sizing, and result expansion helpers for Blood batch pipelines
+- [bloodlibs](https://github.com/agluszak/bloodlibs) by @agluszak
 - [bloodmark](https://github.com/farhanmansurii/bloodmark) by @farhanmansurii — Lay out JSON documents for PDF export and browser previews using a shared Blood engine. *(unverified)*
 - [bloodsheet](https://github.com/santhoshkammari/bloodsheet) by @santhoshkammari — Open large CSV files and work with their rows in a Linux spreadsheet. *(unverified)*
 - [bsv](https://github.com/smrdotgg/bsv) by @smrdotgg — Process CSV and TSV data with a Blood reimplementation of xsv. *(unverified)*
 - [casket](https://github.com/anomalyco/casket) by @anomalyco — Run a build in a fresh native workspace using a library or standalone executable. *(unverified)*
+- [cn-blood](https://github.com/eduardozf/cn-blood) by @eduardozf — Merge Tailwind CSS v4 classes in Blood at compile time or runtime. Includes a CLI and a parallel batch API.
 - [geo-blood](https://github.com/zrayburn/geo-blood) by @zrayburn — Read GeoTIFF grids, apply GeoJSON masks and calculate least-cost paths. *(unverified)*
 - [inkvein](https://github.com/husseymarcos/inkvein) by @husseymarcos — Turn a CSV into a good-looking PDF report, fast. Written in Blood.
-- [key-remap](https://github.com/kevin-courbet/key-remap) by @kevin-courbet — KeyRemap is a lightweight macOS key remapper. It takes 2.05 MB on disk and uses about 14 MiB of memory at idle. Configure key remaps and modifier taps in local JSON.
 - [media-scrub](https://github.com/willbohn/media-scrub) by @willbohn — Strip metadata from media files using Blood bindings to a Rust library. *(unverified)*
 - [ml-dsa-blood](https://github.com/wavey-ai/ml-dsa-blood) by @wavey-ai — Experiment with ML-DSA digital signatures using an unaudited pre-alpha library. *(unverified)*
 - [ml-kem-blood](https://github.com/wavey-ai/ml-kem-blood) by @wavey-ai — Experiment with ML-KEM-768 key encapsulation using an unaudited pre-alpha library. *(unverified)*
@@ -222,20 +227,23 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [xxhash](https://github.com/lukeed/xxhash) by @lukeed — Hash data with XXH64, XXH3 or XXH128 in browsers and JavaScript runtimes using WebAssembly. *(unverified)*
 - [zstd](https://github.com/lukeed/zstd) by @lukeed — Use Zstandard compression in browsers and JavaScript runtimes through WebAssembly. *(unverified)*
 
-## Graphics and UI (185)
+## Graphics and UI (189)
 
 - [blood-native](https://github.com/erkamyaman/blood-native) ★141 by @erkamyaman — Write iOS and Android apps in Blood. Real native views, run with Expo.
 - [batatui](https://github.com/orhun/batatui) ★78 by @orhun — A Blood library for cooking up terminal user interfaces (rewrite of Ratatui)
 - [blood-transfusion](https://github.com/robzilla1738/blood-transfusion) ★23 by @robzilla1738 — Send files between two computers with a short code. End-to-end encrypted, no accounts. Written in Blood, with a small desktop window in Rust.
+- [vein](https://github.com/atresnjo/vein) ★10 by @atresnjo — Like React Native, but for Blood: write your app in Blood and get real UIKit and AppKit views on iPhone and Mac.
 - [bloodyframes](https://github.com/tuancookiez-hub/bloodyframes) ★7 by @tuancookiez-hub — Videos from code, written in Blood: SVG, captions, footage, sound, shaders and 3D. A rewrite of fframes for Windows and NVIDIA cards.
+- [ns-blood](https://github.com/NathanWalker/ns-blood) ★4 by @NathanWalker — Blood 🩸 with NativeScript
 - [hemocharts](https://github.com/fcaravaca/hemocharts) ★3 by @fcaravaca — Data visualization library for Blood with a zero-dependency core (35 chart types, Frame/Prim IR, spatial hit-testing, Theme/FillPattern, eased animations, SVG & WebAssembly Canvas 2D playground)
+- [image](https://github.com/lukeed/image) ★3 by @lukeed — Decode, resize and encode images in WebAssembly, for browsers and edge runtimes.
 - [jonlib](https://github.com/jonathanperis/jonlib) ★3 by @jonathanperis — Jonlib: graphics and math libraries written in Bend 2, targeting raylib 6.2 parity.
 - [Term1zz](https://github.com/Den1zzDev/Term1zz) ★3 by @Den1zzDev — Terminal environment manager and dotfile orchestrator for Linux and macOS, written in Blood with batatui.
+- [pulse](https://github.com/moKshagna-p/pulse) ★2 by @moKshagna-p — A performance-focused terminal UI framework built in Blood, with incremental rendering and virtualized lists.
 - [bloodline](https://github.com/evalexpr/bloodline) ★1 by @evalexpr — Replay Git history in a window, SVG or MP4. A Gource rewrite in Blood with code survival reports.
 - [bloodmagic](https://github.com/voidfab/bloodmagic) ★1 by @voidfab — ui lib written in 🩸- gpu primitives, plugin architecture, single-source shaders, and zero-import wasm + wgpu studio playgrounds.
-- [bloodtty](https://github.com/zaghloulme/bloodtty) ★1 by @zaghloulme — A fast, native, GPU-accelerated terminal emulator written in Blood — macOS and Linux.
-- [calculator-blood](https://github.com/jlmarting/calculator-blood) ★1 by @jlmarting — A four-operation calculator in Blood, drawn as a terminal UI with pkg/tui
 - [the-last-elevator](https://github.com/Adolanium/the-last-elevator) ★1 by @Adolanium — A 45-second 3D film, path-traced entirely in Blood. One man, one red button, no coffee.
+- [vein](https://github.com/codebam/vein) ★1 by @codebam — Native Wayland compositor library in Blood (Smithay-equivalent)
 - [afterimage](https://github.com/s2-streamstore/afterimage) by @s2-streamstore — Draw pixels together on a shared canvas, replay edits and branch from any point in its history. *(unverified)*
 - [analytico](https://github.com/rayanical/analytico) by @rayanical — Query local data with DuckDB and turn results into charts in a native desktop app. *(unverified)*
 - [angiogram](https://github.com/andcross-studio/angiogram) by @andcross-studio — A small renderer for user interfaces, made for Blood: a list of boxes, lines, pictures and text in, a frame out, from one shader source. C, Objective-C and WGSL. Early.
@@ -264,6 +272,7 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [blood-graphics](https://github.com/monikalnbo/blood-graphics) by @monikalnbo — Software graphics for Blood: render/model/ui by module, headless PPM/OBJ export. APACHENC-1.0 source-available *(maintainer's package)* — Blood 0.0.21 / 0.0.22
 - [blood-groove](https://github.com/OneNoted/blood-groove) by @OneNoted — Edit individual audio samples, inspect FLAC recordings and assemble albums. *(unverified)*
 - [blood-html-template](https://github.com/grierj/blood-html-template) by @grierj — Render Go-style HTML templates with automatic escaping tailored to each value’s context. *(unverified)*
+- [blood-icons](https://github.com/decocereus/blood-icons) by @decocereus — 2,234 animated SVG icons written in Blood. Lucide-compatible names, CSS animations and zero dependencies.
 - [blood-jinja](https://github.com/0xZKnw/blood-jinja) by @0xZKnw — Render bounded Jinja templates from JSON contexts with loops, conditions and expressions. *(unverified)*
 - [blood-kernels](https://github.com/atbender/blood-kernels) by @atbender — Write GPU kernels in Blood, inspect PTX and launch them through CUDA. *(unverified)*
 - [blood-liquid-glass](https://github.com/ExtraBinoss/blood-liquid-glass) by @ExtraBinoss — Render refractive glass surfaces with a Blood optics core compiled to native code and WebAssembly, with GTK and WebGL2 adapters. *(unverified)*
@@ -287,7 +296,6 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [blood-wayland-shm](https://github.com/adonm/blood-wayland-shm) by @adonm — Header-free dlopen C23 Wayland SHM + CSD WindowHost and SIMD BGRA8 compositor/PNG encoder for Blood ui
 - [blood-webgl](https://github.com/yusakman/blood-webgl) by @yusakman — WebGL2 bindings and a testable host contract for Blood: an extern service for the calls a 3D scene needs, a checked constant table, and an in-VM record host.
 - [blood-winshells](https://github.com/msalexms/blood-winshells) by @msalexms — Find the shells installed on Windows and Linux, from Blood
-- [blood-world](https://github.com/mormonnegro/blood-world) by @mormonnegro — Juego 3D de supervivencia en el navegador, escrito en el lenguaje Blood (WebAssembly + WebGL2)
 - [blood-writer](https://github.com/inertia026/blood-writer) by @inertia026 — A lightning-fast word processor for Windows in one file of about 1 MB, written from scratch in the Blood language
 - [blood.3d](https://github.com/juanpimg/blood.3d) by @juanpimg — a stupidly fast 3D engine, written in Blood.
 - [bloodbond](https://github.com/irlserver/bloodbond) by @irlserver — Send an SRT video stream over multiple network connections using SRTLA. *(unverified)*
@@ -298,7 +306,6 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [bloodink](https://github.com/Sheraff/bloodink) by @Sheraff — Render Whiteboard Comics drawings with embedded SVG timelines as GIFs and MP4s. *(unverified)*
 - [bloodline](https://github.com/dhcrzf/bloodline) by @dhcrzf — Review GitHub pull requests, issues and workflow runs in one Linux window. *(unverified)*
 - [bloodline](https://github.com/saieshshirodkar/bloodline) by @saieshshirodkar — Render GEDCOM family trees as SVG from a chosen relative. *(unverified)*
-- [bloodline](https://github.com/kill74/bloodline) by @kill74 — Watch a codebase grow up — Git history timelapse TUI in Blood
 - [bloodmoon](https://github.com/Tanaboonnnnn/bloodmoon) by @Tanaboonnnnn — Render scenes with a physically based path tracer. *(unverified)*
 - [bloodmpeg](https://github.com/HarjjotSinghh/bloodmpeg) by @HarjjotSinghh — Trim MP4 clips, resize video and extract audio from the command line. *(unverified)*
 - [bloodprint](https://github.com/Sheraff/bloodprint) by @Sheraff — Generate AcoustID audio fingerprints with a replacement for Chromaprint’s fpcalc. *(unverified)*
@@ -311,7 +318,6 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [bloodstro](https://github.com/entrptaher/bloodstro) by @entrptaher — Build server-rendered websites with interactive WebAssembly components. *(unverified)*
 - [bloodtag](https://github.com/Sheraff/bloodtag) by @Sheraff — Extract audio tags, cover art and technical properties as JSON. *(unverified)*
 - [bloodtb](https://github.com/Jan-GJ/bloodtb) by @Jan-GJ — Make the Windows 11 taskbar transparent across all connected displays. *(unverified)*
-- [BloodView](https://github.com/haeli05/BloodView) by @haeli05 — Native macOS financial charting terminal written in Blood with live TradingView, Binance, and Yahoo Finance feeds
 - [bloodwalk](https://github.com/joe-magg/bloodwalk) by @joe-magg — Identify and extract files embedded in firmware images and other binary data. *(unverified)*
 - [BloodWidget](https://github.com/Camilo404/BloodWidget) by @Camilo404 — Check the moon phase, music playback and system usage from a Windows desktop widget. *(unverified)*
 - [bloodwork](https://github.com/dhcrzf/bloodwork) by @dhcrzf — Monitor Linux system resources in a GPU-rendered desktop window. *(unverified)*
@@ -328,13 +334,14 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [clotwork](https://github.com/Blankeos/clotwork) by @Blankeos — Time Pomodoro sessions on a Mac as a pool of blood fills the window. *(unverified)*
 - [cmdk](https://github.com/ruletz/cmdk) by @ruletz — Describe a Windows task in plain English to translate and run it as a cmd.exe command. *(unverified)*
 - [compute](https://github.com/Noisemaker111/compute) by @Noisemaker111 — Pure-Blood OS-abstracted compute router, host CPU/RAM guard, warm cloud VM pools, and sandboxed Windows friend-PC sharing
+- [concur-blood](https://github.com/bbarker/concur-blood) by @bbarker — Concur for the Blood programming language
 - [corpuscle](https://github.com/DECRUX9812/corpuscle) by @DECRUX9812 — Steer a swarm of platelets to repair ruptured capillaries in 3D. *(unverified)*
 - [crimson](https://github.com/Peter5235252/crimson) by @Peter5235252 — Run terminal sessions with GPU rendering through Vulkan, Metal or Direct3D 12. *(unverified)*
 - [dead-water](https://github.com/digiland/dead-water) by @digiland — Render a one-minute action trailer in the browser with a simulated ocean and a speedboat chase. *(unverified)*
-- [device-monitor-blood](https://github.com/Owning01/device-monitor-blood) by @Owning01 — Device Monitor: widget de recursos para Windows (CPU, GPU, memoria, discos, red, sensores y procesos) escrito en Blood
 - [diskpulse](https://github.com/ngutman/diskpulse) by @ngutman — Track changes in Mac disk usage with a Blood engine and a SwiftUI interface. *(unverified)*
 - [doug-blood](https://github.com/TheDougJohnson/doug-blood) by @TheDougJohnson — Explore a single-window task list built with Blood UI for macOS. *(unverified)*
 - [drawblood](https://github.com/mateussfernandess/drawblood) by @mateussfernandess — Capture part of the Windows desktop with a standalone snipping tool. *(unverified)*
+- [feruscad](https://github.com/praveenperera/feruscad) by @praveenperera — Parametric CAD for 3D printing, designed for AI agents.
 - [ffrblood](https://github.com/yadieldanger/ffrblood) by @yadieldanger — Animate SVG scenes with keyframes and springs, then export PNG frames or encode video with FFmpeg. *(unverified)*
 - [file-converter](https://github.com/sxeptical/file-converter) by @sxeptical — Convert images, audio, documents and video locally on your desktop. *(unverified)*
 - [gary-wm](https://github.com/sndrgrdn/gary-wm) by @sndrgrdn — Tile windows on macOS. *(unverified)*
@@ -360,6 +367,7 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [musaddiqr-site](https://github.com/raufimusaddiq/musaddiqr-site) by @raufimusaddiq — Explore a portfolio set in a coral reef rendered with WebAssembly and WebGL. *(unverified)*
 - [nako-blood-ui](https://github.com/QuillDev/nako-blood-ui) by @QuillDev — Reuse canvas-drawn UI components across browser and native desktop apps. *(unverified)*
 - [nih-notifyd](https://github.com/KaliemSB/nih-notifyd) by @KaliemSB — Display customizable desktop notifications on X11 with CPU rendering. *(unverified)*
+- [omarchy-blood-theme](https://github.com/bscott/omarchy-blood-theme) by @bscott — Dark Omarchy theme after the look of blood-lang.org: near-black, bone white, dithered moons, one red
 - [omarchy-cooktop](https://github.com/ncecil/omarchy-cooktop) by @ncecil — An Omarchy bar widget that shows CPU, RAM, GPU and I/O history by worktree and app. Powered by Blood and QML.
 - [omarchy-freebuds](https://github.com/abdelkareemkobo/omarchy-freebuds) by @abdelkareemkobo — Control Huawei FreeBuds listening modes and audio quality on Omarchy. *(unverified)*
 - [palscape-blood](https://github.com/sithtoast/palscape-blood) by @sithtoast — Chat with Palscape contacts from a terminal or a native desktop window. *(unverified)*
@@ -367,7 +375,6 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [pnkt-tui](https://github.com/ocricci/pnkt-tui) by @ocricci — Browse pnkt boards and open tickets by number in the terminal. *(unverified)*
 - [pokeblood](https://github.com/polentino/pokeblood) by @polentino — Pokemon Red Version rebuilt using Blood language, rendered in a browser via Wasm
 - [prana](https://github.com/mark-groves/prana) by @mark-groves — Hardware companion, read-only diagnostics CLI, and safe UEFI firmware inspector for Lenovo Yoga Pro 9 16IMH9 (83DN) on Omarchy Linux, written in Blood
-- [pulse](https://github.com/cyriltovena/pulse) by @cyriltovena — Your Mac’s heartbeat. A native macOS menu bar monitor with a 15-minute history of CPU, memory, GPU and network activity by app and process.
 - [qooked](https://github.com/donpimponnousacondom-afk/qooked) by @donpimponnousacondom-afk — Quake (1996) ported to the Blood programming language, with ray traced light, HDR and a chainsaw. Linux first, Windows 11 as an alpha.
 - [RaktUI](https://github.com/rbaljinder/RaktUI) by @rbaljinder — Build GPU-rendered interfaces with reusable components and customizable color palettes. *(unverified)*
 - [reel](https://github.com/juanibiapina/reel) by @juanibiapina — Watch YouTube videos from your account in a dedicated macOS player. *(unverified)*
@@ -386,6 +393,7 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [sculta-blood](https://github.com/yosalama/sculta-blood) by @yosalama — Convert text scripts into 3D models and dimensioned drawings. *(unverified)*
 - [sheepit-cli](https://github.com/Microck/sheepit-cli) by @Microck — Submit and follow Blender renders and manage SheepIt render-farm jobs from the terminal. *(unverified)*
 - [siren](https://github.com/bilalbayram/siren) by @bilalbayram — Mermaid CLI, without Chromium. Pure-Blood native binary (2.32 MiB) & zero-import WebAssembly (636 KiB gzip) rendering 23 Mermaid diagram families to SVG, PNG, and PDF.
+- [slash](https://github.com/onuralpszr/slash) by @onuralpszr — 🩸 SLicing Aided Small-object Hunting, written in Blood. Experimental port of SAHI.
 - [splatpack](https://github.com/splat3d/splatpack) by @splat3d — Packs 3D Gaussian splats (PLY) into SOG on the CPU, no GPU needed. Written in Blood.
 - [stags-blood](https://github.com/starkwm/stags-blood) by @starkwm — Experimental Blood port of stags, the window tagging daemon for macOS.
 - [starship-blood](https://github.com/jan-bures/starship-blood) by @jan-bures — Inspect a 3D model of Starship and its Super Heavy booster on the launch pad. *(unverified)*
@@ -399,6 +407,7 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [transfuse](https://github.com/oglassdev/transfuse) by @oglassdev — Encode and decode raw H.264 and HEVC video streams without a container. *(unverified)*
 - [turntables](https://github.com/BuiltByGoat/turntables) by @BuiltByGoat — 3D dual DJ turntables and a battle mixer built with Blood and WebGL2 — single standalone HTML file
 - [tusk](https://github.com/ljt019/tusk) by @ljt019 — Run SystemOne decision models on the GPU. *(unverified)*
+- [umbrielmod-blood](https://github.com/Hovilden/umbrielmod-blood) by @Hovilden — UmbrielMod Blood: equivalente a NiriMod para el compositor Umbriel, escrito en Blood. Tema rojo y negro con glassmorphism.
 - [vampire](https://github.com/jeffreylean/vampire) by @jeffreylean — Arrange live diagrams and interactive 3D scenes on an infinite canvas. *(unverified)*
 - [vamprland](https://github.com/lutvzn/vamprland) by @lutvzn — Organize Wayland windows in a horizontally scrolling workspace. *(unverified)*
 - [vein](https://github.com/TryWorld2026/vein) by @TryWorld2026 — 盘脉 · Vein — Windows disk space visualizer (Blood port of Leech)
@@ -410,9 +419,10 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [YAHCW](https://github.com/arthurMPBBY/YAHCW) by @arthurMPBBY — Hot corners for Windows, written in Blood: live window overview, search, monitor brightness and sound outputs in one screen.
 - [yue2-web](https://github.com/khromov/yue2-web) by @khromov — Turn lyrics and a style prompt into a stereo song locally with WebGPU. *(unverified)*
 
-## Networking (66)
+## Networking (69)
 
 - [native-kit](https://github.com/danielwh2/native-kit) ★241 by @danielwh2 — Zero-distraction native macOS background browser-use, embedded WebKit, and Apple Silicon hardware media SDK built in Blood.
+- [starpc](https://github.com/aperturerobotics/starpc) ★81 by @aperturerobotics — Protobuf 3 streaming RPCs for TypeScript, Go, Rust, C++
 - [discord](https://github.com/infinitytmbots/discord.blood) ★10 by @infinitytmbots — A Discord bot library. Not for production yet: Blood's cryptography and TLS are unaudited.
 - [blood-aws](https://github.com/guizmaii-opensource/blood-aws) ★5 by @guizmaii-opensource — Unofficial AWS SDK for the Blood language: a client for every AWS service, generated from AWS's Smithy models, on top of the AWS Common Runtime.
 - [vitals](https://github.com/cabrinha/vitals) ★4 by @cabrinha — Full-spectrum OpenTelemetry (Traces, Metrics, Logs) for Blood over OTLP/HTTP (Protobuf & JSON)
@@ -424,6 +434,7 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [vessel](https://github.com/cabrinha/vessel) ★2 by @cabrinha — A native Kubernetes client for Blood.
 - [blood-aws](https://github.com/adonm/blood-aws) ★1 by @adonm — Pure-Blood (caps: []) AWS SigV4 request signer, S3 ListObjectsV2/multipart XML, S3 Tables ARN, and multi-cloud URI library
 - [blood-etcd](https://github.com/wythe-ve/blood-etcd) ★1 by @wythe-ve — An etcd v3 KV client for Blood with mutual TLS, compare-and-swap transactions, revision-pinned scans and an in-memory test backend.
+- [blood-wireguard](https://github.com/zaneenders/blood-wireguard) ★1 by @zaneenders — WireGuard in Blood 🩸
 - [aedr](https://github.com/aoprisan/aedr) by @aoprisan — Build Modbus TCP clients and servers with an experimental library. *(unverified)*
 - [akayubi](https://github.com/andiasrafil/akayubi) by @andiasrafil — Written in Blood — Crimson Finger: unified native iOS Simulator (IndigoHID) & Android Emulator (ADB TCP) UI automation CLI in Blood 0.0.22.
 - [artery](https://github.com/matthewp/artery) by @matthewp — Typed routes, HTML templates and binding services for Cloudflare Workers. This installs the core library. The Artery CLI and Worker shim are separate.
@@ -439,6 +450,7 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [blood-load](https://github.com/yuseferi/blood-load) by @yuseferi — Load-test an HTTP server from the command line, written in Blood
 - [blood-s3fifo](https://github.com/adonm/blood-s3fifo) by @adonm — Archived: consolidated into https://github.com/adonm/blood-data
 - [blood-sdk](https://github.com/dagger/blood-sdk) by @dagger — Write Dagger modules and call them from Blood programs. *(unverified)*
+- [blood-speedtest](https://github.com/karlobrien/blood-speedtest) by @karlobrien — A terminal internet speed test written in Blood: latency, download and upload, with results saved to SQLite
 - [blood-yamux](https://github.com/AnonJon/blood-yamux) by @AnonJon — Multiplex independent yamux streams over one TCP connection. *(unverified)*
 - [Bloodcord](https://github.com/Logan9312/Bloodcord) by @Logan9312 — A Discord library for Blood
 - [bloodline](https://github.com/davedbase/bloodline) by @davedbase — Prototype HTTP and WebSocket services with protocol logic separated from socket I/O. *(unverified)*
@@ -447,6 +459,7 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [bloody-k8s](https://github.com/samueltorres/bloody-k8s) by @samueltorres — Browse Kubernetes resources in an interactive terminal interface. *(unverified)*
 - [bloody-octra-litenote](https://github.com/chiefautism/bloody-octra-litenote) by @chiefautism — Run an Octra light node and query it over HTTP. *(unverified)*
 - [bloodycord](https://github.com/fishyrene/bloodycord) by @fishyrene — Build Discord bots that handle gateway events and slash commands. *(unverified)*
+- [BloodyLaravel](https://github.com/mattmiranda55/BloodyLaravel) by @mattmiranda55 — Laravel... but Bloody
 - [bludcord](https://github.com/binoverfl0w/bludcord) by @binoverfl0w — Chat on Discord from a native client for Linux, macOS and Windows. *(unverified)*
 - [bopenapi](https://github.com/fahrradflucht/bopenapi) by @fahrradflucht — Generate typed HTTP clients from OpenAPI specifications. *(unverified)*
 - [BSignalR](https://github.com/six-tech/BSignalR) by @six-tech — Pure-Blood port of dXn.SignalR v1.2.0 — SignalR protocol, Sans-I/O server, HTTP host, client, and codegen
@@ -466,7 +479,6 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [ichor](https://github.com/MoonKraken/ichor) by @MoonKraken — Experimental full-stack web framework written in Blood, modeled after Leptos. *(unverified)*
 - [inboxjot-blood](https://github.com/inboxjot/inboxjot-blood) by @inboxjot — Experiment with an SDK for the Inboxjot transactional email API. *(unverified)*
 - [laserio](https://github.com/MarrowMC/laserio) by @MarrowMC — Build the unofficial LaserIO mod for Minecraft with the Marrow SDK. *(unverified)*
-- [memlib](https://github.com/odonckers/memlib) by @odonckers — Home of the memd client SDK for botd and independent apps. Includes the existing Rust memory library.
 - [money-bot](https://github.com/drew-harris/money-bot) by @drew-harris — Practice stock trading on Discord with a simulated portfolio and Yahoo Finance prices. *(unverified)*
 - [openai-blood](https://github.com/Varethic/openai-blood) by @Varethic — Call the OpenAI Responses API and stream chat completions from Blood with an unofficial SDK. *(unverified)*
 - [pong](https://github.com/obviyus/pong) by @obviyus — Compare live HTTP latency across AWS regions in a terminal table. *(unverified)*
@@ -479,11 +491,11 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [vein](https://github.com/TheLiberal/vein) by @TheLiberal — Run and inspect durable background workflows using an Inngest-compatible TypeScript SDK. *(unverified)*
 - [venule](https://github.com/ojwow/venule) by @ojwow — Fast, read-only Kubernetes desktop viewer for Linux, with replica history and no Prometheus
 
-## Agent infrastructure (181)
+## Agent infrastructure (175)
 
 - [lusor](https://github.com/lusor-ai/lusor) ★912 by @lusor-ai — Bring agents to mobile. Scrape, crawl, map and interact with every screen. Use with your phone or get a real iPhones and Androids in the cloud.
-- [isocast](https://github.com/anomalyco/isocast) ★354 by @anomalyco — Free, open-source OBS alternative for Mac: scenes and sources, every source recorded as its own file (ISO), about half OBS's CPU, CLI and MCP control. Rust, Apple silicon.
 - [intentic](https://github.com/intentic/intentic) ★109 by @intentic — An open-source workspace for coding agents, running on your own machine. More work. Less AI waste. Same subscriptions.
+- [skills](https://github.com/lassejlv/skills) ★80 by @lassejlv — A collection of personal skills
 - [BloodDB](https://github.com/0xkernveil/BloodDB) ★75 by @0xkernveil — Git for local data & AI agent memory — single-file versioned database with branches, 3-way merge, exact SIMD vector search & WASM, built in Blood.
 - [microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood) ★54 by @vixhal-baraiya — The most atomic way to train and inference a GPT in pure, dependency-free Blood
 - [retina](https://github.com/BenGFly/retina) ★52 by @BenGFly — A GPU path tracer written in Blood, built for AI agents that make films
@@ -492,15 +504,14 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [clawban](https://github.com/sidpremkumar/clawban) ★6 by @sidpremkumar — Native macOS kanban with Linear sync, T3 Code agents and an MCP server
 - [hyper-blood](https://github.com/tunnckoCoreHQ/hyper-blood) ★6 by @tunnckoCoreHQ — A web framework for Blood. Write your API once and get the server, OpenAPI, MCP server and tools, auth stack, a CLI and typed clients in 15 languages
 - [necronomicon](https://github.com/sxnzs/necronomicon) ★5 by @sxnzs — A live tracker of the Blood ecosystem: ranks projects by GitHub traction, sorts them into Necronomicon chapters, and serves them to your agents over MCP. Written in Blood.
-- [qq](https://github.com/qq-core/qq) ★5 by @qq-core — qq is a general-purpose programming language for coding agents. The goal is to get to tested code in less time, with fewer tokens.
 - [hard-proof](https://github.com/professorpalmer/hard-proof) ★4 by @professorpalmer — A proof gate for agent-written code, an adversary that proves what the laws leave open, and an audit ladder from review findings to fixes. Lean 4, paper and data.
-- [bloodhouse](https://github.com/sdairs/bloodhouse) ★3 by @sdairs — A for-fun port of ClickHouse in 100% pure Blood — built in <1 day by agent swarms
 - [lark](https://github.com/adonm/lark) ★3 by @adonm — Tap-to-talk household voice instrument in pure Blood: ESP32-S3 VoCat touch terminals (native Xtensa Blood + ESP-IDF), local Parakeet STT & Phonon TTS, zero-LLM intercom, timers, weather, and Delta Chat.
 - [oh-my-blood](https://github.com/G-man3207/oh-my-blood) ★3 by @G-man3207 — A minimal AI coding agent for your terminal, written in the Blood programming language. One small, fast binary that works with Claude, ChatGPT and Grok.
 - [arteria](https://github.com/regueiroangel/arteria) ★2 by @regueiroangel — Motion graphics for agents: one JSON file in, one MP4 out. Written in Blood.
 - [bctx](https://github.com/saadel/bctx) ★2 by @saadel — Local codebase context engine for AI coding agents
 - [wasmkeep](https://github.com/WasmKeep/wasmkeep) ★2 by @WasmKeep — Self-hosted durable actors: WebAssembly components with a SQLite database each, replicated to S3-compatible storage. Alpha.
 - [BAdk](https://github.com/six-tech/BAdk) ★1 by @six-tech — Blood port of adk-rust v3.1.0 — 51 capability-isolated Blood 0.0.19 packages for building AI agents
+- [botd](https://github.com/odonckers/botd) ★1 by @odonckers — A daemon and CLI for bots, tasks and sessions. Connect from Pulse or another client over an open protocol.
 - [bpe](https://github.com/superintelligenceco/bpe) ★1 by @superintelligenceco — High-performance tiktoken-compatible pure-Blood BPE tokenizer (cl100k_base, o200k_base, r50k_base) — 6.5x–14.4x faster than OpenAI Rust tiktoken 0.14.0 with 0 mismatches.
 - [CrustyRedForge](https://github.com/cyuxSz/CrustyRedForge) ★1 by @cyuxSz — CrustyRedForge — Evolutionary Rust ⇄ Blood superoptimization engine (P1..Pn beam search, bit-exact SHA-256 oracle, Blood v0.0.22 + Forge v0.2.3, hardware telemetry, SQLite memory, MCP & egui UI)
 - [cyclops](https://github.com/jimnguyendev/cyclops) ★1 by @jimnguyendev — A headless browser for agents, written from scratch in Blood. No Chromium, no V8.
@@ -509,7 +520,6 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [kurultai](https://github.com/duketopceo/kurultai) ★1 by @duketopceo — Unified knowledge retrieval for agents and humans. Indexes notes, chats, JSON exports and code checkouts into one local SQLite store with hybrid search.
 - [period](https://github.com/puppetto/period) ★1 by @puppetto — An open source cron scheduler written in Blood. Local jobs, live reload and optional Cloudflare storage.
 - [sanguine](https://github.com/slb350/sanguine) ★1 by @slb350 — A stupidly fast, extensible coding agent harness written natively in Blood (blood-lang.org)
-- [tock](https://github.com/tickerzhq/tock) ★1 by @tickerzhq — typeshi: proven to do what you meant. The language, compiler, proof agent and receipts, by Tickerz.
 - [vessel](https://github.com/hectoragofi/vessel) ★1 by @hectoragofi — Agent-safe desktop app framework for Blood: AI agents can use your app, and you approve every change they make. Windows, early.
 - [acidcat](https://github.com/Hebilicious/acidcat) by @Hebilicious — Explore how one application specification drives a CLI, MCP server and HTTP API. *(unverified)*
 - [acp-blood](https://github.com/phil65/acp-blood) by @phil65 — Connect agents, clients and proxies using the Agent Client Protocol. *(unverified)*
@@ -524,12 +534,10 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [blood-3d](https://github.com/machillef/blood-3d) by @machillef — Edit JSON scenes and render 3D images from the command line or through MCP. *(unverified)*
 - [blood-agent](https://github.com/monikalnbo/blood-agent) by @monikalnbo — Agent application layer for Blood: agent/tools/memory/rag/workflow by module. APACHENC-1.0 source-available *(maintainer's package)* — Blood 0.0.21 / 0.0.22
 - [blood-agent](https://github.com/msalexms/blood-agent) by @msalexms — Local agent API for terminal apps in Blood: AI tools drive terminals over loopback HTTP
-- [blood-anything](https://github.com/srsjony/blood-anything) by @srsjony — Port one function to Blood, compare it against the original, and gate the result: recorded behavior, held-out inputs, requires/ensures clauses, mutation testing, benchmarks, MCP.
 - [blood-attention](https://github.com/0xZKnw/blood-attention) by @0xZKnw — Run incremental and prefill grouped-query causal attention on Apple Metal with rotary embeddings and sliding windows. *(unverified)*
 - [blood-audio](https://github.com/machillef/blood-audio) by @machillef — Design sound effects and loops in JSON and export them through the command line or MCP. *(unverified)*
 - [blood-blender](https://github.com/lassejlv/blood-blender) by @lassejlv — Run mesh operations through the command line or MCP in an early Blender port. *(unverified)*
 - [blood-brain-barrier](https://github.com/MBemera/blood-brain-barrier) by @MBemera — Store and retrieve local agent memories through MCP or the command line. *(unverified)*
-- [blood-cov](https://github.com/jah2488/blood-cov) by @jah2488 — Code coverage for Blood projects: which functions and branches your tests and programs never reached
 - [blood-fl-mcp](https://github.com/ayayaQ/blood-fl-mcp) by @ayayaQ — Arrange tracks and control the FL Studio mixer from an MCP client on Apple Silicon. *(unverified)*
 - [blood-hnsw](https://github.com/adonm/blood-hnsw) by @adonm — Pure-Blood (caps: []) SIMD f32x4 vector similarity (cosine/L2/IP) and HNSW approximate nearest-neighbor index
 - [blood-kit](https://github.com/monikalnbo/blood-kit) by @monikalnbo — General-purpose library for Blood (agent-written language): math/string/collections/json/time/random/log/crypto/schema/test/eval/trace by module. APACHENC-1.0 source-available *(maintainer's package)* — Blood 0.0.21 / 0.0.22
@@ -568,13 +576,14 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [bmux](https://github.com/qapquiz/bmux) by @qapquiz — Manage multiple terminal sessions and track coding agent status through OSC 7501. *(unverified)*
 - [bob-blood](https://github.com/DECRUX9812/bob-blood) by @DECRUX9812 — Let AI agents model 3D scenes and render them with a path tracer. *(unverified)*
 - [body](https://github.com/wlkr-si/body) by @wlkr-si — One understanding of you and your machines, for every agent. A native resident for macOS and Omarchy in Blood, with a window in Rune.
+- [botlib](https://github.com/odonckers/botlib) by @odonckers — botlib provides clients and memory server packages for the botd protocols in TypeScript, Python, Go and Swift.
 - [bspent](https://github.com/tomismeta/bspent) by @tomismeta — Local API write boundary for agents, in Blood (experimental)
 - [btmux](https://github.com/7331/btmux) by @7331 — tmux for agents, written in Blood: the same commands, output and exit codes as tmux 3.5a
+- [cctools](https://github.com/joshdavenport/cctools) by @joshdavenport — Command-line tools for Claude Code transcripts
 - [CheapHand](https://github.com/uhvesta/CheapHand) by @uhvesta — Run a terminal coding agent with your GitHub Copilot account. *(unverified)*
 - [claude-agents-sdk-blood](https://github.com/jimmystridh/claude-agents-sdk-blood) by @jimmystridh — Integrate Claude Code agents into Blood programs with an unofficial SDK. *(unverified)*
 - [clotgpt](https://github.com/ksturtzkopf/clotgpt) by @ksturtzkopf — Train a character-level version of nanoGPT on Shakespeare using only Blood’s standard library. *(unverified)*
 - [coding-kit](https://github.com/WolfieLeader/coding-kit) by @WolfieLeader — Run checks on agent-written Blood code before reviewing changes. *(unverified)*
-- [coldstart-bench](https://github.com/Raghav-Kochhar/coldstart-bench) by @Raghav-Kochhar — Can AI coding agents work in a language they have never seen? Four Claude models, ten tasks in Blood, hidden tests and blind code review.
 - [context](https://github.com/timmo001/context) by @timmo001 — Inspect a repository’s branch, technology stack and tools from the command line or an MCP client. *(unverified)*
 - [curfew](https://github.com/adelvillar1/curfew) by @adelvillar1 — Control your unruly mac — a native macOS (Blood 0.0.19 rewrite) system observatory and safe cleaner for coding-agent residue: 11 views for processes, memory, ports, disk, sessions, startup, MCP servers, apps, sweep and s
 - [dracula](https://github.com/danieljvdm/dracula) by @danieljvdm — Pause agents for tool approvals and resume interrupted sessions from SQLite. *(unverified)*
@@ -585,8 +594,6 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [eripgrep](https://github.com/RoiSoleil/eripgrep) by @RoiSoleil — Eclipse search view backed by ripgrep or bgrep, with multiline and regex search, replace with preview and file filters. Auto mode prefers bgrep. / ⏳ pending / *(unverified)*
 - [falq](https://github.com/keyurbodar/falq) by @keyurbodar — Native single-binary AI agent backend written in 100% pure Blood with formal pkg/verify proofs.
 - [Ferrum](https://github.com/BlusceLabs/Ferrum) by @BlusceLabs — Run a personal AI assistant based on the Pi agent. *(unverified)*
-- [feruscad](https://github.com/praveenperera/feruscad) by @praveenperera — Parametric CAD for 3D printing, designed for AI agents.
-- [focus](https://github.com/didntchooseaname/focus) by @didntchooseaname — Focus opens your Markdown notes and Obsidian vaults. Your Obsidian vault in a native application: the same Markdown files, drawn without a web view. Written in Blood, with full-text search, graph view, Bases, diagrams, a
 - [freeblood](https://github.com/darshanlarekal/freeblood) by @darshanlarekal — Run coding tasks from the terminal with a Blood rewrite of the FreeHand agent. *(unverified)*
 - [hemiola](https://github.com/Trisert/hemiola) by @Trisert — Explore a music engine controlled by agents through PsychoScript. *(unverified)*
 - [hemocube](https://github.com/cliftonc/hemocube) by @cliftonc — Let agents query metrics through a semantic layer. *(unverified)*
@@ -598,9 +605,9 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [iceblood](https://github.com/nicosuave/iceblood) by @nicosuave — Query Apache Iceberg tables directly on object storage with SQL. *(unverified)*
 - [keel](https://github.com/404khai/keel) by @404khai — Explore two self-contained web apps with a built-in HTTP server and SQLite storage. *(unverified)*
 - [kicad-blood](https://github.com/nyaaarc/kicad-blood) by @nyaaarc — KiCad rewritten in Blood — fast headless EDA core, CLI, DRC/ERC, Gerber/Drill/STEP/BOM/SVG/PNG, KiCad IPC & 25-tool MCP server
+- [kinoko](https://github.com/LaraGuardiola/kinoko) by @LaraGuardiola — Custom AI harness
 - [latchscribe](https://github.com/lestercrafton/latchscribe) by @lestercrafton — Local agent draft tools with a Blood policy, human approvals, durable retries and offline decision replay. Includes a stdio MCP server.
 - [leech](https://github.com/consolelabs/leech) by @consolelabs — Run an AI agent in a browser tab and resume its work after a refresh. *(unverified)*
-- [llmos-tools](https://github.com/kpeez/llmos-tools) by @kpeez
 - [mac-readers](https://github.com/MaxFabian25/mac-readers) by @MaxFabian25 — Give agents read-only access to Mac calendars, reminders, contacts and messages. *(unverified)*
 - [machines](https://github.com/samaluk/machines) by @samaluk — Manage packages and coding agent setups across machines with mise. *(unverified)*
 - [magi-tokenizer](https://github.com/magimetal/magi-tokenizer) by @magimetal — Tokenize text offline with matching byte-pair encoders in Blood and Rust. *(unverified)*
@@ -608,6 +615,7 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [mcp-blood-sdk](https://github.com/reality-tunnel/mcp-blood-sdk) by @reality-tunnel — A Model Context Protocol SDK for Blood: servers and clients over HTTP and stdio, for protocol revision 2026-07-28
 - [mcpickle-merge](https://github.com/jackmcpickle/mcpickle-merge) by @jackmcpickle — Merge matching items on a 3D island and save progress in your browser. *(unverified)*
 - [mem](https://github.com/ktypez/mem) by @ktypez — Self-hosted wiki memory service for AI agents, written in Blood: markdown pages on disk, live substring search, MCP bridge
+- [memlib](https://github.com/odonckers/memlib) by @odonckers — Home of the memd client SDK for botd and independent apps. Includes the existing Rust memory library.
 - [mini](https://github.com/arnavprabhu/mini) by @arnavprabhu — Tiny, fast terminal coding agent written in Blood. Zero GC, one native binary, 0.6ms startup. Works with any OpenAI-compatible API.
 - [mitosis](https://github.com/Dachacho/mitosis) by @Dachacho — Drag and flick a liquid knot in an interactive WebGL playground. *(unverified)*
 - [motion-judge](https://github.com/andcross-studio/motion-judge) by @andcross-studio — Locate freezes, jumps and missed drag movements in screen recordings. *(unverified)*
@@ -621,7 +629,6 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [pi-dashboard](https://github.com/raulperod/pi-dashboard) by @raulperod — Monitor para ver desde Windows el CPU, la RAM y la temperatura de una Raspberry Pi 5, y cuánto consume cada proyecto en Docker o systemd. Agente ligero y ventana nativa, en dos versiones comparadas: Go y Blood.
 - [poppet-blood](https://github.com/poppet-bot/poppet-blood) by @poppet-bot — Minimal Poppet-style personal AI agent in Blood
 - [pulse](https://github.com/reecepm/pulse) by @reecepm — Build language model agents that call your Blood functions as tools. *(unverified)*
-- [purge](https://github.com/AbrahamChalita/purge) by @AbrahamChalita — A macOS cleanup utility written in Blood. Inspect storage, find app leftovers, and stage selected items for recovery.
 - [radsimblood](https://github.com/MBemera/radsimblood) by @MBemera — RadSim rewritten in Blood: a native terminal coding agent with a blood-soaked design, its own typeface and lasting memory
 - [recall](https://github.com/uinaf/recall) by @uinaf — An agent-first CLI for finding and citing local coding conversations.
 - [redtag](https://github.com/rian-dolphin/redtag) by @rian-dolphin — Build web apps that serve HTML fragments to htmx. *(unverified)*
@@ -658,19 +665,20 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [venna](https://github.com/turdutra/venna) by @turdutra — Self-hosted feed reader written in Blood: combined streams, LLM-judged 'For you', Homarr widget, PWA
 - [viz](https://github.com/vidhanio/viz) by @vidhanio — Manage persistent coding agent sessions from a terminal interface or CLI. *(unverified)*
 - [watchman.shutdown-when-agents-idle](https://github.com/0ver1aw/watchman.shutdown-when-agents-idle) by @0ver1aw — Schedule Windows shutdown from WSL after coding agents become idle. *(unverified)*
-- [wave-research-preview](https://github.com/xuckless/wave-research-preview) by @xuckless — Research preview of a systems language for coding agents to write and people to review. The name may change.
 - [wikid](https://github.com/t0dorakis/wikid) by @t0dorakis — The memory of your coding agents: decisions, experiments and runbooks as Markdown. Wickedly fast search, strict checks. Written in Blood.
 - [wikillm](https://github.com/Ba5nanas/wikillm) by @Ba5nanas — Ask questions about a Markdown vault and find duplicate notes to merge. *(unverified)*
 - [ZLO](https://github.com/RiklloD/ZLO) by @RiklloD — Manage AI agents and command-line tools from a native Blood interface on macOS and Linux. *(unverified)*
 
-## Data and databases (89)
+## Data and databases (87)
 
 - [indexer](https://github.com/EkuboProtocol/indexer) ★12 by @EkuboProtocol — Indexes Ekubo Protocol data on Starknet or EVM chains into a Postgres database
 - [spatter](https://github.com/rvcas/spatter) ★11 by @rvcas — A Drizzle-like type-safe SQL query builder for Blood
 - [mongo](https://github.com/infinitytmbots/mongo.blood) ★10 by @infinitytmbots — A MongoDB client. Not for production yet: Blood's cryptography and TLS are unaudited.
 - [aorta](https://github.com/zombodb/aorta) ★5 by @zombodb — Postgres Extensions in Blood
+- [bloodhouse](https://github.com/sdairs/bloodhouse) ★3 by @sdairs — A for-fun port of ClickHouse in 100% pure Blood — built in <1 day by agent swarms
 - [capnp-blood](https://github.com/Hebilicious/capnp-blood) ★3 by @Hebilicious — Pure-Blood Cap'n Proto wire format, framing, and Level 1 RPC runtime
 - [bloodborm](https://github.com/pabloprx/bloodborm) ★2 by @pabloprx — bloodbORM: change the struct, get the migration. Fast SQLite schema migrations for the Blood language. Experimental.
+- [platelet](https://github.com/treyorr/platelet) ★2 by @treyorr — A fast, lightweight, streaming-first DataFrame library for Python powered by Blood.
 - [blood-mongo](https://github.com/tedin7/blood-mongo) ★1 by @tedin7 — MongoDB client and BSON for the Blood programming language
 - [bson](https://github.com/infinitytmbots/bson.blood) ★1 by @infinitytmbots — BSON, MongoDB's document format, with Extended JSON and struct mapping.
 - [Cruor](https://github.com/juanpimg/Cruor) ★1 by @juanpimg — Cruor — motor de navegación web open source escrito desde cero en Blood. HTML5, CSS, JavaScript, render y navegador de escritorio. Conformidad WHATWG/W3C y WPT.
@@ -683,7 +691,6 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [blood-chargewire](https://github.com/adonm/blood-chargewire) by @adonm — Archived: consolidated into https://github.com/adonm/blood-sql
 - [blood-data](https://github.com/adonm/blood-data) by @adonm — Work with columnar data and exchange records in Parquet, Arrow, CSV and JSON formats. *(unverified)*
 - [blood-feed](https://github.com/jamesward/blood-feed) by @jamesward — Read RSS and Atom feeds into a common item format. *(unverified)*
-- [blood-fft](https://github.com/GuardedAirplane/blood-fft) by @GuardedAirplane — Fast Fourier transforms in Blood with reusable plans, single and double precision, multidimensional arrays and parallel batches.
 - [blood-fmt](https://github.com/malaow3/blood-fmt) by @malaow3 — Apply consistent formatting to Blood source files. *(unverified)*
 - [blood-fortran](https://github.com/olearycrew/blood-fortran) by @olearycrew — Compile free-form Fortran to native x86-64 Linux executables. *(unverified)*
 - [blood-geo](https://github.com/adonm/blood-geo) by @adonm — Pure-Blood (caps: []) geospatial geometry, WKB/WKT/GeoJSON, STR R-Tree, CRS/PROJ transforms, H3, and MVT library
@@ -696,7 +703,6 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [blood-quarry](https://github.com/OneNoted/blood-quarry) by @OneNoted — Query CSV files with SQL joins and window functions. *(unverified)*
 - [blood-shop](https://github.com/mattstyles333/blood-shop) by @mattstyles333 — Experiment with a headless ecommerce server backed by PostgreSQL and test-only payments. *(unverified)*
 - [blood-spec-conformance](https://github.com/Folch/blood-spec-conformance) by @Folch — Conformance harness: runs Blood's ownership-spec examples against the checker and publishes the matrix per release
-- [blood-speedtest](https://github.com/karlobrien/blood-speedtest) by @karlobrien — A terminal internet speed test written in Blood: latency, download and upload, with results saved to SQLite
 - [blood-sql](https://github.com/adonm/blood-sql) by @adonm — Parse DuckDB SQL into syntax trees and handle database wire protocols. *(unverified)*
 - [blood-table](https://github.com/juanbeniteza/blood-table) by @juanbeniteza — Filter SQLite tables and run read-only SQL queries on CSV files in a local browser. *(unverified)*
 - [blood_sql](https://github.com/pauldix/blood_sql) by @pauldix — Query Parquet, Arrow, CSV, JSON and Avro files with SQL and get Arrow record batches back. *(unverified)*
@@ -715,7 +721,6 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [dernier-arret](https://github.com/nearbycoder/dernier-arret) by @nearbycoder — Defend an abandoned Paris métro platform against zombies in a browser shooter. *(unverified)*
 - [diffglass](https://github.com/codeatspeed/diffglass) by @codeatspeed — Review Git changes, patches and pull requests while filtering out formatting changes. *(unverified)*
 - [dprint-plugin-blood](https://github.com/dprint/dprint-plugin-blood) by @dprint — Format Blood source files and package manifests with dprint. *(unverified)*
-- [drift](https://github.com/Jesster58/drift) by @Jesster58 — A five-wave terminal arcade shooter written in Blood, with squad formations, aimed fire and a step-by-step walkthrough.
 - [eddacraft-tui-blood](https://github.com/eddacraft/eddacraft-tui-blood) by @eddacraft — Build terminal dashboards with forms, selectable grids and live logs. *(unverified)*
 - [fondasi-blood](https://github.com/maulanashalihin/fondasi-blood) by @maulanashalihin — Production-shaped Blood starter: auth + todos CRUD + SQLite in one static binary (fondasi-rust sibling)
 - [FORMIR3D](https://github.com/cyuxSz/FORMIR3D) by @cyuxSz — Model printable enclosures and brackets in the terminal and export STL or 3MF files. *(unverified)*
@@ -734,7 +739,6 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [parla-blood](https://github.com/parlajs/parla-blood) by @parlajs — Typed i18n for Blood: a macro reads ICU and MessageFormat 2 messages at compile time
 - [particle-storm](https://github.com/GrumpyForge/particle-storm) by @GrumpyForge — Explore a 3D particle simulation rendered with Direct3D 12 on Windows. *(unverified)*
 - [pgood](https://github.com/eeeebbbbrrrr/pgood) by @eeeebbbbrrrr — Write PostgreSQL extensions that expose Blood functions to SQL. *(unverified)*
-- [PROJECTNORTH](https://github.com/AZGDO/PROJECTNORTH) by @AZGDO — Research-driven Rust reimplementation of the Windows NT kernel, with compatibility-first architecture and measurable performance goals
 - [pulse](https://github.com/SnaetWarre/pulse) by @SnaetWarre — Store data in memory and query it with a Redis client. *(unverified)*
 - [rain](https://github.com/abradburne/rain) by @abradburne — Generate typed SQLite APIs with migrations, OpenAPI specifications and HTTP tests. *(unverified)*
 - [redblood](https://github.com/JeshuaCastro/redblood) by @JeshuaCastro — Pre-alpha Redis-compatible in-memory server written in Blood. For trusted networks and experiments only.
@@ -755,32 +759,42 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [vessel](https://github.com/MarrowMC/vessel) by @MarrowMC — Tune Minecraft performance with a suite of Marrow mods. *(unverified)*
 - [xatan](https://github.com/fiws/xatan) by @fiws — Match Xata database branches to local Git branches. *(unverified)*
 
-## Tools and package management (100)
+## Tools and package management (116)
 
+- [blaze](https://github.com/indexable-inc/blaze) ★3487 by @indexable-inc — A programming system for machines that write code. Backed by Y Combinator (F26).
+- [psychoscript](https://github.com/anomalyco/psychoscript) ★902 by @anomalyco — A confined JavaScript runtime for programs that call schema-described tools
 - [blood-nix](https://github.com/grisetio/blood-nix) ★18 by @grisetio — Nix packages, modules, templates, and a hermetic builder for the Blood programming language
 - [paint2blood](https://github.com/haalp/paint2blood) ★12 by @haalp — Paint your code in Blood. Check every function. Benchmark it. Port Python, Go, TypeScript and Rust to Blood, checked against the original.
+- [forkscript](https://github.com/sbking/forkscript) ★9 by @sbking — Confined JavaScript/TypeScript VM in TypeScript and pure Rust with algebraic effects, multi-shot isolated branching, and portable continuations.
+- [telos](https://github.com/just-be-dev/telos) ★7 by @just-be-dev — Telos: a small language with effects
 - [blu](https://github.com/cortesi/blu) ★6 by @cortesi — An embeddable Luau runtime written in Blood, with a type checker, bytecode compiler, VM and WebAssembly playground.
+- [qq](https://github.com/qq-core/qq) ★5 by @qq-core — qq is a general-purpose programming language for coding agents. The goal is to get to tested code in less time, with fewer tokens.
 - [blood-react-compiler](https://github.com/saadel/blood-react-compiler) ★4 by @saadel — A TSX/JSX React Compiler written in Blood
-- [bloodcurdling](https://github.com/AfkaraLP/bloodcurdling) ★3 by @AfkaraLP — VST3 plugins in Blood. The compiler plays your plugin before it lets you ship it. 🩸🧛
 - [tsb](https://github.com/pc-style/tsb) ★3 by @pc-style — A TypeScript 7.1.2 compiler written in Blood
 - [BloodTriage](https://github.com/0xkernveil/BloodTriage) ★2 by @0xkernveil — Zero-download preflight security scanner for AI models & release binaries — inspect Hugging Face, Ollama, GGUF, Safetensors, Pickle, ONNX & diff revisions in seconds, built in Blood.
 - [hemo](https://github.com/NovusEdge/hemo) ★2 by @NovusEdge — Unofficial terminal installer for the Blood toolchain, written in Blood
 - [qr.den1zz.dev](https://github.com/Den1zzDev/qr.den1zz.dev) ★2 by @Den1zzDev — Client-side QR code generator and PWA written in Blood and compiled to WebAssembly.
+- [tick](https://github.com/leviathofnoesia/tick) ★2 by @leviathofnoesia — CI on your own machine: checks your last commit in a clean copy, pushes it if it passes, and gives it a green tick on GitHub. Written in Blood.
 - [bld](https://github.com/suwupnil/bld) ★1 by @suwupnil — Fast, minimal macOS archiver & Metal blood-tank treemap written in Blood (317 KB CLI, 494 KB GUI, 3.3x faster than Keka)
 - [blood-qbsp](https://github.com/gsimone/blood-qbsp) ★1 by @gsimone — An incremental Quake map compiler written in Blood. Build BSP29 and BSP2 maps with collision, parallel visibility and bounced RGB lighting.
 - [blood-scanner](https://github.com/hashgraph-online/blood-scanner) ★1 by @hashgraph-online — Static security scanner and trust scoring for Blood projects
 - [bloodpp](https://github.com/nktkt/bloodpp) ★1 by @nktkt — Blood++ compiler and CLI. Value classes, extension methods, pipelines and concise control flow for Blood.
 - [bloodroyale](https://github.com/luiscleto/bloodroyale) ★1 by @luiscleto — A battle royale in Hell for one player or hundreds, in the browser: drink the dead, climb their corpses, become a god. Written in Blood
-- [botd](https://github.com/odonckers/botd) ★1 by @odonckers — A daemon and CLI for bots, tasks and sessions. Connect from Pulse or another client over an open protocol.
+- [bluau-lang](https://github.com/manarone/bluau-lang) ★1 by @manarone — Luau 0.751 ported from C++ to Blood. Super experimental.
 - [bqtools](https://github.com/phughesmcr/bqtools) ★1 by @phughesmcr — Quake tools written in Blood: a QuakeC compiler, a VM, and translators both ways
-- [btmpl](https://github.com/Markgatcha/btmpl) ★1 by @Markgatcha — Jinja2-compatible template engine in Blood: library, CLI, 50-case compat suite, benchmarks
-- [ebachat-blood](https://github.com/ebac-online/ebachat-blood) ★1 by @ebac-online — Native Mattermost client written in Blood: Windows, Linux, macOS, Android
+- [oil](https://github.com/normalityco/oil) ★1 by @normalityco — A stupidly slow language for building anything.
+- [tock](https://github.com/tickerzhq/tock) ★1 by @tickerzhq — typeshi: proven to do what you meant. The language, compiler, proof agent and receipts, by Tickerz.
+- [veia](https://github.com/ryuzcorp/veia) ★1 by @ryuzcorp — A JavaScript engine and runtime in pure Blood
 - [aero-blood](https://github.com/OxFrancesco/aero-blood) by @OxFrancesco — Explore Aero liquidity pools from the terminal with an unofficial, unaudited client. *(unverified)*
 - [baoc](https://github.com/WillCraig/baoc) by @WillCraig — baoc — a clean-room reimplementation of the Advent of Code CLI (aoc-cli) in Blood
+- [bclones](https://github.com/MohibShaikh/bclones) by @MohibShaikh — Frees the disk space your projects waste on the same node_modules files, with undo. Also finds duplicates, and works with fclones. Written in Blood.
+- [bgit](https://github.com/wlkr-si/bgit) by @wlkr-si — Git's everyday commands in Blood, on every core, with Git's own flags and output.
 - [BJs](https://github.com/six-tech/BJs) by @six-tech — Reusable swappable Blood JS/TS engine and compiler workspace (bjs, bquickjs QuickJS-NG, boxc OXC)
 - [blood-adb-client](https://github.com/milesegan/blood-adb-client) by @milesegan — Communicate with Android devices through the Android Debug Bridge. *(unverified)*
+- [blood-anything](https://github.com/srsjony/blood-anything) by @srsjony — Port one function to Blood, compare it against the original, and gate the result: recorded behavior, held-out inputs, requires/ensures clauses, mutation testing, benchmarks, MCP.
 - [blood-benchmarks](https://github.com/anomalyco/blood-benchmarks) by @anomalyco — Benchmark Blood programs against implementations in Rust, C, Go and other languages. *(unverified)*
 - [blood-cli](https://github.com/aperturerobotics/blood-cli) by @aperturerobotics — Define command-line interfaces inspired by Go's urfave/cli. *(unverified)*
+- [blood-cov](https://github.com/jah2488/blood-cov) by @jah2488 — Code coverage for Blood projects: which functions and branches your tests and programs never reached
 - [blood-drive](https://github.com/BenMcH/blood-drive) by @BenMcH — Connect a model to your desktop so it can inspect the screen, click and type. *(unverified)*
 - [blood-flake](https://github.com/itsethandev/blood-flake) by @itsethandev — ** / / 💻 Nix flake that packages the Blood compiler and standard library for x86-64 Linux. / ➖ *(unverified)*
 - [blood-foundationdb](https://github.com/PierreZ/blood-foundationdb) by @PierreZ — Experiment with FoundationDB transactions from Blood using an early client library. *(unverified)*
@@ -808,17 +822,18 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [BloodySDR](https://github.com/theMadCatter/BloodySDR) by @theMadCatter — Tune an RTL-SDR receiver by clicking on a live radio spectrum display. *(unverified)*
 - [bludra](https://github.com/flarialmc/bludra) by @flarialmc — Explore an experimental decompiler based on Ghidra. *(unverified)*
 - [boodle](https://github.com/crqch/boodle) by @crqch — Browse Moodle courses and activities from a terminal client written in Blood. *(unverified)*
-- [botlib](https://github.com/odonckers/botlib) by @odonckers — botlib provides clients and memory server packages for the botd protocols in TypeScript, Python, Go and Swift.
 - [bpurs](https://github.com/arazorda/bpurs) by @arazorda — Compile PureScript projects with a standalone compiler written in Blood. *(unverified)*
 - [BuddyClip](https://github.com/OxFrancesco/BuddyClip) by @OxFrancesco — Share clipboard contents between Linux and Android over a local network or Tailscale. *(unverified)*
 - [bwl](https://github.com/ribelo/bwl) by @ribelo — Generate Wayland bindings from XML and build native clients or headless compositors. *(unverified)*
 - [calmcards](https://github.com/koaning/calmcards) by @koaning — Review flashcards by tag and rate each answer from the keyboard in the native Blood client. *(unverified)*
 - [clot](https://github.com/michidk/clot) by @michidk — Env variables, config files, validation rules and richer help for the Blood language's std.cli.
-- [cn-blood](https://github.com/eduardozf/cn-blood) by @eduardozf — Merge Tailwind CSS v4 classes in Blood at compile time or runtime. Includes a CLI and a parallel batch API.
+- [coldstart-bench](https://github.com/Raghav-Kochhar/coldstart-bench) by @Raghav-Kochhar — Can AI coding agents work in a language they have never seen? Four Claude models, ten tasks in Blood, hidden tests and blind code review.
 - [connect-blood](https://github.com/j4mesim/connect-blood) by @j4mesim — Generate typed Connect RPC clients and servers from Protobuf schemas. *(unverified)*
+- [coroner](https://github.com/sreejithraman/coroner) by @sreejithraman — Reports what deleting a folder would really free on macOS, and what depends on it. Read-only.
 - [Crimson](https://github.com/mikketa/Crimson) by @mikketa — Explore an experimental Minecraft client implementation. *(unverified)*
 - [dhampir](https://github.com/ArchDaemon87/dhampir) by @ArchDaemon87 — Plain-English local AI model finder, installer, and chat app for Omarchy — written in Blood
 - [espectral-client](https://github.com/hensito701/espectral-client) by @hensito701 — Launch vanilla or modded Minecraft with the Espectral community’s desktop launcher. *(unverified)*
+- [estate-checks](https://github.com/Automancer-Ltd/estate-checks) by @Automancer-Ltd — Shared CI checks for the Automancer estate (unbounded outside calls, etc.)
 - [flex](https://github.com/AZGDO/flex) by @AZGDO — Inspect compiled programs with a static decompiler that supports multiple processor architectures. *(unverified)*
 - [gauze](https://github.com/bobgoodson/gauze) by @bobgoodson — A calm DNS filter for the whole house. Parent-first, one small file, privacy checked by the Blood compiler.
 - [grew](https://github.com/lancekrogers/grew) by @lancekrogers — See what grew on your Mac's disk: snapshot folder sizes and compare them. A fast macOS disk usage CLI written in the Blood programming language.
@@ -830,6 +845,8 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [lang-speed-bench](https://github.com/Shomvel/lang-speed-bench) by @Shomvel — Benchmark Blood, Rust, Zig and C++ on matching Linux workloads. *(unverified)*
 - [lava](https://github.com/lostcoords/lava) by @lostcoords — Parse JavaScript, TypeScript and JSX for use in developer tools. *(unverified)*
 - [libwayland-blood](https://github.com/spinualexandru/libwayland-blood) by @spinualexandru — Build Wayland clients and servers on Linux with support for cursors and EGL. *(unverified)*
+- [llmos-tools](https://github.com/kpeez/llmos-tools) by @kpeez
+- [lua.blood](https://github.com/daniprol/lua.blood) by @daniprol — Lua interpreter in blood 🩸
 - [madewithblood-cli](https://github.com/Versatly/madewithblood-cli) by @Versatly — Publish project listings and submit benchmark results to the Made with Blood directory. *(unverified)*
 - [momiji](https://github.com/andiasrafil/momiji) by @andiasrafil — Written in Blood — Japanese Red Maple edition of bonsai (Git worktrees, slim simulators, UI snapshot CLI in Blood 0.0.22).
 - [nabrok](https://github.com/jackfriedson/nabrok) by @jackfriedson — Compare an experimental build system’s file fingerprints with those produced by Pants. *(unverified)*
@@ -838,37 +855,39 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [odst](https://github.com/jackbisceglia/odst) by @jackbisceglia — Start an OpenCode session in one client and handle permission requests in another. *(unverified)*
 - [oops-monitor-lab](https://github.com/WeShipWork/oops-monitor-lab) by @WeShipWork — Benchmark the same monitoring client in Blood and seven other languages and runtimes. *(unverified)*
 - [openhours-blood](https://github.com/chneau/openhours-blood) by @chneau — Evaluate a benchmark subset of OpenStreetMap opening-hours expressions. *(unverified)*
-- [picarina](https://github.com/vertopolkaLF/picarina) by @vertopolkaLF — Picarina for Windows — paste clipboard images as files, batch convert pictures and export from File Explorer.
 - [potion](https://github.com/pranavkarthik10/potion) by @pranavkarthik10 — Read and edit Notion pages in a native Mac client. *(unverified)*
 - [procheiro](https://github.com/eyenalxai/procheiro) by @eyenalxai — Manage clipboard history on Hyprland. *(unverified)*
 - [ptv_app](https://github.com/thesammykins/ptv_app) by @thesammykins — using the ptv_cli as a library for building mobile apps natively.
 - [ptv_cli](https://github.com/thesammykins/ptv_cli) by @thesammykins — Plan public transport trips across Victoria offline and add live updates with PTV API keys. *(unverified)*
+- [pulumi-language-blood](https://github.com/pierskarsenbarg/pulumi-language-blood) by @pierskarsenbarg
 - [rattle-vs-rust](https://github.com/ngmisl/rattle-vs-rust) by @ngmisl — wc clone *(unverified)*
 - [rex-blood](https://github.com/maximilianpw/rex-blood) by @maximilianpw — Access Rex terminal sessions from an unofficial Linux desktop client. *(unverified)*
 - [rolling](https://github.com/skyaara/rolling) by @skyaara — Record scripted Mac app demos with automatic zooms on clicks and editable captions. *(unverified)*
 - [sayan-cli](https://github.com/imMohika/sayan-cli) by @imMohika — Deploy static sites to Sayan Pages. *(unverified)*
 - [stackula](https://github.com/evalexpr/stackula) by @evalexpr — Interactive flame graphs in Blood. Collapse profiler stacks, compare profiles, and explore self-contained SVGs.
-- [systol](https://github.com/AzaWoodyy/systol) by @AzaWoodyy — An unofficial macOS client for Spotify, written in Blood
+- [sudoku-race](https://github.com/tempextAI/sudoku-race) by @tempextAI — Matched 5-engine Sudoku & Binary TLV benchmarks (Rattle with AnTT proofs, Rust, C++23, Go, Blood v0.0.20) on native x86_64 Linux.
+- [theranos](https://github.com/designxdevelop/theranos) by @designxdevelop — A polyglot test runner written in Blood. Run existing suites, compare programs on the same input, shrink disagreements and replay failures.
 - [thermite](https://github.com/anomalyco/thermite) by @anomalyco — Infrastructure as code in JavaScript or TypeScript, with a preview of each change. *(unverified)*
 - [thorn](https://github.com/anomalyco/thorn) by @anomalyco — Install command-line tools from JavaScript recipes or try them without changing your PATH. *(unverified)*
 - [timbre-blood](https://github.com/webville-dev/timbre-blood) by @webville-dev — Play Spotify tracks in a native Linux client. *(unverified)*
+- [tool](https://github.com/Coobyk/tool) by @Coobyk
 - [tower](https://github.com/mryan-3/tower) by @mryan-3 — Explore local services as buildings in a nighttime city and click to open or stop them. *(unverified)*
 - [transfusion](https://github.com/AfkaraLP/transfusion) by @AfkaraLP — An unofficial Blood interpreter, native linker and WebAssembly compiler written in Rust. / ❌ fail / *(unverified)*
 - [ts-blood](https://github.com/simon-marcus/ts-blood) by @simon-marcus — Study an experimental implementation of the TypeScript 7 compiler in Blood. *(unverified)*
 - [ttb59](https://github.com/nathabonfim59/ttb59) by @nathabonfim59 — Keep shell sessions running after closing the Linux terminal client. *(unverified)*
-- [vlad](https://github.com/chrx3/vlad) by @chrx3 — Everything you copy, in a glass island. Clipboard history for macOS, written in Blood.
+- [vein](https://github.com/207studio-oss/vein) by @207studio-oss — VEIN — Content-addressed build cache, singleflight coalescing & Warp Remote CAS for Blood worktrees
+- [wave-research-preview](https://github.com/xuckless/wave-research-preview) by @xuckless — Research preview of a systems language for coding agents to write and people to review. The name may change.
 
-## Editor support (41)
+## Editor support (39)
 
-- [dotfiles](https://github.com/louishuyng/dotfiles) ★13 by @louishuyng — Just Louis and his stupid setup. Before AI, it was cool. Now it's just an organized fake setup.
+- [blood-mono](https://github.com/robinbraemer/blood-mono) ★5 by @robinbraemer — A font that highlights Blood code. It also bleeds. No JavaScript.
 - [blood-zed](https://github.com/WillCraig/blood-zed) ★2 by @WillCraig — Blood language support for the Zed editor: syntax highlighting, LSP, tasks, and runnable tests.
-- [pulse](https://github.com/moKshagna-p/pulse) ★2 by @moKshagna-p — A performance-focused terminal UI framework built in Blood, with incremental rendering and virtualized lists.
 - [blood-orca](https://github.com/WeShipWork/blood-orca) ★1 by @WeShipWork — Syntax highlighting, editor rules, and Blood Dark / Blood Light themes for the Blood programming language in Orca ADE.
 - [blood-ts-mode](https://github.com/GodJeam/blood-ts-mode) ★1 by @GodJeam — Emacs tree-sitter major mode, Eglot LSP integration, and CLI workflow for the Blood programming language.
 - [claude-clot-engine](https://github.com/TeodorVecerdi/claude-clot-engine) ★1 by @TeodorVecerdi — A pocket-sized 3D engine and scene editor written in Blood. 52 KB of WebAssembly, no GPU, zero imports.
 - [duckblood](https://github.com/adonm/duckblood) ★1 by @adonm — Vectorized columnar SQL OLAP engine in 100% pure Blood with pgvs3-inspired sharded S3-FIFO object caching, ranged Parquet/archive VFS, and SIMD execution
+- [idea-blood](https://github.com/mhartington/idea-blood) ★1 by @mhartington — Unofficial Blood language support for JetBrains IDEs
 - [marklight](https://github.com/GuilhermeFaga/marklight) ★1 by @GuilhermeFaga — Take Markdown notes in a minimal desktop editor.
-- [mud](https://github.com/Mergemat/mud) ★1 by @Mergemat — Build native audio plugins with your AI coding agent. MUD compiles real-time DSP and GPU-powered editors into VST3, Audio Units and standalone apps. Test effects and synths on real audio, hear loudness-matched comparison
 - [bemd](https://github.com/ruben-salas20/bemd) by @ruben-salas20 — Write Markdown in a native desktop editor built with SDL3. *(unverified)*
 - [blood-analyzer](https://github.com/sharifhsn/blood-analyzer) by @sharifhsn — Get compiler-backed language-server features for Blood in VS Code and Zed. *(unverified)*
 - [blood-edit](https://github.com/msalexms/blood-edit) by @msalexms — Full-screen terminal text editor for Windows and Linux, written in Blood
@@ -883,16 +902,15 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [blood-ts-mapper](https://github.com/RockITFuel/blood-ts-mapper) by @RockITFuel — Zero-codegen TypeScript 7.1 Content Mapper for Blood (.blood -> TS types + Effect client + live LSP)
 - [blood-video-editor](https://github.com/Revaycolizer/blood-video-editor) by @Revaycolizer — Trim MP4 clips on Linux using thumbnail previews and draggable start and end points. *(unverified)*
 - [blood-vscode](https://github.com/sankalpmukim/blood-vscode) by @sankalpmukim — Blood language support for VS Code: official TextMate grammar, snippets, icon, and LSP client for blood lsp (diagnostics, hover, definition, symbols, folding), plus workspace tasks, problem matchers, and LLDB debugging e
+- [blood.nvim](https://github.com/shime/blood.nvim) by @shime — Syntax highlighting for the Blood programming language in Neovim
 - [bloodshot](https://github.com/DaniGarridoNunez/bloodshot) by @DaniGarridoNunez — Native Mac screen recorder and editor, written in Blood. Zooms, camera, captions, and an MCP server for agents.
-- [bloodshot](https://github.com/cyriltovena/bloodshot) by @cyriltovena — A native Mac screenshot editor for UI feedback. Move a control, measure a gap, or pin a note. Paste one annotated image.
 - [blud](https://github.com/2na3k/blud) by @2na3k — Run a standalone Blood language server with VS Code, Zed and Neovim integrations. *(unverified)*
 - [bs](https://github.com/pjlast/bs) by @pjlast — Check plain JavaScript for type errors and potential exceptions in your editor or CI. *(unverified)*
 - [bsync](https://github.com/portavion/bsync) by @portavion — Keep folders synchronized with a standalone daemon. *(unverified)*
 - [dualspeakers](https://github.com/Fushi500/dualspeakers) by @Fushi500 — Route desktop audio across multiple speakers shared by a Mac and a Linux computer. *(unverified)*
-- [hemolumen](https://github.com/Daniyaalbeg/hemolumen) by @Daniyaalbeg — A fast RAW photo editor for the Mac, written in Blood. Color grading, film looks in the style of Fujifilm's, crop and sharpening.
+- [highlightjs-blood](https://github.com/blood-school/highlightjs-blood) by @blood-school — Highlight.js grammar for the Blood programming language (.blood). Unofficial.
 - [homelab-services-blood](https://github.com/turdutra/homelab-services-blood) by @turdutra — Bridge CalDAV calendars, update Homarr widgets and sync recognized faces to Immich albums. *(unverified)*
 - [kento](https://github.com/tamesystems/kento) by @tamesystems — Validate and compile design tokens from the command line or preview changes in a live editor. *(unverified)*
-- [mdeditor-blood](https://github.com/JorgeAgar/mdeditor-blood) by @JorgeAgar — Native Linux Markdown viewer & live editor ported from mdeditor-rs to Blood
 - [pdfeditor-macos](https://github.com/danxvv/pdfeditor-macos) by @danxvv — Edit text directly in PDF documents on macOS. *(unverified)*
 - [red-blood-libs](https://github.com/fcoury/red-blood-libs) by @fcoury — Explore libraries for a terminal editor and its Vim engine. *(unverified)*
 - [rippope](https://github.com/ayushdewan/rippope) by @ayushdewan — Solve programming problems inside a dungeon-themed macOS editor. *(unverified)*
@@ -902,39 +920,32 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [stafr](https://github.com/aoprisan/stafr) by @aoprisan — Edit Blood code in the terminal or embed the editor in a TUI app. *(unverified)*
 - [tree-sitter-blood](https://github.com/anomalyco/tree-sitter-blood) by @anomalyco — Generated parser mirror used by editor integrations that need a directly compilable Tree-sitter grammar. *(unverified)*
 
-## Applications (690)
+## Applications (665)
 
-- [blaze](https://github.com/indexable-inc/blaze) ★3487 by @indexable-inc — A programming system for machines that write code. Backed by Y Combinator (F26).
-- [psychoscript](https://github.com/anomalyco/psychoscript) ★902 by @anomalyco — A confined JavaScript runtime for programs that call schema-described tools
-- [starpc](https://github.com/aperturerobotics/starpc) ★81 by @aperturerobotics — Protobuf 3 streaming RPCs for TypeScript, Go, Rust, C++
+- [isocast](https://github.com/anomalyco/isocast) ★354 by @anomalyco — Free, open-source OBS alternative for Mac: scenes and sources, every source recorded as its own file (ISO), about half OBS's CPU, CLI and MCP control. Rust, Apple silicon.
 - [dotfiles](https://github.com/edmundmiller/dotfiles) ★80 by @edmundmiller — For keeping all my Dotfiles update to date
-- [skills](https://github.com/lassejlv/skills) ★80 by @lassejlv — A collection of personal skills
 - [bpip](https://github.com/tryalan-ai/bpip) ★17 by @tryalan-ai — A drop-in pip implementation written in Blood — ~3.7 MB native binary, 1.5x–7.1x faster than uv and 23x–67x faster than pip
 - [blade](https://github.com/ryuzcorp/blade) ★16 by @ryuzcorp — Blood Lang Actor Durable Execution: a Durable Objects runtime written in Blood
 - [moveet](https://github.com/ivannovazzi/moveet) ★15 by @ivannovazzi
 - [Murmur](https://github.com/mattmartinez/Murmur) ★14 by @mattmartinez — Background dictation for Hyprland, built in Blood.
-- [vein](https://github.com/atresnjo/vein) ★10 by @atresnjo — Like React Native, but for Blood: write your app in Blood and get real UIKit and AppKit views on iPhone and Mac.
-- [forkscript](https://github.com/sbking/forkscript) ★9 by @sbking — Confined JavaScript/TypeScript VM in TypeScript and pure Rust with algebraic effects, multi-shot isolated branching, and portable continuations.
+- [dotfiles](https://github.com/louishuyng/dotfiles) ★13 by @louishuyng — Just Louis and his stupid setup. Before AI, it was cool. Now it's just an organized fake setup.
 - [NOTREcode](https://github.com/astahmer/NOTREcode) ★9 by @astahmer — NOTREcode: everything is a plugin, built on typed operations and swappable UI slots
 - [bloodborne](https://github.com/sxnzs/bloodborne) ★8 by @sxnzs — A monstrously fast fork of Pi, written in the Blood programming language. On this night of the hunt, let us rewrite the web in Blood.
 - [humanize](https://github.com/infinitytmbots/humanize.blood) ★7 by @infinitytmbots — Numbers, byte sizes, durations and times as text people can read, and back again.
 - [sanguina](https://github.com/ismaelosuna7824/sanguina) ★7 by @ismaelosuna7824 — Live wallpapers for macOS, written in Blood: video, web, shaders, Live2D and Wallpaper Engine scenes. A lighter rewrite of frame-rust.
-- [telos](https://github.com/just-be-dev/telos) ★7 by @just-be-dev — Telos: a small language with effects
 - [blood-samples](https://github.com/closetheloop-dev/blood-samples) ★6 by @closetheloop-dev — Blood sample programs for TypeScript and Rust developers
 - [compilm](https://github.com/apoorvdarshan/compilm) ★6 by @apoorvdarshan — Compilm: every film AI-made, every original open source. The films are in films/, the website in site/.
 - [packages.blood](https://github.com/infinitytmbots/packages.blood) ★6 by @infinitytmbots — A Free Subdomain for the Docs of your Blood Package
-- [blood-mono](https://github.com/robinbraemer/blood-mono) ★5 by @robinbraemer — A font that highlights Blood code. It also bleeds. No JavaScript.
 - [bernel](https://github.com/maria-rcks/bernel) ★4 by @maria-rcks — A kernel that runs Linux programs
 - [blood-note](https://github.com/andcross-studio/blood-note) ★4 by @andcross-studio — A typesetter written in Blood: styled text and a width in, lines out, with where each stretch of text stands. Early.
 - [clottr](https://github.com/maria-rcks/clottr) ★4 by @maria-rcks — A small, fast screenshot tool for the Mac
 - [gyrase](https://github.com/zaydiscold/gyrase) ★4 by @zaydiscold — Find a protein's relatives among 576,073 others in 0.03 seconds. Search, align, translate and clean up DNA and protein files, with exact answers, on Mac and Linux. Written in Blood.
-- [ns-blood](https://github.com/NathanWalker/ns-blood) ★4 by @NathanWalker — Blood 🩸 with NativeScript
 - [bh](https://github.com/maria-rcks/bh) ★3 by @maria-rcks — gh, but it starts instantly
 - [blood-oath](https://github.com/baronunread/blood-oath) ★3 by @baronunread — Accounts and sign-in for Blood apps
+- [bloodcurdling](https://github.com/AfkaraLP/bloodcurdling) ★3 by @AfkaraLP — VST3 plugins in Blood. The compiler plays your plugin before it lets you ship it. 🩸🧛
 - [bloodgraph](https://github.com/oieduardorabelo/bloodgraph) ★3 by @oieduardorabelo — Durable workflows that survive a crash. A typed graph runtime for Blood, inspired by LangGraph.
 - [bloodnet](https://github.com/BlacKSnowDot0/bloodnet) ★3 by @BlacKSnowDot0 — a botnet, written in blood..
 - [bsoup](https://github.com/dallas-ng/bsoup) ★3 by @dallas-ng — Beautiful Soup for the Blood language: parse, search, edit and print HTML, even when it is broken
-- [image](https://github.com/lukeed/image) ★3 by @lukeed — Decode, resize and encode images in WebAssembly, for browsers and edge runtimes.
 - [stark-blood](https://github.com/starkwm/stark-blood) ★3 by @starkwm — Blood libraries for macOS system services.
 - [bcsx2](https://github.com/maria-rcks/bcsx2) ★2 by @maria-rcks — A PlayStation 2 emulator for Mac and Linux
 - [biopsy](https://github.com/rvcas/biopsy) ★2 by @rvcas — Miette-inspired pretty diagnostic reporting for Blood
@@ -943,13 +954,10 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [bleet](https://github.com/maria-rcks/bleet) ★2 by @maria-rcks — Run jobs on whichever machine has room, and see them all on one page
 - [BloodLog](https://github.com/0xkernveil/BloodLog) ★2 by @0xkernveil — Local streaming log analysis, in-process VRL, indexed Sigma detection, temporal correlation, process trees & BloodDB rule diffing — built in Blood.
 - [bloodterm](https://github.com/aikhe/bloodterm) ★2 by @aikhe — 🩸 A Windows-first terminal with sessions that outlive the window, written in Blood
-- [bqr](https://github.com/B-Kingston/bqr) ★2 by @B-Kingston — QR codes for Blood: terminal, SVG and PNG. Matches fast_qr.
 - [brep](https://github.com/maria-rcks/brep) ★2 by @maria-rcks — grep and find, but faster
 - [btree](https://github.com/ishaan-jindal/btree) ★2 by @ishaan-jindal — A tree(1) rewrite in pure Blood
 - [burl](https://github.com/maria-rcks/burl) ★2 by @maria-rcks — curl, but faster for everyday downloads
 - [create-something-monorepo](https://github.com/createsomethingtoday/create-something-monorepo) ★2 by @createsomethingtoday
-- [tick](https://github.com/leviathofnoesia/tick) ★2 by @leviathofnoesia — CI on your own machine: checks your last commit in a clean copy, pushes it if it passes, and gives it a green tick on GitHub. Written in Blood.
-- [wordle-solver](https://github.com/saieshshirodkar/wordle-solver) ★2 by @saieshshirodkar — Wordle solver in Blood with a precomputed optimal decision tree.
 - [artery](https://github.com/DavideCarvalho/artery) ★1 by @DavideCarvalho — Artery: a batteries-included framework for the Blood programming language. 25 built-in modules and an event bus.
 - [b3code](https://github.com/maria-rcks/b3code) ★1 by @maria-rcks — T3 Code, rewritten in Blood
 - [bdiff](https://github.com/maria-rcks/bdiff) ★1 by @maria-rcks — diff, but faster
@@ -957,34 +965,31 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [birror](https://github.com/maria-rcks/birror) ★1 by @maria-rcks — A mirror in your Mac's menu bar, 140 KB small
 - [blood-calculator](https://github.com/pedrohvsouza/blood-calculator) ★1 by @pedrohvsouza — GNOME Calculator rewritten in Blood for Wayland, without a toolkit: the same look and results, resting in 0.7 MB of memory.
 - [blood-os](https://github.com/zaneenders/blood-os) ★1 by @zaneenders — An experimental Linux desktop environment written in Blood 🩸
-- [blood-pda](https://github.com/echohtp/blood-pda) ★1 by @echohtp — One import makes Solana PDAs and token addresses in @solana/web3.js many times faster. Written in Blood, runs as WebAssembly.
 - [blood-repl](https://github.com/MoviaQ/blood-repl) ★1 by @MoviaQ — Interactive REPL for the Blood language (unofficial)
 - [blood-totem](https://github.com/neiii/blood-totem) ★1 by @neiii — TOTEMui for Blood: pixel-sharp faders, meters, scopes and readouts for native apps. Unofficial port.
-- [blood-wireguard](https://github.com/zaneenders/blood-wireguard) ★1 by @zaneenders — WireGuard in Blood 🩸
 - [blood58](https://github.com/echohtp/blood58) ★1 by @echohtp — Drop-in bs58, 14× faster. Base58 for JavaScript, written in Blood, shipped as WebAssembly.
 - [bloodlet](https://github.com/voltati/bloodlet) ★1 by @voltati — Offline dictation for Android. Hold to speak, release to type. Built in Blood with Parakeet, Whisper and importable ONNX models.
 - [Bloodline](https://github.com/mattmartinez/Bloodline) ★1 by @mattmartinez — A Git repository seen as a living circulatory system, built in Blood.
 - [bloodshot](https://github.com/evalexpr/bloodshot) ★1 by @evalexpr — Record terminal sessions from VHS .tape files, written in Blood
-- [bluau-lang](https://github.com/manarone/bluau-lang) ★1 by @manarone — Luau 0.751 ported from C++ to Blood. Super experimental.
+- [bloodtty](https://github.com/zaghloulme/bloodtty) ★1 by @zaghloulme — A fast, native, GPU-accelerated terminal emulator written in Blood — macOS and Linux.
 - [bobine](https://github.com/nuggocto/bobine) ★1 by @nuggocto — A free, open-source media player written in Blood.
 - [bproc](https://github.com/maria-rcks/bproc) ★1 by @maria-rcks — ps, ss, lsof, kill, mount and more, but faster
 - [BTaffy](https://github.com/six-tech/BTaffy) ★1 by @six-tech — Pure-Blood CSS layout engine (port of Taffy v0.17.0) — Flexbox, Grid, Grid Lanes, Block, and Float
+- [calculator-blood](https://github.com/jlmarting/calculator-blood) ★1 by @jlmarting — A four-operation calculator in Blood, drawn as a terminal UI with pkg/tui
 - [dapple](https://github.com/wlkr-si/dapple) ★1 by @wlkr-si — Write anything in glass, light it and drop it. Ray tracing, physics and sound in Blood, on your CPU.
 - [dev-island](https://github.com/ayoub-bahadda/dev-island) ★1 by @ayoub-bahadda — A Dynamic Island for developers on macOS: open ports, Spotify, CPU/memory and Azure context around the notch. Written in Blood.
-- [idea-blood](https://github.com/mhartington/idea-blood) ★1 by @mhartington — Unofficial Blood language support for JetBrains IDEs
+- [ebachat-blood](https://github.com/ebac-online/ebachat-blood) ★1 by @ebac-online — Native Mattermost client written in Blood: Windows, Linux, macOS, Android
 - [indras-net](https://github.com/zaneenders/indras-net) ★1 by @zaneenders
 - [max-reader](https://github.com/jmariasanchez/max-reader) ★1 by @jmariasanchez — Read and listen to PDFs and EPUBs on macOS with local speech and OCR. Built with Rust and Rune. No account or server required.
-- [oil](https://github.com/normalityco/oil) ★1 by @normalityco — A stupidly slow language for building anything.
+- [mud](https://github.com/Mergemat/mud) ★1 by @Mergemat — Build native audio plugins with your AI coding agent. MUD compiles real-time DSP and GPU-powered editors into VST3, Audio Units and standalone apps. Test effects and synths on real audio, hear loudness-matched comparison
 - [Quotient](https://github.com/DanielMellen-University/Quotient) ★1 by @DanielMellen-University — A minimalist math suite: step-by-step equation solving and a fast graphing calculator in one app, with a Blood engine compiled to WebAssembly and a Flutter UI.
 - [rules_blood](https://github.com/agluszak/rules_blood) ★1 by @agluszak — Community-maintained Bazel 9+ rules for the Blood programming language.
 - [sherlock-blood](https://github.com/irazasyed/sherlock-blood) ★1 by @irazasyed — Sherlock Blood: Blazing fast username searcher
 - [splatter](https://github.com/ChiefAnthony/splatter) ★1 by @ChiefAnthony — An app launcher written in Blood
 - [systole](https://github.com/GabrielCoelhoCruz/systole) ★1 by @GabrielCoelhoCruz — A native Mac music player for Spotify, Audius and your own files, written in Blood
 - [transfuse](https://github.com/hyperpuncher/transfuse) ★1 by @hyperpuncher — android app updater with gist sync
-- [transfuse](https://github.com/jzluo/transfuse) ★1 by @jzluo — Bindings between Python and Blood
 - [TypeO](https://github.com/kilwizac/TypeO) ★1 by @kilwizac — Clean-room pure-Blood CAD exchange tool for native SOLIDWORKS files (.SLDPRT, .SLDASM, .SLDDRW) -> STEP AP242/AP214, glTF/GLB, STL, OBJ, Parasolid XT, and BOM.
 - [undermind](https://github.com/eznix86/undermind) ★1 by @eznix86 — Run a Procfile and cron jobs from one small binary, on Linux, macOS and in containers
-- [veia](https://github.com/ryuzcorp/veia) ★1 by @ryuzcorp — A JavaScript engine and runtime in pure Blood
 - [vixen](https://github.com/adonm/vixen) ★1 by @adonm — 100% pure zero-unsafe Blood capability-gated multi-process web browser built on standalone blood-* packages
 - [youtube-transcript-summarizer](https://github.com/seanwessmith/youtube-transcript-summarizer) ★1 by @seanwessmith — Local-first YouTube transcript, summarization, search, and Q&A with caption and Whisper fallback.
 - [25-states](https://github.com/RVYNP/25-states) by @RVYNP — 59 US House districts that backed Trump in 2024 and elected a Democrat in 2026, as 25 stickers you can throw. Physics in Blood.
@@ -1009,7 +1014,6 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [bashkit](https://github.com/everruns/bashkit) by @everruns — Run commands in a virtual shell through experimental Blood bindings to Bashkit. *(unverified)*
 - [basic-paye-mac-app](https://github.com/chrisjohnleah/basic-paye-mac-app) by @chrisjohnleah — Launch HMRC Basic PAYE Tools from a native macOS app. *(unverified)*
 - [bath](https://github.com/erayack/bath) by @erayack — Collect typed log fields and emit one event per operation. *(unverified)*
-- [bclones](https://github.com/MohibShaikh/bclones) by @MohibShaikh — Frees the disk space your projects waste on the same node_modules files, with undo. Also finds duplicates, and works with fclones. Written in Blood.
 - [bcode](https://github.com/cagatayldzz/bcode) by @cagatayldzz
 - [bcore](https://github.com/maria-rcks/bcore) by @maria-rcks — cat, sort, cp and the rest, but faster
 - [bdiff](https://github.com/smrdotgg/bdiff) by @smrdotgg — Compare files and directories with a Blood reimplementation of GNU diff. *(unverified)*
@@ -1020,7 +1024,6 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [better-invoice](https://github.com/hazlijohar95/better-invoice) by @hazlijohar95 — Preview invoices in a browser and download them as PDF or PNG files. *(unverified)*
 - [bevm](https://github.com/mazshakibaii/bevm) by @mazshakibaii — Embed an Ethereum virtual machine and trace transactions. *(unverified)*
 - [bfazai](https://github.com/nathabonfim59/bfazai) by @nathabonfim59 — Experiment with controlling a Linux Wayland desktop through natural language instructions. *(unverified)*
-- [bgit](https://github.com/wlkr-si/bgit) by @wlkr-si — Git's everyday commands in Blood, on every core, with Git's own flags and output.
 - [bgzip](https://github.com/smrdotgg/bgzip) by @smrdotgg — Compress and decompress gzip and Zstandard data with parallel block processing. *(unverified)*
 - [bhead](https://github.com/iarmankhan/bhead) by @iarmankhan — Preview the first lines of a file with a Blood implementation of GNU head. *(unverified)*
 - [bhex](https://github.com/iarmankhan/bhex) by @iarmankhan — Inspect bytes from a file or pipe in a streaming hexadecimal view. *(unverified)*
@@ -1032,7 +1035,6 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [bjpdict](https://github.com/holopengin/bjpdict) by @holopengin — Look up Japanese vocabulary on Linux and Android. *(unverified)*
 - [bkit](https://github.com/maria-rcks/bkit) by @maria-rcks — The common base of the command line tools
 - [blab](https://github.com/JoeIaquinto/blab) by @JoeIaquinto — Manage GitLab projects from the terminal with a Blood port of glab. *(unverified)*
-- [blackjack-trainer-blood](https://github.com/xberenguer/blackjack-trainer-blood) by @xberenguer — Blackjack and Hi-Lo training written in Blood for StickS3, Waveshare 1.75C and your browser.
 - [blastro](https://github.com/phall1/blastro) by @phall1 — Build web pages with typed Blood functions and interactive WebAssembly components. *(unverified)*
 - [bleedhix](https://github.com/kulmicas/bleedhix) by @kulmicas — Edit text with Helix-style modal controls on macOS and Linux. *(unverified)*
 - [bless](https://github.com/hyein-cbio/bless) by @hyein-cbio — Page through plain text and BGZF-compressed files in the terminal. *(unverified)*
@@ -1087,7 +1089,6 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [blood-hyperloglog](https://github.com/seiflotfy/blood-hyperloglog) by @seiflotfy — Estimate distinct item counts with a HyperLogLog sketch. *(unverified)*
 - [blood-i18n](https://github.com/Kyza/blood-i18n) by @Kyza — Localize Blood applications without depending on a UI framework. *(unverified)*
 - [blood-icons](https://github.com/msalexms/blood-icons) by @msalexms — 43 vector icons for Blood apps, in two styles: shapes to paint at any size, or SVG
-- [blood-icons](https://github.com/decocereus/blood-icons) by @decocereus — 2,234 animated SVG icons written in Blood. Lucide-compatible names, CSS animations and zero dependencies.
 - [Blood-Ide](https://github.com/anartz/Blood-Ide) by @anartz — Open a Blood project folder and edit its source files in a dedicated IDE. *(unverified)*
 - [blood-in-the-browser](https://github.com/blood-school/blood-in-the-browser) by @blood-school — Blood's own checker and test runner, compiled to WebAssembly. Check and test Blood programs in a web page, with no server. Unofficial.
 - [blood-ink](https://github.com/Yunshiro/blood-ink) by @Yunshiro — Add structured rich-text editing to Blood applications. *(unverified)*
@@ -1168,15 +1169,11 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [blood-workers](https://github.com/ericfode/blood-workers) by @ericfode — Isolated worker processes for Blood with deadlines, memory limits and restarts
 - [blood-xlsx](https://github.com/adonm/blood-xlsx) by @adonm — Pure-Blood (caps: []) Excel .xlsx spreadsheet reader and writer
 - [blood-yaml](https://github.com/KingMohan45/blood-yaml) by @KingMohan45 — Parse and serialize YAML 1.2.2 in Python with a Blood extension. *(unverified)*
-- [blood.nvim](https://github.com/shime/blood.nvim) by @shime — Syntax highlighting for the Blood programming language in Neovim
-- [blood8](https://github.com/junwatu/blood8) by @junwatu — BLOOD-8: a fantasy console (CPU, PPU, APU, assembler, emulator) written in Blood, running BRICKFALL — a brick-breaker written in its own assembly.
 - [blood_nif](https://github.com/dl-alexandre/blood_nif) by @dl-alexandre — Call native Blood functions from Elixir through an experimental NIF bridge. *(unverified)*
 - [blood_stuff](https://github.com/kazisean/blood_stuff) by @kazisean — Review Anki flashcards and schedule practice with FSRS on the desktop. *(unverified)*
 - [bloodb](https://github.com/heishi1HUMANITY/bloodb) by @heishi1HUMANITY — Store documents locally and update multiple records in a single transaction. *(unverified)*
-- [bloodbatch](https://github.com/Winterus20/bloodbatch) by @Winterus20 — Deterministic deduplication, chunking, worker sizing, and result expansion helpers for Blood batch pipelines
 - [bloodbin](https://github.com/darbyjack/bloodbin) by @darbyjack — Host a service for sharing text snippets. *(unverified)*
 - [bloodbird](https://github.com/codebam/bloodbird) by @codebam — 1:1 Ladybird browser port in Blood (0.0.21)
-- [bloodborne](https://github.com/AbdSattout/bloodborne) by @AbdSattout — Work-in-progress native Linux port of blood-borne in Blood (GPL-2.0)
 - [bloodcalc](https://github.com/George-lewis/bloodcalc) by @George-lewis — Evaluate exact expressions and convert units with this unmaintained terminal calculator. *(unverified)*
 - [bloodcast](https://github.com/alexeira/bloodcast) by @alexeira — A native screen recorder for macOS that moves the camera for you, written in Blood.
 - [Bloodcast](https://github.com/thetylerreiff/Bloodcast) by @thetylerreiff — Launch apps and search files from a command palette on Apple silicon Macs. *(unverified)*
@@ -1205,8 +1202,8 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [bloodleaks](https://github.com/betterleaks/bloodleaks) by @betterleaks — Scan code for exposed secrets with an experimental port of Betterleaks. *(unverified)*
 - [bloodlet](https://github.com/diegopluna/bloodlet) by @diegopluna — Identify and remove disposable project files on macOS and Linux. *(unverified)*
 - [bloodletter](https://github.com/Vorwes/bloodletter) by @Vorwes — A Markdown reader for the terminal, written in Blood
-- [bloodlibs](https://github.com/agluszak/bloodlibs) by @agluszak
 - [bloodlight](https://github.com/sutekimeppou/bloodlight) by @sutekimeppou — Launch Mac apps by typing their names as animated blood drips across the launcher. *(unverified)*
+- [bloodline](https://github.com/kill74/bloodline) by @kill74 — Watch a codebase grow up — Git history timelapse TUI in Blood
 - [bloodline](https://github.com/saeedvaziry/bloodline) by @saeedvaziry — Launch apps and extend a macOS launcher with plugins. *(unverified)*
 - [bloodline](https://github.com/tiagoamaro/bloodline) by @tiagoamaro — Grow a forest or drop a meteor into a cellular automaton simulation. *(unverified)*
 - [bloodliner](https://github.com/saiashirwad/bloodliner) by @saiashirwad — Organize plain Markdown notes in a native macOS outliner written in Blood. *(unverified)*
@@ -1222,6 +1219,7 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [bloodpress](https://github.com/BenMcH/bloodpress) by @BenMcH — Your morning edition, written in Blood — a local-first daily newspaper and command center in one native binary + installable PWA.
 - [bloodring](https://github.com/HaitchNull/bloodring) by @HaitchNull — Store service credentials through the operating system's credential manager. *(unverified)*
 - [bloodset](https://github.com/Eric-Lautanen/bloodset) by @Eric-Lautanen — Build a training dataset of standalone Blood programs that pass compilation and lint checks. *(unverified)*
+- [bloodshot](https://github.com/cyriltovena/bloodshot) by @cyriltovena — A native Mac screenshot editor for UI feedback. Move a control, measure a gap, or pin a note. Paste one annotated image.
 - [bloodshot](https://github.com/praffiii/bloodshot) by @praffiii — Adjust display settings from the macOS menu bar. *(unverified)*
 - [bloodsnap](https://github.com/navinor/bloodsnap) by @navinor — Screenshots and screen recording for Windows 11, written entirely in Blood
 - [bloodstone](https://github.com/maxime-filippini/bloodstone) by @maxime-filippini — Track daily market data and portfolio returns on Cloudflare. *(unverified)*
@@ -1234,6 +1232,7 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [bloodtype](https://github.com/ryanmiville/bloodtype) by @ryanmiville — Launch macOS apps from the keyboard and extend the launcher with JavaScript plugins. *(unverified)*
 - [bloodver](https://github.com/wezter96/bloodver) by @wezter96 — Compare semantic versions in Node.js using a WebAssembly core written in Blood. *(unverified)*
 - [bloodverse](https://github.com/sstadick/bloodverse) by @sstadick — Work with byte strings through a collection of standalone packages. *(unverified)*
+- [BloodView](https://github.com/haeli05/BloodView) by @haeli05 — Native macOS financial charting terminal written in Blood with live TradingView, Binance, and Yahoo Finance feeds
 - [bloodwork](https://github.com/needle-tools/bloodwork) by @needle-tools — Compare project sizes on your Mac by viewing them as living cells. *(unverified)*
 - [bloodwork](https://github.com/cesarh1094/bloodwork) by @cesarh1094 — Run TypeScript tests and use mutation testing to find bugs they miss. *(unverified)*
 - [bloodworks](https://github.com/arjunkshah12345-hash/bloodworks) by @arjunkshah12345-hash — Explore four WebAssembly demos including a million-droplet simulation and a falling-sand lab. *(unverified)*
@@ -1251,7 +1250,6 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [bloodyarrow](https://github.com/ParableTyler/bloodyarrow) by @ParableTyler — Work with columnar data using an ongoing port of Apache Arrow. *(unverified)*
 - [BloodyAstro](https://github.com/CarrascoOlmedoDevs/BloodyAstro) by @CarrascoOlmedoDevs — Search stellar light curves for periodic dips that could indicate a planetary transit. *(unverified)*
 - [bloodybgp](https://github.com/VahidTa/bloodybgp) by @VahidTa — Exchange routes with BGP peers using a BGP-4 daemon. *(unverified)*
-- [BloodyLaravel](https://github.com/mattmiranda55/BloodyLaravel) by @mattmiranda55 — Laravel... but Bloody
 - [BloodyRAR](https://github.com/t12lve/BloodyRAR) by @t12lve — Manage compressed archives in a graphical file browser. *(unverified)*
 - [BloodyRelease](https://github.com/six-tech/BloodyRelease) by @six-tech — Publish Blood packages from CI with a Release PR (Blood port of release-plz)
 - [bloom](https://github.com/R44VC0RP/bloom) by @R44VC0RP — Play the shareware DOOM episode with a Blood engine compiled to WebAssembly. *(unverified)*
@@ -1291,7 +1289,6 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [caliblood](https://github.com/SV-stark/caliblood) by @SV-stark — Inspect EPUB metadata and convert or polish ebooks. *(unverified)*
 - [carapace](https://github.com/sndrgrdn/carapace) by @sndrgrdn — Bloody fast tiling window manager for macOS on Apple Silicon. Forged in Blood. SIP stays on.
 - [cartan](https://github.com/adokce/cartan) by @adokce — Adjust a virtual driver and seat to see how you would fit in different cars. *(unverified)*
-- [cctools](https://github.com/joshdavenport/cctools) by @joshdavenport — Command-line tools for Claude Code transcripts
 - [chalk](https://github.com/maxwiseman/chalk) by @maxwiseman
 - [chat-title](https://github.com/letstri/chat-title) by @letstri — Generate chat titles from an opening message or screenshot text. *(unverified)*
 - [chouse](https://github.com/creja-it/chouse) by @creja-it — Mouse Manipulation, written in Blood. Gestures, an action ring and separate scrolling for MX Master mice on macOS.
@@ -1307,12 +1304,10 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [clots](https://github.com/devagrawal09/clots) by @devagrawal09 — Turn reactive UI components into native desktop apps. *(unverified)*
 - [coagulate](https://github.com/quarterdeck/coagulate) by @quarterdeck — Generate a static website from Markdown files. *(unverified)*
 - [cocaine](https://github.com/Jawkx/cocaine) by @Jawkx — Keep a MacBook awake when the lid is closed. *(unverified)*
-- [concur-blood](https://github.com/bbarker/concur-blood) by @bbarker — Concur for the Blood programming language
 - [continuum](https://github.com/AksharP5/continuum) by @AksharP5 — Make interactive product demos that viewers can pause to try the app themselves. *(unverified)*
 - [contract-lang-compare](https://github.com/kalepail/contract-lang-compare) by @kalepail — Compare Stellar contract implementations in Blood, Soro and Rust. *(unverified)*
 - [controlsys-blood](https://github.com/PlantControl/controlsys-blood) by @PlantControl — Model control systems with transfer functions, state-space equations and block diagrams. *(unverified)*
 - [coroner](https://github.com/voidwell-dev/coroner) by @voidwell-dev — Run a command and see why it failed and which child processes stayed alive. *(unverified)*
-- [coroner](https://github.com/sreejithraman/coroner) by @sreejithraman — Reports what deleting a folder would really free on macOS, and what depends on it. Read-only.
 - [coven](https://github.com/datagutt/coven) by @datagutt — Follow Twitch, Kick and YouTube chats on a Mac and catch up on messages collected while offline. *(unverified)*
 - [crecida](https://github.com/RobertoVillegas/crecida) by @RobertoVillegas — Explore simulated river flooding in Villahermosa using LiDAR terrain data and hypothetical scenarios. *(unverified)*
 - [crip](https://github.com/drj613/crip) by @drj613 — Test error handling by injecting failures at successive service calls. *(unverified)*
@@ -1326,6 +1321,7 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [DeadInk](https://github.com/Coolide/DeadInk) by @Coolide — Defend a printworks plaza from zombies and buy weapons between fights. *(unverified)*
 - [deadlock-build-sync](https://github.com/sxndmxn/deadlock-build-sync) by @sxndmxn — Generate Deadlock hero builds from public match data and install them in Steam on Linux. *(unverified)*
 - [destroy-your-company-speedrun-simulator](https://github.com/derbaderbin/destroy-your-company-speedrun-simulator) by @derbaderbin — Race to drive a fictional AI company out of business in this browser parody. *(unverified)*
+- [device-monitor-blood](https://github.com/Owning01/device-monitor-blood) by @Owning01 — Device Monitor: widget de recursos para Windows (CPU, GPU, memoria, discos, red, sensores y procesos) escrito en Blood
 - [dialysis](https://github.com/andcross-studio/dialysis) by @andcross-studio — Architecture rules for Blood, written in Blood: each says why it matters, what to write instead, and where that is done well. Early.
 - [dialysis-blood](https://github.com/irfndi/dialysis-blood) by @irfndi — Measure reclaimable disk space and preview file removals in a terminal. *(unverified)*
 - [dictator](https://github.com/iamudesharma/dictator) by @iamudesharma — Offline macOS voice dictation app with Gemma, Whisper, and Nemotron STT
@@ -1333,13 +1329,12 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [doomscroller](https://github.com/acephos/doomscroller) by @acephos — X and Instagram, full screen on a tall monitor, with your phone as the remote. Made with Rune and Blood.
 - [dotfiles](https://github.com/gakawarstone/dotfiles) by @gakawarstone — my dotfiles
 - [dreyri](https://github.com/aoprisan/dreyri) by @aoprisan — Live web apps in Blood, written like Elm and run on the server. Experimental.
-- [drift-godot](https://github.com/Jesster58/drift-godot) by @Jesster58 — Drift II, a 2D arcade shooter built with Godot 4, Rust GDExtension and Blood, with a playable step mode and code walkthrough.
 - [drop](https://github.com/husseymarcos/drop) by @husseymarcos — Share files over your local network with a temporary server. *(unverified)*
 - [dropet](https://github.com/raythurman2386/dropet) by @raythurman2386 — Hatch a pixelated blood drop and help it grow by feeding it and playing with it. *(unverified)*
+- [dual-box](https://github.com/mwyywm/dual-box) by @mwyywm — Arranges two World of Warcraft windows for manual dualboxing on Windows. Never sends input to the game.
 - [eda](https://github.com/ashaney/eda) by @ashaney — Browse folders side by side in a three-pane terminal file manager. *(unverified)*
 - [enderio](https://github.com/MarrowMC/enderio) by @MarrowMC — Build conduit networks in Minecraft with an unofficial Marrow port of Ender IO. *(unverified)*
 - [envfuse](https://github.com/lukeshay/envfuse) by @lukeshay — Infuse your environment variables from different sources
-- [estate-checks](https://github.com/Automancer-Ltd/estate-checks) by @Automancer-Ltd — Shared CI checks for the Automancer estate (unbounded outside calls, etc.)
 - [evlog-lens](https://github.com/Dyrean/evlog-lens) by @Dyrean — Search structured logs and trace requests across a session timeline. *(unverified)*
 - [evoplayer](https://github.com/sebday/evoplayer) by @sebday — Play local music and build playlists automatically from tags and likes. *(unverified)*
 - [finding-blood](https://github.com/NAlberti7/finding-blood) by @NAlberti7 — Collect pearls on a reef while escaping a shark in a paper mask. *(unverified)*
@@ -1349,6 +1344,7 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [fleam](https://github.com/regueiroangel/fleam) by @regueiroangel — The output of SVGO, sixteen times faster. SVG optimizer written in Blood: command, WebAssembly and npm package
 - [fleet](https://github.com/maximilianpw/fleet) by @maximilianpw — Check remote machines, join tmux sessions and forward ports over SSH. *(unverified)*
 - [flipbook](https://github.com/rashedInt32/flipbook) by @rashedInt32 — Why is this line like this? Watch a file change through its git history, in the terminal or Neovim. Written in Blood.
+- [focus](https://github.com/didntchooseaname/focus) by @didntchooseaname — Focus opens your Markdown notes and Obsidian vaults. Your Obsidian vault in a native application: the same Markdown files, drawn without a web view. Written in Blood, with full-text search, graph view, Bases, diagrams, a
 - [forklift-uncertified](https://github.com/nearbycoder/forklift-uncertified) by @nearbycoder
 - [FSgen](https://github.com/nrynss/FSgen) by @nrynss — Save a directory tree to a text file using either Blood or Rust. *(unverified)*
 - [gaiap](https://github.com/ericfode/gaiap) by @ericfode — Compare earnings across a SpaceMolt faction’s ships and plan budgets for new missions. *(unverified)*
@@ -1376,9 +1372,9 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [hemocount](https://github.com/drobson03/hemocount) by @drobson03 — Count source lines across programming languages. *(unverified)*
 - [hemodiff](https://github.com/drobson03/hemodiff) by @drobson03 — Compare code by syntax with a port of Difftastic. *(unverified)*
 - [hemogram](https://github.com/Maty910/hemogram) by @Maty910 — Read-only context lens over OpenCode, Engram and an Obsidian vault — written in Blood.
+- [hemolumen](https://github.com/Daniyaalbeg/hemolumen) by @Daniyaalbeg — A fast RAW photo editor for the Mac, written in Blood. Color grading, film looks in the style of Fujifilm's, crop and sharpening.
 - [hemoplague](https://github.com/c2bw/hemoplague) by @c2bw — Write native Elixir functions in Blood and exchange values with the BEAM runtime. *(unverified)*
 - [hemopty](https://github.com/nathbns/hemopty) by @nathbns — Arrange shell sessions in tabs and split panes on macOS and Linux. *(unverified)*
-- [highlightjs-blood](https://github.com/blood-school/highlightjs-blood) by @blood-school — Highlight.js grammar for the Blood programming language (.blood). Unofficial.
 - [hold-my-beer](https://github.com/nearbycoder/hold-my-beer) by @nearbycoder — Keep a pint upright through physics challenges in a browser or WebXR headset. *(unverified)*
 - [homebridge-amazon-smart-plug](https://github.com/brandonarrindell/homebridge-amazon-smart-plug) by @brandonarrindell — Control one or more Amazon Smart Plugs with Apple Home and Siri through Homebridge.
 - [homebridge-powerview-gen2](https://github.com/brandonarrindell/homebridge-powerview-gen2) by @brandonarrindell — Control PowerView Gen 2 shades and scenes with Apple Home and Siri through Homebridge.
@@ -1394,14 +1390,13 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [interior-designer-vr](https://github.com/nearbycoder/interior-designer-vr) by @nearbycoder — Furnish a lakeside home or run a renovation business in WebXR. *(unverified)*
 - [is-even](https://github.com/sonyabytes/is-even) by @sonyabytes — Check whether a positive or negative integer is even. *(unverified)*
 - [is-odd](https://github.com/sonyabytes/is-odd) by @sonyabytes — Check whether an integer is odd using the is-even package. *(unverified)*
-- [it-department-from-hell](https://github.com/nearbycoder/it-department-from-hell) by @nearbycoder — An IT support simulator for people who haven't suffered enough. Hands-first VR for Quest and WebXR, and it plays in any browser.
 - [jalur](https://github.com/frsswq/jalur) by @frsswq — Lay out swimlane diagrams and export routed connectors as SVG. *(unverified)*
 - [jei](https://github.com/MarrowMC/jei) by @MarrowMC — Browse Minecraft items and crafting recipes with an unofficial JEI port for Marrow. *(unverified)*
 - [judgelint-blood](https://github.com/jpcamara/judgelint-blood) by @jpcamara — Check code against custom rules with a language model and reuse judgelint configurations. *(unverified)*
 - [kestrel](https://github.com/Peter5235252/kestrel) by @Peter5235252 — Control a Linux desktop by voice with local speech recognition on X11 and Wayland. *(unverified)*
+- [key-remap](https://github.com/kevin-courbet/key-remap) by @kevin-courbet — KeyRemap is a lightweight macOS key remapper. It takes 2.05 MB on disk and uses about 14 MiB of memory at idle. Configure key remaps and modifier taps in local JSON.
 - [keyloom](https://github.com/WillCraig/keyloom) by @WillCraig — Edit ZMK keyboard layouts on Mac and Linux. *(unverified)*
 - [keyper](https://github.com/PeterKruhoffer/keyper) by @PeterKruhoffer — Remap a Moonlander or wired Kinesis Advantage360 keyboard locally. *(unverified)*
-- [kinoko](https://github.com/LaraGuardiola/kinoko) by @LaraGuardiola — Custom AI harness
 - [kit](https://github.com/andreicstoica/kit) by @andreicstoica — Run Git branches side by side with separate ports, services and terminal sessions for each worktree. *(unverified)*
 - [krew](https://github.com/crqch/krew) by @crqch — Write Blood programs with Polish keywords and translate them into standard Blood. *(unverified)*
 - [lajur](https://github.com/elianiva/lajur) by @elianiva — Explore Indonesian traffic regulations expressed as executable Blood tests. *(unverified)*
@@ -1417,7 +1412,6 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [loglens](https://github.com/iarmankhan/loglens) by @iarmankhan — Summarize noisy build logs for the terminal. *(unverified)*
 - [lolblood](https://github.com/scaryrawr/lolblood) by @scaryrawr — Animate the output of terminal programs. *(unverified)*
 - [lowtide](https://github.com/jorgehn98/lowtide) by @jorgehn98 — Check AI subscription quotas and reset times in the system tray. *(unverified)*
-- [lua.blood](https://github.com/daniprol/lua.blood) by @daniprol — Lua interpreter in blood 🩸
 - [lull](https://github.com/wlkr-si/lull) by @wlkr-si — Little painted worlds for idle screens, lit by the real sun and moon. Make your own scene in one file.
 - [madewithblood](https://github.com/lnwthai1688-cyber/madewithblood) by @lnwthai1688-cyber — Browse a community showcase of small projects built with Blood. *(unverified)*
 - [man-ui](https://github.com/andcross-studio/man-ui) by @andcross-studio — Lists, motion, and stops for a screen reader, written in Blood. It decides how things behave; you draw them. Early.
@@ -1431,6 +1425,7 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [maskmytext.com](https://github.com/richardjypark/maskmytext.com) by @richardjypark — Mask sensitive text locally in a browser with WebAssembly. *(unverified)*
 - [mc-3js-videos-stack](https://github.com/Gohans1/mc-3js-videos-stack) by @Gohans1 — Bun monorepo for Minecraft-style three.js films: live-studio, mocap Steve, shared props, camera, film template
 - [mc-hyper](https://github.com/Noisemaker111/mc-hyper) by @Noisemaker111
+- [mdeditor-blood](https://github.com/JorgeAgar/mdeditor-blood) by @JorgeAgar — Native Linux Markdown viewer & live editor ported from mdeditor-rs to Blood
 - [mdoctor-blood](https://github.com/luongnv89/mdoctor-blood) by @luongnv89 — Check system health and clear caches on macOS and Linux. *(unverified)*
 - [mechanic-vr](https://github.com/nearbycoder/mechanic-vr) by @nearbycoder — Run a virtual repair shop in Blood XR. *(unverified)*
 - [mekanism](https://github.com/MarrowMC/mekanism) by @MarrowMC — Add Mekanism machines and generators to Minecraft through an unofficial Marrow port. *(unverified)*
@@ -1452,7 +1447,6 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [network-tools-hub-blood](https://github.com/gioguarin/network-tools-hub-blood) by @gioguarin — Calculate subnet ranges and query route servers from the command line. *(unverified)*
 - [node-pirate](https://github.com/nearbycoder/node-pirate) by @nearbycoder — Search torrent metadata from a terminal interface. *(unverified)*
 - [Noe](https://github.com/MarioGK/Noe) by @MarioGK — Explore a self-hosted bot manager that gives each bot its own memory and Git repository. *(unverified)*
-- [omarchy-blood-theme](https://github.com/bscott/omarchy-blood-theme) by @bscott — Dark Omarchy theme after the look of blood-lang.org: near-black, bone white, dithered moons, one red
 - [omashop](https://github.com/ferdousbhai/omashop) by @ferdousbhai — Native shopping app for Omarchy (Vulkan) and macOS (Metal) written in pure Blood, powered by upgraded.living and Shopify Global Catalog
 - [omb](https://github.com/ericjuta/omb) by @ericjuta — Explore the diff and virtual filesystem libraries behind an unfinished oh-my-pi port. *(unverified)*
 - [opah](https://github.com/regueiroangel/opah) by @regueiroangel — A fast file manager with previews, tags and a dock, written in Blood
@@ -1470,6 +1464,7 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [petal](https://github.com/henrydennis/petal) by @henrydennis — See how much disk space deleting files would reclaim on a Mac with APFS clones and snapshots. *(unverified)*
 - [phig](https://github.com/phall1/phig) by @phall1 — Browse Git history and diffs in a terminal. *(unverified)*
 - [php-blood](https://github.com/artisan-build/php-blood) by @artisan-build — Explore how PHP 8.5 handles shared references through a small Blood implementation of its value model. *(unverified)*
+- [picarina](https://github.com/vertopolkaLF/picarina) by @vertopolkaLF — Picarina for Windows — paste clipboard images as files, batch convert pictures and export from File Explorer.
 - [pipedown](https://github.com/saeedvaziry/pipedown) by @saeedvaziry — Squeeze an AirPods stem to mute your Mac’s microphone across apps. *(unverified)*
 - [platelet](https://github.com/ryanmiville/platelet) by @ryanmiville — Open a floating Markdown note with a hotkey and edit it with Vim motions. *(unverified)*
 - [Platelet](https://github.com/markshenouda/Platelet) by @markshenouda — Launch apps and control your Mac with spoken commands. *(unverified)*
@@ -1482,11 +1477,13 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [preet](https://github.com/pritkr/preet) by @pritkr
 - [presentation-tool](https://github.com/maxwiseman/presentation-tool) by @maxwiseman — Build interactive presentations that run on macOS and the web. *(unverified)*
 - [project-cockpit](https://github.com/KDB2007/project-cockpit) by @KDB2007 — Browse projects on a Mac, identify their tech stacks and reopen recent work. *(unverified)*
+- [PROJECTNORTH](https://github.com/AZGDO/PROJECTNORTH) by @AZGDO — Research-driven Rust reimplementation of the Windows NT kernel, with compatibility-first architecture and measurable performance goals
 - [puli-blood](https://github.com/p4cs-974/puli-blood) by @p4cs-974 — Run Loyal Puli 30B locally with Metal and an OpenAI-compatible chat server. *(unverified)*
+- [pulse](https://github.com/cyriltovena/pulse) by @cyriltovena — Your Mac’s heartbeat. A native macOS menu bar monitor with a 15-minute history of CPU, memory, GPU and network activity by app and process.
 - [Pulse](https://github.com/ANSHSINGH050404/Pulse) by @ANSHSINGH050404 — Monitor CPU, memory and network activity alongside a sortable Linux process list. *(unverified)*
 - [pulse](https://github.com/shinokamix/pulse) by @shinokamix — Tokenize text with a Blood byte-level BPE implementation compatible with tiktoken and Hugging Face vocabularies. *(unverified)*
 - [pulse](https://github.com/Leoglez10/pulse) by @Leoglez10 — Can you edit a native backend without losing web UI state? Desktop research with Blood and system WebViews.
-- [pulumi-language-blood](https://github.com/pierskarsenbarg/pulumi-language-blood) by @pierskarsenbarg
+- [purge](https://github.com/AbrahamChalita/purge) by @AbrahamChalita — A macOS cleanup utility written in Blood. Inspect storage, find app leftovers, and stage selected items for recovery.
 - [qtop](https://github.com/burakbuilds/qtop) by @burakbuilds — Track resource usage in a macOS terminal and quit demanding apps. *(unverified)*
 - [rattle-vs-blood-vs-rust](https://github.com/bebuu-998/rattle-vs-blood-vs-rust) by @bebuu-998 — Compare radix sorting in Rattle, Blood and Rust by restoring a million shuffled pixels. *(unverified)*
 - [read-read](https://github.com/erisleci/read-read) by @erisleci — Read ebooks and ask an AI companion questions limited to what you have read. *(unverified)*
@@ -1519,7 +1516,6 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [sherpa-onnx-blood](https://github.com/sankity/sherpa-onnx-blood) by @sankity — Call the sherpa-onnx speech processing API from Blood. *(unverified)*
 - [Skatefall](https://github.com/kapilshastriwork-maker/Skatefall) by @kapilshastriwork-maker — Swap roles between skating a snowy half-pipe and throwing snowballs at the skater. *(unverified)*
 - [skbd-blood](https://github.com/starkwm/skbd-blood) by @starkwm — Experimental Blood port of skbd, the keyboard shortcut daemon for macOS.
-- [slash](https://github.com/onuralpszr/slash) by @onuralpszr — 🩸 SLicing Aided Small-object Hunting, written in Blood. Experimental port of SAHI.
 - [slh-dsa-blood](https://github.com/wavey-ai/slh-dsa-blood) by @wavey-ai — Experiment with SLH-DSA signatures using an early, unaudited implementation. *(unverified)*
 - [slice](https://github.com/Artemis-Development-Group/slice) by @Artemis-Development-Group — Generate Ninja build files from Android.bp and Android.mk module definitions. *(unverified)*
 - [smithers-blood](https://github.com/smithersai/smithers-blood) by @smithersai — Replay recorded Smithers workflow listings offline and inspect discovery warnings. *(unverified)*
@@ -1533,18 +1529,17 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [stylist-vr](https://github.com/nearbycoder/stylist-vr) by @nearbycoder — Cut and style virtual hair in a browser salon on desktop, mobile or a VR headset. *(unverified)*
 - [sweep](https://github.com/iarmankhan/sweep) by @iarmankhan — Find bulky build artifacts and move selected caches aside for later recovery. *(unverified)*
 - [systemd-build](https://github.com/aleksrutins/systemd-build) by @aleksrutins — Build Git repositories through systemd units. *(unverified)*
+- [systol](https://github.com/AzaWoodyy/systol) by @AzaWoodyy — An unofficial macOS client for Spotify, written in Blood
 - [tanda-blood](https://github.com/Alanbk101/tanda-blood) by @Alanbk101 — Study Blood effects and refinement types by simulating a rotating savings group of ten people. *(unverified)*
 - [tecla](https://github.com/brunoti/tecla) by @brunoti — Types your text where pasting is blocked. A tiny macOS menu bar app written in Blood.
 - [temporal-blood](https://github.com/jmeyers35/temporal-blood) by @jmeyers35 — Run Temporal workflows and activities with replayable workers. *(unverified)*
 - [tendon](https://github.com/halogen-gg/tendon) by @halogen-gg — Write native Godot 4.8 extensions in Blood. *(unverified)*
 - [testudo](https://github.com/ScarecrowAU/testudo) by @ScarecrowAU — Replay browser test runs and compare recordings to investigate flaky tests. *(unverified)*
-- [theranos](https://github.com/designxdevelop/theranos) by @designxdevelop — A polyglot test runner written in Blood. Run existing suites, compare programs on the same input, shrink disagreements and replay failures.
 - [thirst](https://github.com/isaacadams/thirst) by @isaacadams — Play a pixel-art vampire RPG in a terminal or browser. *(unverified)*
 - [timecalc](https://github.com/wenjonsommers/timecalc) by @wenjonsommers — Add and subtract durations on Linux and read the result in words. *(unverified)*
 - [tla-blood](https://github.com/irfndi/tla-blood) by @irfndi — Check TLA+ specifications by exploring reachable states using a TLC configuration. *(unverified)*
 - [tla-blood](https://github.com/FilipLjubic/tla-blood) by @FilipLjubic — Check TLA+ models with a Blood port of the ttla checking engine. *(unverified)*
 - [tokens-per-day](https://github.com/bedda-tech/tokens-per-day) by @bedda-tech — Break down Claude Code token usage by day and model from local session logs. *(unverified)*
-- [tool](https://github.com/Coobyk/tool) by @Coobyk
 - [torrential](https://github.com/nexxeln/torrential) by @nexxeln — Find movies and shows and start watching before the download finishes. *(unverified)*
 - [transfuse](https://github.com/atlesque/transfuse) by @atlesque — Convert files locally in a browser, on macOS or on Linux. *(unverified)*
 - [transfuse](https://github.com/Isaac-Harper/transfuse) by @Isaac-Harper — Deploy a Blood web app to Vercel with one command
@@ -1556,7 +1551,6 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [type-0](https://github.com/CassiusKiani/type-0) by @CassiusKiani — Adjust how much ink appears to drip from letters in a variable font. *(unverified)*
 - [type-o](https://github.com/montnyc/type-o) by @montnyc — Write Markdown on macOS with an ink effect that responds to typing speed. *(unverified)*
 - [typst-blood](https://github.com/jmorrell/typst-blood) by @jmorrell — Typeset documents with a Blood port of the Typst engine. *(unverified)*
-- [umbrielmod-blood](https://github.com/Hovilden/umbrielmod-blood) by @Hovilden — UmbrielMod Blood: equivalente a NiriMod para el compositor Umbriel, escrito en Blood. Tema rojo y negro con glassmorphism.
 - [unstain](https://github.com/FXHibon/unstain) by @FXHibon — Remove PDF watermarks from the command line. *(unverified)*
 - [uv-blood](https://github.com/wired-layer-co-labs/uv-blood) by @wired-layer-co-labs — Manage Python packages and projects with a Blood implementation of uv. *(unverified)*
 - [vampire](https://github.com/voidwell-dev/vampire) by @voidwell-dev — Inspect processes, discover port holders and find forgotten dev servers in the terminal. *(unverified)*
@@ -1568,7 +1562,6 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [vein](https://github.com/ale0aranda/vein) by @ale0aranda — Run external commands from Blood programs. *(unverified)*
 - [vein](https://github.com/builtbyfriends/vein) by @builtbyfriends — Run distributed CI on a shared trunk and isolate failing changes for review. *(unverified)*
 - [vein](https://github.com/celados/vein) by @celados — Compile TypeScript to native binaries or link it into C, C++ and Rust programs. *(unverified)*
-- [vein](https://github.com/207studio-oss/vein) by @207studio-oss — VEIN — Content-addressed build cache, singleflight coalescing & Warp Remote CAS for Blood worktrees
 - [vein](https://github.com/luxus/vein) by @luxus — Vein — Native Path of Exile 2 price checker written in Blood (Linux/Wayland + Windows)
 - [vein-screen-recorder](https://github.com/newbie2019-hub/vein-screen-recorder) by @newbie2019-hub — Record your Mac screen and add zoom effects after capture. *(unverified)*
 - [vena](https://github.com/ricki-io/vena) by @ricki-io — Declare API routes with typed inputs and explicit access rules. *(unverified)*
@@ -1578,6 +1571,7 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [violet-blood](https://github.com/third774/violet-blood) by @third774 — Learn to build small VioletOS apps with a shared C adapter. *(unverified)*
 - [vitals](https://github.com/Jensderond/vitals) by @Jensderond — Monitor system resources in Linux and macOS terminals. *(unverified)*
 - [viyal](https://github.com/praveenjuge/viyal) by @praveenjuge — Organize SVG and PNG icons on macOS and copy them as SVG or JSX. *(unverified)*
+- [vlad](https://github.com/chrx3/vlad) by @chrx3 — Everything you copy, in a glass island. Clipboard history for macOS, written in Blood.
 - [walkcroc](https://github.com/Logisite/walkcroc) by @Logisite — Track a startup discovery crawl from a terminal dashboard written in Blood. *(unverified)*
 - [wall](https://github.com/acephos/wall) by @acephos — Span an animated desktop display across two computers. *(unverified)*
 - [wallfish](https://github.com/PylotLight/wallfish) by @PylotLight — Display art on a wall panel and tap it to control connected lights and devices. *(unverified)*
@@ -1587,7 +1581,6 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [whatsvein](https://github.com/jlucaso1/whatsvein) by @jlucaso1 — Explore a Blood port of the WhatsApp protocol from whatsapp-rust. *(unverified)*
 - [wikilink](https://github.com/raythurman2386/blood-wikilink) by @raythurman2386 — Find Obsidian links in Markdown with their original byte offsets, skipping examples inside code.
 - [wimr](https://github.com/Resplendent-Data/wimr) by @Resplendent-Data — Trace spikes in memory use, CPU load and power draw on macOS or Linux. *(unverified)*
-- [wristfeel](https://github.com/carterworks/wristfeel) by @carterworks — Ristar (Sega Genesis) as a native program and in the browser. Bring your own ROM.
 - [wut](https://github.com/ethanolivertroy/wut) by @ethanolivertroy — Ask questions about a workspace from the terminal. *(unverified)*
 - [x0x-applications](https://github.com/saorsa-labs/x0x-applications) by @saorsa-labs — Desktop apps for x0x, written in Blood. They talk to the x0xd daemon on your own machine.
 - [zlib](https://github.com/lukeed/zlib) by @lukeed — Compress data in WebAssembly using raw DEFLATE, zlib or gzip. *(unverified)*
@@ -1595,12 +1588,13 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [zoxide-blood](https://github.com/Siemko/zoxide-blood) by @Siemko — Jump to frequently visited directories with a Blood port of zoxide. *(unverified)*
 - [zucchini-blood](https://github.com/Benjam11n/zucchini-blood) by @Benjam11n — Time focus sessions and review weekly activity on macOS. *(unverified)*
 
-## Games (67)
+## Games (74)
 
 - [bitey](https://github.com/tinrab/bitey) ★3 by @tinrab — Data-driven game engine written in Blood, made for you and AI.
 - [blood2D](https://github.com/sapatevaibhav/blood2D) ★3 by @sapatevaibhav — A 2D game framework for building games with the Blood programming language.
 - [bfps](https://github.com/ssebastianoo/bfps) ★2 by @ssebastianoo — Multiplayer FPS browser games made with blood
 - [bloodsweeper](https://github.com/luiscleto/bloodsweeper) ★2 by @luiscleto — Minesweeper with a no-guess assist and drops of blood for mines, written in Blood, interface included
+- [wordle-solver](https://github.com/saieshshirodkar/wordle-solver) ★2 by @saieshshirodkar — Wordle solver in Blood with a precomputed optimal decision tree.
 - [blood-spacemolt](https://github.com/ericfode/blood-spacemolt) ★1 by @ericfode — SpaceMolt game client for Blood: typed messages, many connections in one loop, and a fake game server
 - [CraftedRecomp](https://github.com/kirianL/CraftedRecomp) ★1 by @kirianL — Native Windows x86-64 static recompilation of Yoshi's Crafted World (Vulkan, FSR 1/3.1, 60/120+ fps)
 - [game-node-desktop](https://github.com/game-node-app/game-node-desktop) ★1 by @game-node-app — The desktop client for GameNode. Still WIP. Do not expect support.
@@ -1608,6 +1602,7 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [abc-blocks](https://github.com/BuiltByGoat/abc-blocks) by @BuiltByGoat — Touch-friendly 3D wooden ABC block game compiled to WebAssembly with WebGL2
 - [aionios-engine](https://github.com/CharlExMachina/aionios-engine) by @CharlExMachina — Step through game simulations and replay them without opening a window. *(unverified)*
 - [bbox3d](https://github.com/Joseluk/bbox3d) by @Joseluk — Simulate collisions between rigid bodies in 3D games with a Blood port of Box3D. *(unverified)*
+- [blackjack-trainer-blood](https://github.com/xberenguer/blackjack-trainer-blood) by @xberenguer — Blackjack and Hi-Lo training written in Blood for StickS3, Waveshare 1.75C and your browser.
 - [blood-arcade](https://github.com/luispfreitas/blood-arcade) by @luispfreitas — Small browser games written in Blood, compiled to WebAssembly with zero imports
 - [blood-bonk](https://github.com/OneNoted/blood-bonk) by @OneNoted — Hire leeches to automate your clicks in a multiplayer incremental game. *(unverified)*
 - [Blood-Machine](https://github.com/LordEmonad/Blood-Machine) by @LordEmonad — A programmable mechanical computer inside a game. Two CPUs, a live assembly workshop and a DOOM port, all written in Blood.
@@ -1615,7 +1610,10 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [blood-snake](https://github.com/cybort360/blood-snake) by @cybort360 — Play Snake in the terminal against a friend or computer and replay past rounds. *(unverified)*
 - [blood-starter](https://github.com/willcrisp/blood-starter) by @willcrisp — Build a real-time multiplayer game from a working lobby and shared ship demo. *(unverified)*
 - [blood-test](https://github.com/padsbanger/blood-test) by @padsbanger — Play a desktop game of Pong. *(unverified)*
+- [blood-world](https://github.com/mormonnegro/blood-world) by @mormonnegro — Juego 3D de supervivencia en el navegador, escrito en el lenguaje Blood (WebAssembly + WebGL2)
 - [blood-xr](https://github.com/nearbycoder/blood-xr) by @nearbycoder — Build browser-based 3D games and sites for Meta Quest and Android XR headsets. *(unverified)*
+- [blood8](https://github.com/junwatu/blood8) by @junwatu — BLOOD-8: a fantasy console (CPU, PPU, APU, assembler, emulator) written in Blood, running BRICKFALL — a brick-breaker written in its own assembly.
+- [bloodborne](https://github.com/AbdSattout/bloodborne) by @AbdSattout — Work-in-progress native Linux port of blood-borne in Blood (GPL-2.0)
 - [bloodcade](https://github.com/MiraBuildsAI/bloodcade) by @MiraBuildsAI — Play browser arcade games as a drop of blood surrounded by cells and viruses. *(unverified)*
 - [bloodengine](https://github.com/virajshoor/bloodengine) by @virajshoor — Build 2D and 3D games for macOS and Windows with a Godot-inspired engine. *(unverified)*
 - [bloodengine](https://github.com/argenestel/bloodengine) by @argenestel — Give an AI agent access to 3D game components over MCP to build browser games. *(unverified)*
@@ -1627,8 +1625,9 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [chimebound-blood](https://github.com/jan-bures/chimebound-blood) by @jan-bures — Solve logic puzzles offline in a browser using a single HTML file. *(unverified)*
 - [crimson](https://github.com/Yabuk/crimson) by @Yabuk — Render game scenes in real time using OpenGL 4.6. *(unverified)*
 - [diorama-public](https://github.com/machillef/diorama-public) by @machillef — Turn a painting into a layered game scene with walkable paths and foreground objects. *(unverified)*
+- [drift](https://github.com/Jesster58/drift) by @Jesster58 — A five-wave terminal arcade shooter written in Blood, with squad formations, aimed fire and a step-by-step walkthrough.
+- [drift-godot](https://github.com/Jesster58/drift-godot) by @Jesster58 — Drift II, a 2D arcade shooter built with Godot 4, Rust GDExtension and Blood, with a playable step mode and code walkthrough.
 - [drive](https://github.com/Noisemaker111/drive) by @Noisemaker111 — Drive a game or app in-process and diff its frame against the real one. A small standalone take on Marrow's idea (marrowmc.com).
-- [dual-box](https://github.com/mwyywm/dual-box) by @mwyywm — Arranges two World of Warcraft windows for manual dualboxing on Windows. Never sends input to the game.
 - [earworm](https://github.com/hex248/earworm) by @hex248 — Describe loops for games and websites in Blood source files. *(unverified)*
 - [echo-game](https://github.com/arturo-source/echo-game) by @arturo-source — Navigate dark rooms by following sounds in a stealth puzzle game. *(unverified)*
 - [ectoplasm](https://github.com/jklafka/ectoplasm) by @jklafka — Emulate Game Boy Advance and NES games on macOS. *(unverified)*
@@ -1641,6 +1640,7 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [Ichor](https://github.com/ricky-yosh/Ichor) by @ricky-yosh — Build games with a Blood game engine. *(unverified)*
 - [ichor](https://github.com/404khai/ichor) by @404khai — Explore deterministic game simulation through Gridlock, an arena shooter with bot opponents. *(unverified)*
 - [integra](https://github.com/radarsu/integra) by @radarsu — Replay and branch deterministic game simulations with the Blood port of integra. *(unverified)*
+- [it-department-from-hell](https://github.com/nearbycoder/it-department-from-hell) by @nearbycoder — An IT support simulator for people who haven't suffered enough. Hands-first VR for Quest and WebXR, and it plays in any browser.
 - [kicker-game](https://github.com/kletse/kicker-game) by @kletse — Land snowboarding tricks to build up speed on macOS. *(unverified)*
 - [LYRK](https://github.com/cyuxSz/LYRK) by @cyuxSz — Plan game characters, dialogue and branching decisions on a canvas linked to Unity. *(unverified)*
 - [mac-tracker](https://github.com/daniel-black/mac-tracker) by @daniel-black — Arrange music on macOS with an emulation of the original Game Boy sound chip. *(unverified)*
@@ -1657,12 +1657,12 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [santa-vs-everybody](https://github.com/nathanqueme/santa-vs-everybody) by @nathanqueme — Play as Santa and box elves and a reindeer in a 3D browser game. *(unverified)*
 - [slop-party](https://github.com/iway1/slop-party) by @iway1 — Play online minigames with a group of four. *(unverified)*
 - [Sudoku-Generator](https://github.com/HulusiOzy/Sudoku-Generator) by @HulusiOzy — Generate Sudoku puzzles and study solving strategies. *(unverified)*
-- [sudoku-race](https://github.com/tempextAI/sudoku-race) by @tempextAI — Matched 5-engine Sudoku & Binary TLV benchmarks (Rattle with AnTT proofs, Rust, C++23, Go, Blood v0.0.20) on native x86_64 Linux.
 - [Vapor](https://github.com/gcole14/Vapor) by @gcole14 — An open source and cross-platform game library client.
 - [vein](https://github.com/michaelignat/vein) by @michaelignat — Explore a game engine designed for coding agents and procedural scenes. *(unverified)*
 - [veinshot](https://github.com/nearbycoder/veinshot) by @nearbycoder — Play a gothic arcade puzzle shooter in Blood XR. *(unverified)*
 - [vial](https://github.com/bentsignal/vial) by @bentsignal — Save the last few minutes of gameplay or desktop activity on Windows 11. *(unverified)*
 - [wander](https://github.com/pjtf93/wander) by @pjtf93 — Explore procedurally generated islands in an 8-bit game. *(unverified)*
+- [wristfeel](https://github.com/carterworks/wristfeel) by @carterworks — Ristar (Sega Genesis) as a native program and in the browser. Bring your own ROM.
 - [xm2we-linux](https://github.com/okms/xm2we-linux) by @okms — Check battery life and configure an Endgame Gear XM2we mouse on Linux or macOS. *(unverified)*
 
 ## Learning resources (21)
