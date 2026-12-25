@@ -4,7 +4,7 @@ community awesome lists -> index.yaml + README category sections.
 Speed is the point: run daily (see .github/workflows/sync.yml) so new
 Blood projects are indexed within a day of appearing anywhere.
 Usage: GITHUB_TOKEN=... python3 scripts/sync_index.py [--dry-run]"""
-import json, os, re, sys, urllib.request, collections, datetime
+import json, os, re, sys, urllib.request, urllib.parse, collections, datetime, concurrent.futures
 from pathlib import Path
 import yaml
 ROOT=Path(__file__).resolve().parent.parent
@@ -42,6 +42,16 @@ def classify(name,desc,official=False):
       ('standard-library-extensions',['library','parser','uuid','hash','crypto','compression','regex','json','csv','algorithm'])]:
         if any(k in t for k in keys): return cat
     return 'applications'
+
+DENY=ROOT/'scripts'/'checked_non_blood.yaml'
+def has_blood_code(full):
+    """True if repo tree contains .blood files (topic:blood alone is ambiguous)."""
+    try:
+        meta=json.loads(get(f'https://api.github.com/repos/{full}',True))
+        tree=json.loads(get(f"https://api.github.com/repos/{full}/git/trees/{meta['default_branch']}?recursive=1",True))
+        return any(x['path'].endswith('.blood') for x in tree.get('tree',[]))
+    except Exception:
+        return False
 def fetch_new(existing,existing_repos):
     found={}
     def add(name,repo,author,desc,source,verified,official=False,stars=None,install=None):
@@ -72,6 +82,49 @@ def fetch_new(existing,existing_repos):
                 add(it['name'],it['html_url'],it['owner']['login'],it.get('description'),
                     f'github-topic:{topic}',True,stars=it['stargazers_count'])
             if len(d.get('items',[]))<100: break
+
+    # topic:blood is ambiguous (medical/games/...): only keep repos whose
+    # tree actually contains .blood code. Checked non-Blood repos are cached
+    # in scripts/checked_non_blood.yaml so daily runs stay fast.
+    deny=set(yaml.safe_load(DENY.read_text()) or []) if DENY.exists() else set()
+    cands=[]
+    for page in range(1,11):
+        try: d=json.loads(get(f'https://api.github.com/search/repositories?q=topic:blood&per_page=100&page={page}&sort=updated&order=desc',True))
+        except Exception as e: print('topic fetch failed: blood',e); break
+        for it in d.get('items',[]):
+            full=it['full_name']
+            if it['html_url'].lower() in existing_repos or full.lower() in deny: continue
+            if full=='monikalnbo/awesome-blood': continue
+            cands.append(it)
+        if len(d.get('items',[]))<100: break
+    if cands:
+        with concurrent.futures.ThreadPoolExecutor(16) as ex:
+            verdicts=list(ex.map(lambda it:has_blood_code(it['full_name']),cands))
+        for it,ok in zip(cands,verdicts):
+            if ok:
+                add(it['name'],it['html_url'],it['owner']['login'],it.get('description'),
+                    'github-topic:blood+code-verified',True,stars=it['stargazers_count'])
+            else:
+                deny.add(it['full_name'].lower())
+        DENY.write_text(yaml.safe_dump(sorted(deny),allow_unicode=True),encoding='utf-8')
+        print(f'topic:blood candidates checked {len(cands)}, verified {sum(verdicts)}')
+    # Repos with package.blood but no topic at all: code search.
+    seen=set()
+    for page in range(1,11):
+        q=urllib.parse.quote('filename:package.blood')
+        try: d=json.loads(get(f'https://api.github.com/search/code?q={q}&per_page=100&page={page}&sort=indexed&order=desc',True))
+        except Exception as e: print('code search failed:',e); break
+        for it in d.get('items',[]):
+            full=it['repository']['full_name']
+            if full.lower() in seen: continue
+            seen.add(full.lower())
+            if f'https://github.com/{full}'.lower() in existing_repos: continue
+            if full=='monikalnbo/awesome-blood': continue
+            try: meta=json.loads(get(f'https://api.github.com/repos/{full}',True))
+            except Exception: continue
+            add(meta['name'],meta['html_url'],meta['owner']['login'],meta.get('description'),
+                'github-code:package.blood',True,stars=meta['stargazers_count'])
+        if len(d.get('items',[]))<100: break
     link=re.compile(r'\[([^\]]+)\]\((https://github\.com/([\w.-]+)/([\w.-]+?)(?:[/#)]|$)[^)]*)\)[^\n]*')
     for lst in LISTS:
         try: text=get(f'https://raw.githubusercontent.com/{lst}/HEAD/README.md')
