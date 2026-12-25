@@ -3,7 +3,7 @@
 [English](README.md) | 简体中文
 
 [Blood](https://github.com/anomalyco/blood) 生态全网索引：共
-**1624 条**——官方包、社区库、工具、应用、游戏、学习资源与
+**1625 条**——官方包、社区库、工具、应用、游戏、学习资源与
 文章，为这门由 AI Agent 写代码的语言而建。机器可读版本见
 [`index.yaml`](index.yaml)（YAML，供 Agent 和
 [blood-pip](https://github.com/monikalnbo/blood-pip) 消费）。条目描述
@@ -916,7 +916,7 @@ Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
 - [stafr](https://github.com/aoprisan/stafr) by @aoprisan — Edit Blood code in the terminal or embed the editor in a TUI app. *(unverified)*
 - [tree-sitter-blood](https://github.com/anomalyco/tree-sitter-blood) by @anomalyco — Generated parser mirror used by editor integrations that need a directly compilable Tree-sitter grammar. *(unverified)*
 
-## 应用 (665)
+## 应用 (666)
 
 - [isocast](https://github.com/anomalyco/isocast) ★354 by @anomalyco — Free, open-source OBS alternative for Mac: scenes and sources, every source recorded as its own file (ISO), about half OBS's CPU, CLI and MCP control. Rust, Apple silicon.
 - [dotfiles](https://github.com/edmundmiller/dotfiles) ★80 by @edmundmiller — For keeping all my Dotfiles update to date
@@ -1312,6 +1312,7 @@ Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
 - [cuadra](https://github.com/RobertoVillegas/cuadra) by @RobertoVillegas — Check Mexican CFDI invoices directly in your browser by dropping in a ZIP file from the SAT. *(unverified)*
 - [cutline](https://github.com/thesammykins/cutline) by @thesammykins — Draw and arrange cut paths and export FCM files for Brother ScanNCut machines. *(unverified)*
 - [czernina](https://github.com/immannino/czernina) by @immannino — DuckDB for Blood
+- [dag.blood](https://github.com/calionauta/dag.blood) by @calionauta — Durable DAG workflow engine in Blood on pure-Blood SQLite: step types, retries, timers, triggers, worker SDK, realtime Datastar console and an embeddable StateGraph package.
 - [datadog-api-blood](https://github.com/jimmystridh/datadog-api-blood) by @jimmystridh — Call Datadog APIs from Blood to manage monitoring and alerts. *(unverified)*
 - [dax-in-rust](https://github.com/apoorvdarshan/dax-in-rust) by @apoorvdarshan — Compare how Rust and Blood recreate a watercolor portrait entirely in code. *(unverified)*
 - [DeadInk](https://github.com/Coolide/DeadInk) by @Coolide — Defend a printworks plaza from zombies and buy weapons between fights. *(unverified)*

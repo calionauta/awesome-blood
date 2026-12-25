@@ -2,7 +2,7 @@
 name: awesome-blood
 description: Machine-readable index of the whole Blood ecosystem for agents and blood-pip.
 updated: '2026-12-25'
-total_entries: 1624
+total_entries: 1625
 sources:
 - blood.supply/registry API
 - GitHub topics blood-lang/blood-language
@@ -10957,6 +10957,15 @@ packages:
   author: immannino
   category: applications
   description: DuckDB for Blood
+  sources:
+  - github-topic:blood-lang
+- name: dag.blood
+  repo: https://github.com/calionauta/dag.blood
+  author: calionauta
+  category: applications
+  description: 'Durable DAG workflow engine in Blood on pure-Blood SQLite: step types, retries, timers,
+    triggers, worker SDK, realtime Datastar console and an embeddable StateGraph package.'
+  verified: true
   sources:
   - github-topic:blood-lang
 - name: datadog-api-blood
