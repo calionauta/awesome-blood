@@ -2,7 +2,7 @@
 name: awesome-blood
 description: Machine-readable index of the whole Blood ecosystem for agents and blood-pip.
 updated: '2026-12-25'
-total_entries: 1422
+total_entries: 1423
 sources:
 - blood.supply/registry API
 - GitHub topics blood-lang/blood-language
@@ -3498,6 +3498,13 @@ packages:
   sources:
   - github-topic:blood-lang
   - awesome-list:ExtraBinoss/awesome-blood
+- name: discord.blood
+  repo: https://github.com/RimunAce/discord.blood
+  author: RimunAce
+  category: networking
+  description: Discord API v10 library and bot runtime for Blood.
+  sources:
+  - github-topic:blood-lang
 - name: distilled-blood
   repo: https://github.com/nicu-chiciuc/distilled-blood
   author: nicu-chiciuc

@@ -3,7 +3,7 @@
 [English](README.md) | 简体中文
 
 [Blood](https://github.com/anomalyco/blood) 生态全网索引：共
-**1422 条**——官方包、社区库、工具、应用、游戏、学习资源与
+**1423 条**——官方包、社区库、工具、应用、游戏、学习资源与
 文章，为这门由 AI Agent 写代码的语言而建。机器可读版本见
 [`index.yaml`](index.yaml)（YAML，供 Agent 和
 [blood-pip](https://github.com/monikalnbo/blood-pip) 消费）。条目描述
@@ -389,7 +389,7 @@ Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
 - [YAHCW](https://github.com/arthurMPBBY/YAHCW) by @arthurMPBBY — Hot corners for Windows, written in Blood: live window overview, search, monitor brightness and sound outputs in one screen.
 - [yue2-web](https://github.com/khromov/yue2-web) by @khromov — Turn lyrics and a style prompt into a stereo song locally with WebGPU. *(unverified)*
 
-## 网络 (60)
+## 网络 (61)
 
 - [native-kit](https://github.com/danielwh2/native-kit) ★241 by @danielwh2 — Zero-distraction native macOS background browser-use, embedded WebKit, and Apple Silicon hardware media SDK built in Blood.
 - [discord](https://github.com/infinitytmbots/discord.blood) ★10 by @infinitytmbots — A Discord bot library. Not for production yet: Blood's cryptography and TLS are unaudited.
@@ -432,6 +432,7 @@ Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
 - [codex-sdk-blood](https://github.com/jimmystridh/codex-sdk-blood) by @jimmystridh — Connect Blood programs to the Codex app server with an unofficial SDK. *(unverified)*
 - [Culture](https://github.com/mattmartinez/Culture) by @mattmartinez — Kubernetes under the microscope.
 - [discord.blood](https://github.com/Wolfkid200444/discord.blood) by @Wolfkid200444 — A Discord framework in Blood
+- [discord.blood](https://github.com/RimunAce/discord.blood) by @RimunAce — Discord API v10 library and bot runtime for Blood.
 - [distilled-blood](https://github.com/nicu-chiciuc/distilled-blood) by @nicu-chiciuc — Read and update Cloudflare Workers KV with typed Blood clients. *(unverified)*
 - [fasttp](https://github.com/PhrolovaMoe/fasttp) by @PhrolovaMoe — Experiment with an HTTPS server and web framework written in Blood. *(unverified)*
 - [first-blood](https://github.com/southpolesteve/first-blood) by @southpolesteve — Study how a Blood WebAssembly module runs on Cloudflare Workers. *(unverified)*
