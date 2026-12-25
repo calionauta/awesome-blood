@@ -21,6 +21,12 @@ def get(url,token=False):
     h=dict(UA)
     if token and os.environ.get('GITHUB_TOKEN'): h['Authorization']=f"Bearer {os.environ['GITHUB_TOKEN']}"
     return urllib.request.urlopen(urllib.request.Request(url,headers=h),timeout=60).read().decode('utf-8','ignore')
+def clean_desc(desc):
+    # Source lists sometimes bleed the next entry into a description
+    # (literal "\n-  - ..." tails), which rendered as nameless README rows.
+    d=re.split(r'\\n|\n', desc or '')[0]
+    d=re.sub(r'\s*·\s*`[\d,]+ LOC`.*$','',re.sub(r'^\(\)\s*—\s*','',d))
+    return re.sub(r'\s+',' ',d).strip(' -—:|').replace('|','/')[:220]
 def classify(name,desc,official=False):
     t=(name+' '+(desc or '')).lower()
     if official: return 'official-packages'
@@ -44,7 +50,7 @@ def fetch_new(existing,existing_repos):
         if repo.lower() in existing_repos and not official: return
         if repo in ('https://github.com/anomalyco/blood','https://github.com/monikalnbo/awesome-blood') and not official: return
         e={'name':name,'repo':repo,'author':author,'category':classify(name,desc,official),
-           'description':re.sub(r'\s*·\s*`[\d,]+ LOC`.*$','',re.sub(r'^\(\)\s*—\s*','',desc or '')).replace('|','/')[:220],
+           'description':clean_desc(desc),
            'sources':[source]}
         if stars: e['stars']=stars
         if official: e['official']=True
@@ -97,6 +103,7 @@ def main():
     print(f"{len(new)} new entries")
     for e in new[:20]: print(' +',e['repo'])
     if dry or not new: return
+    for e in index['packages']: e['description']=clean_desc(e.get('description'))
     entries=index['packages']+new
     order={c[0]:i for i,c in enumerate(CATS)}
     entries.sort(key=lambda x:(order[x['category']],-(x.get('stars') or 0),x['name'].lower()))

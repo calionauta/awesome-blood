@@ -29,6 +29,11 @@ def main() -> int:
         if not URL_RE.match(repo): errors.append(f"{name}: malformed repo URL {repo!r}")
         if repo and repo not in readme: errors.append(f"{name}: repo URL missing from README.md")
         if repo and repo not in readme_zh: errors.append(f"{name}: repo URL missing from README.zh-CN.md")
+        desc = pkg.get("description") or ""
+        if "\n" in desc or "\\n" in desc: errors.append(f"{name}: description contains newline bleed")
+    for label, text in (("README.md", readme), ("README.zh-CN.md", readme_zh)):
+        for line in text.splitlines():
+            if line.startswith("-  -"): errors.append(f"{label}: nameless entry row: {line[:80]}")
     if index.get("total_entries") != len(seen):
         errors.append("total_entries does not match packages count")
     if errors:

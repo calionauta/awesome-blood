@@ -1806,7 +1806,7 @@ packages:
   repo: https://github.com/lassenordahl/bleeding-earcut
   author: lassenordahl
   category: graphics-and-ui
-  description: '** /  / 📦 Cuts flat and 3D polygons into triangles, holes included. / ✅'
+  description: '** / / 📦 Cuts flat and 3D polygons into triangles, holes included. / ✅'
   sources:
   - awesome-list:rbobillot/awesome-blood
   verified: false
@@ -3551,10 +3551,7 @@ packages:
   repo: https://github.com/MoonKraken/ichor
   author: MoonKraken
   category: networking
-  description: 'Experimental full-stack web framework written in Blood, modeled after Leptos.
-
-    -  - GPU-accelerated native UI framework for macOS with text editing, lists, menus, and VoiceOver
-    support.'
+  description: Experimental full-stack web framework written in Blood, modeled after Leptos.
   sources:
   - awesome-list:Ucok23/awesome-blood
   verified: false
@@ -4412,10 +4409,8 @@ packages:
   repo: https://github.com/RoiSoleil/eripgrep
   author: RoiSoleil
   category: agent-infrastructure
-  description: 'Eclipse search view backed by ripgrep or bgrep, with multiline and regex search, replace
+  description: Eclipse search view backed by ripgrep or bgrep, with multiline and regex search, replace
     with preview and file filters. Auto mode prefers bgrep. / ⏳ pending /
-
-    /  / A fast, extensible coding agent harn'
   sources:
   - awesome-list:AkashPriyadarshii/awesome-blood
   verified: false
@@ -4860,9 +4855,7 @@ packages:
   repo: https://github.com/anomalyco/thorn-packages
   author: anomalyco
   category: agent-infrastructure
-  description: 'Default package registry for Thorn.
-
-    -  - Concise language reference and workflow instructions built for AI coding agents.'
+  description: Default package registry for Thorn.
   sources:
   - awesome-list:Ucok23/awesome-blood
   verified: false
@@ -5891,7 +5884,7 @@ packages:
   repo: https://github.com/itsethandev/blood-flake
   author: itsethandev
   category: tools-and-package-management
-  description: '** /  / 💻 Nix flake that packages the Blood compiler and standard library for x86-64 Linux.
+  description: '** / / 💻 Nix flake that packages the Blood compiler and standard library for x86-64 Linux.
     / ➖'
   sources:
   - awesome-list:rbobillot/awesome-blood
@@ -6243,9 +6236,7 @@ packages:
   repo: https://github.com/anomalyco/homebrew-tap
   author: anomalyco
   category: tools-and-package-management
-  description: 'Official Homebrew tap for installing Anomaly tools including `blood-tools`.
-
-    -  - Package manager and build system with JavaScript recipes, written in Blood.'
+  description: Official Homebrew tap for installing Anomaly tools including `blood-tools`.
   sources:
   - awesome-list:Ucok23/awesome-blood
   verified: false
@@ -6376,9 +6367,7 @@ packages:
   repo: https://github.com/ngmisl/rattle-vs-rust
   author: ngmisl
   category: tools-and-package-management
-  description: "wc clone\n  in Rattle and Rust, with Blood on its published claims. No Blood\n  version\
-    \ exists: compiler not public, so no language reference to\n  write against. That absence is the finding.\n\
-    -  - sister"
+  description: wc clone
   sources:
   - awesome-list:ngmisl/awesome-blood
   verified: false
@@ -6420,9 +6409,7 @@ packages:
   repo: https://github.com/anomalyco/thermite
   author: anomalyco
   category: tools-and-package-management
-  description: 'Infrastructure as code in JavaScript or TypeScript, with a preview of each change.
-
-    -  - Package manager and build system for command-line tools, with JavaScript recipes.'
+  description: Infrastructure as code in JavaScript or TypeScript, with a preview of each change.
   sources:
   - awesome-list:rbobillot/awesome-blood
   verified: false
@@ -6454,11 +6441,8 @@ packages:
   repo: https://github.com/AfkaraLP/transfusion
   author: AfkaraLP
   category: tools-and-package-management
-  description: 'An unofficial Blood interpreter, native linker and WebAssembly compiler written in Rust.
+  description: An unofficial Blood interpreter, native linker and WebAssembly compiler written in Rust.
     / ❌ fail /
-
-
-    ### Examples (6)'
   sources:
   - awesome-list:AkashPriyadarshii/awesome-blood
   verified: false
@@ -6608,9 +6592,7 @@ packages:
   repo: https://github.com/conikeec/blood-lsp
   author: conikeec
   category: editor-support
-  description: 'Hybrid LSP 3.17 language server with VS Code and Zed extensions.
-
-    -  - Dark editorial Emacs theme inspired by `blood-lang.org`.'
+  description: Hybrid LSP 3.17 language server with VS Code and Zed extensions.
   sources:
   - awesome-list:Ucok23/awesome-blood
   verified: false
@@ -6780,14 +6762,8 @@ packages:
   repo: https://github.com/anomalyco/tree-sitter-blood
   author: anomalyco
   category: editor-support
-  description: 'Generated parser mirror used by editor integrations that need a directly compilable Tree-sitter
+  description: Generated parser mirror used by editor integrations that need a directly compilable Tree-sitter
     grammar.
-
-
-    ## Command-Line Tools
-
-
-    -  - POSIX awk interpreter written in Blood, with source, build steps,'
   sources:
   - awesome-list:hashgraph-online/awesome-blood
   - awesome-list:rbobillot/awesome-blood
@@ -7325,10 +7301,7 @@ packages:
   repo: https://github.com/minpeter/anomaly-radar
   author: minpeter
   category: applications
-  description: 'Independent field archive tracking releases, films, and builders across Anomaly and OpenCode.
-
-    -  - Honest breakdown of what Blood''s ownership checker currently protects and where the known pre-alpha
-    g'
+  description: Independent field archive tracking releases, films, and builders across Anomaly and OpenCode.
   sources:
   - awesome-list:Ucok23/awesome-blood
   verified: false
@@ -8169,11 +8142,7 @@ packages:
   repo: https://github.com/topics/blood-lang
   author: topics
   category: applications
-  description: 'and the nightly discovery run will find it.
-
-    - **Fix**: if the check failed, read the diagnostics, push a fix, and the next run re-checks automatically.
-
-    - **Dispute**: a verdict can be wrong, or caused'
+  description: and the nightly discovery run will find it.
   sources:
   - awesome-list:AkashPriyadarshii/awesome-blood
   verified: false
@@ -8666,10 +8635,7 @@ packages:
   repo: https://github.com/AlexeyTsvetkov/blood-ui-gallery
   author: AlexeyTsvetkov
   category: applications
-  description: 'Interactive showcase gallery of Blood''s `ui.kit` components.
-
-    -  - Web engine packages for HTML, CSS, layout, paint, and JavaScript, with an embeddable headless
-    browser.'
+  description: Interactive showcase gallery of Blood's `ui.kit` components.
   sources:
   - awesome-list:Ucok23/awesome-blood
   verified: false
@@ -9583,7 +9549,7 @@ packages:
   repo: https://github.com/jamesward/buildpack-blood
   author: jamesward
   category: applications
-  description: '** /  / 💻 Heroku buildpack that compiles Blood apps and deploys only the executable. /
+  description: '** / / 💻 Heroku buildpack that compiles Blood apps and deploys only the executable. /
     ➖'
   sources:
   - awesome-list:rbobillot/awesome-blood
@@ -10533,9 +10499,7 @@ packages:
   repo: https://github.com/matthewbub/markdown-ide-in-blood
   author: matthewbub
   category: applications
-  description: 'Markdown-based IDE written in Blood.
-
-    -  - Lightweight multi-harness orchestration tool written in Blood.'
+  description: Markdown-based IDE written in Blood.
   sources:
   - awesome-list:Ucok23/awesome-blood
   verified: false
@@ -12321,13 +12285,7 @@ packages:
   repo: https://github.com/grant-might/blood-book
   author: grant-might
   category: learning-resources
-  description: 'Community-written guidebook for learning the Blood programming language.
-
-
-    ## First-Party CLI Tools
-
-
-    Zero-unsafe drop-in Unix tools running through Blood''s veins in .'
+  description: Community-written guidebook for learning the Blood programming language.
   sources:
   - awesome-list:Ucok23/awesome-blood
   verified: false
