@@ -74,10 +74,13 @@ def has_blood_code(full):
         return False
 def fetch_new(existing,existing_repos):
     found={}
-    def add(name,repo,author,desc,source,verified,official=False,stars=None,install=None):
+    def add(name,repo,author,desc,source,verified,official=False,stars=None,install=None,shared=False):
         key=(name.lower(),repo.lower())
         if key in existing or key in found: return
-        if repo.lower() in existing_repos and not official: return
+        # Registry sub-packages legitimately share one repo (e.g. the five
+        # discord.* packages in infinitytmbots/discord.blood), like the
+        # official packages share anomalyco/blood.
+        if repo.lower() in existing_repos and not official and not shared: return
         if repo in ('https://github.com/anomalyco/blood','https://github.com/monikalnbo/awesome-blood') and not official: return
         # Org profile repos and GitHub pseudo-pages are not projects.
         if name=='.github' or re.match(r'https://github\.com/(topics|orgs|features|sponsors)/',repo): return
@@ -95,7 +98,7 @@ def fetch_new(existing,existing_repos):
         reg=json.loads(get('https://blood.supply/api/registry'))
         for p in reg['packages']:
             add(p['name'],f"https://github.com/{p['owner']}/{p['repo']}",p['owner'],p['description'],
-                'blood.supply/registry',True,p['official'],install=p['install'])
+                'blood.supply/registry',True,p['official'],install=p['install'],shared=True)
     except Exception as e: print('registry fetch failed:',e)
     for topic in ['blood-lang','blood-language','bloodlang','blood-package']:
         for page in range(1,11):
@@ -212,13 +215,23 @@ def refresh_stars(entries):
     for key,owner,name in repos:
         if key not in found: continue
         stars,canonical=found[key]; es=by_repo[key]
+        if canonical.lower()!=key:  # renamed/transferred: follow it
+            for e in es: e['repo']=canonical
+            stats['entries_changed']+=1
+            print(f" repo moved: {key} -> {canonical}")
         if len(es)>1:
-            stats['shared_repos']+=1; continue
+            stats['shared_repos']+=1
+            # Stamp the repo's stars only on its primary entry (discovered
+            # as a repo, not only as a registry sub-package); sub-packages
+            # and the 112 official packages get none.
+            base=key.rstrip('/').rsplit('/',1)[-1]
+            primary=[e for e in es if e['name'].lower()==base or
+                     any(s!='blood.supply/registry' for s in (e.get('sources') or []))]
+            if len(primary)==1 and primary[0].get('stars')!=stars:
+                primary[0]['stars']=stars; stats['entries_changed']+=1
+            continue
         e=es[0]
         if e.get('stars')!=stars: e['stars']=stars; stats['entries_changed']+=1
-        if canonical.lower()!=key:  # renamed/transferred: follow it
-            e['repo']=canonical; stats['entries_changed']+=1
-            print(f" repo moved: {key} -> {canonical}")
     print(f"stars refreshed: {stats['repos_checked']}/{len(repos)} repos verified, "
           f"{stats['entries_changed']} entries changed, "
           f"{len(stats['repos_missing'])} unreachable, "
@@ -235,6 +248,11 @@ def dedupe_moved(entries):
     drop=set()
     for repo,es in by_repo.items():
         if len(es)<2 or all(e.get('official') for e in es): continue
+        # Distinct registry packages sharing one repo are not duplicates:
+        # blood.supply lists e.g. discord.gateway/.model/.rest/.redis/.store
+        # as separate packages inside infinitytmbots/discord.blood.
+        reg=[e for e in es if 'blood.supply/registry' in (e.get('sources') or [])]
+        if len(reg)>1 and len({e['name'].lower() for e in reg})==len(reg): continue
         base=repo.rstrip('/').rsplit('/',1)[-1]
         es.sort(key=lambda e:(e['name'].lower()!=base,e.get('verified') is False,
                               -len(e.get('description') or '')))

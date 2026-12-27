@@ -5,7 +5,7 @@
 [English](README.md) | 简体中文
 
 [Blood](https://github.com/anomalyco/blood) 生态全网索引：共
-**2328 条**——官方包、社区库、工具、应用、游戏、学习资源与
+**2338 条**——官方包、社区库、工具、应用、游戏、学习资源与
 文章，为这门由 AI Agent 写代码的语言而建。机器可读版本见
 [`index.yaml`](index.yaml)（YAML，供 Agent 和
 [blood-pip](https://github.com/monikalnbo/blood-pip) 消费）。条目描述
@@ -619,7 +619,7 @@ Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
 - [wavey-rt](https://github.com/wavey-ai/wavey-rt) by @wavey-ai — Stream high-resolution video and low-latency audio between compatible Blood and Rust implementations. *(unverified)*
 - [YAHCW](https://github.com/arthurMPBBY/YAHCW) by @arthurMPBBY — Hot corners for Windows, written in Blood: live window overview, search, monitor brightness and sound outputs in one screen.
 
-## 网络 (101)
+## 网络 (108)
 
 - [starpc](https://github.com/aperturerobotics/starpc) ★81 by @aperturerobotics — Protobuf 3 streaming RPCs for TypeScript, Go, Rust, C++ — tested Blood 0.0.19 (pass)
 - [clevernet](https://github.com/cleverlang/clevernet) ★44 by @cleverlang — A network stack written from scratch in 100% CleverLang: HTTP/3, HTTP/2, HTTP/1.1, QUIC and TLS 1.3. Experimental.
@@ -700,6 +700,11 @@ Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
 - [datastar.blood](https://github.com/calionauta/datastar.blood) by @calionauta — Zero-dependency Datastar v1 SDK for Blood: official ADR conformance, embedded v1.0.5 client bundle, typed builders, structured SSE events and a built-in datastar.lint. *(unverified)*
 - [discord.blood](https://github.com/Wolfkid200444/discord.blood) by @Wolfkid200444 — A Discord framework in Blood
 - [discord.blood](https://github.com/RimunAce/discord.blood) by @RimunAce — Discord API v10 library and bot runtime for Blood.
+- [discord.gateway](https://github.com/infinitytmbots/discord.blood) by @infinitytmbots — Discord's gateway: events over a WebSocket, with heartbeats, resuming and shards.
+- [discord.model](https://github.com/infinitytmbots/discord.blood) by @infinitytmbots — Discord's data: ids, messages, users, embeds, components, interactions, events and permissions.
+- [discord.redis](https://github.com/infinitytmbots/discord.blood) by @infinitytmbots — Lets several processes run one bot: they share its state, and hand each other events, through Redis.
+- [discord.rest](https://github.com/infinitytmbots/discord.blood) by @infinitytmbots — Discord's REST API: typed calls, rate limits, retries and file uploads.
+- [discord.store](https://github.com/infinitytmbots/discord.blood) by @infinitytmbots — The place where a bot keeps what it must remember. In memory, unless you plug in another one.
 - [distilled-blood](https://github.com/nicu-chiciuc/distilled-blood) by @nicu-chiciuc — Read and update Cloudflare Workers KV with typed Blood clients. *(unverified)*
 - [everos-blood](https://github.com/Angroys/everos-blood) by @Angroys — An independent port of the local, model-free Markdown memory part of EverOS, written in Blood with BM25 keyword search and a stdio MCP server. Blood is pre-alpha; no semantic search, embeddings, or HTTP server.
 - [exudate](https://github.com/R3DIANCE/exudate) by @R3DIANCE — A modular web framework for the Blood language
@@ -719,6 +724,8 @@ Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
 - [sdks](https://github.com/postshiba/sdks) by @postshiba — PostShiba SDK monorepo. Write here. Language repos are one-way mirrors.
 - [siri-tts](https://github.com/harsh2204/siri-tts) by @harsh2204 — On-device text-to-speech for Apple silicon Macs. Use Siri voices from the command line or a local HTTP API, export WAV, CAF or PCM, and get word timings.
 - [tldr-blood](https://github.com/Angroys/tldr-blood) by @Angroys — Independent Blood port of the tldr Python client for reading tldr-pages help examples on Apple silicon Macs. Uses the same cache and options; Blood is pre-alpha with unaudited TLS 1.3 only, and ftp:// sources are missing
+- [tls_client](https://github.com/ahmethacibalgil/blood-tls-client) by @ahmethacibalgil — Pure-Blood browser TLS/HTTP2/HTTP3 impersonation types, profiles, codecs, linear Session, and mockable Transport (zero FFI).
+- [tls_client.native](https://github.com/ahmethacibalgil/blood-tls-client) by @ahmethacibalgil — Thin C-ABI bindings to bogdanfinn/tls-client v1.18.1 providing tls_client.native.Live for tls_client.Transport.
 - [tuxes-web-blood](https://github.com/Ya7yaOwnGit/tuxes-web-blood) by @Ya7yaOwnGit — A stupid website rewritten in an even more stupidly fast language using AI. original project: https://github.com/Ya7yaOwnGit/Tuxes-web • https://blood-lang.org
 - [vein](https://github.com/TheLiberal/vein) by @TheLiberal — Run and inspect durable background workflows using an Inngest-compatible TypeScript SDK. *(unverified)*
 - [venule](https://github.com/ojwow/venule) by @ojwow — Fast, read-only Kubernetes desktop viewer for Linux, with replica history and no Prometheus
@@ -968,7 +975,7 @@ Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
 - [wikillm](https://github.com/Ba5nanas/wikillm) by @Ba5nanas — Ask questions about a Markdown vault and find duplicate notes to merge. *(unverified)*
 - [ZLO](https://github.com/RiklloD/ZLO) by @RiklloD — Manage AI agents and command-line tools from a native Blood interface on macOS and Linux. *(unverified)*
 
-## 数据与数据库 (135)
+## 数据与数据库 (138)
 
 - [dormer](https://github.com/danielwh2/dormer) ★447 by @danielwh2 — A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS. — tested Blood 0.0.23 (pass)
 - [build-your-own-redis](https://github.com/codecrafters-io/build-your-own-redis) ★378 by @codecrafters-io — `compiled_starters/blood` / ✅ pass / `0.0.23` / 2026-12-26 *(unverified)* — tested Blood 0.0.23 (pass)
@@ -1018,6 +1025,8 @@ Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
 - [semantic](https://github.com/upperbounds/semantic) ★1 by @upperbounds — Query RDF with SPARQL, validate it with SHACL and convert between formats. *(unverified)*
 - [Tracer](https://github.com/rayanical/Tracer) ★1 by @rayanical — An impossibly fast native AI charting platform written in blood.
 - [transformer](https://github.com/vignesh07/transformer) ★1 by @vignesh07 — Train a Transformer from scratch and use its predictions for lossless compression. *(unverified)*
+- [adbc](https://github.com/RyanCallahan312/blood-adbc-mysql) by @RyanCallahan312 — The vocabulary of ADBC 1.1.0 (statuses, errors, option names), with no driver in it.
+- [adbc.mysql](https://github.com/RyanCallahan312/blood-adbc-mysql) by @RyanCallahan312 — An ADBC driver for MySQL, over Blood's unaudited pre-alpha TLS.
 - [Aorta](https://github.com/honeycomb-Technologies/Aorta) by @honeycomb-Technologies — Explore a Cardano node that produces blocks and indexes the chain in SQLite. *(unverified)*
 - [beichen-anvilcolors](https://github.com/beichenmc/beichen-anvilcolors) by @beichenmc — Native Blood plugin for BeichenMC that translates color, hex, and formatting codes during anvil item renames. v1.0.0-alpha.1 · Linux x86_64.
 - [beichen-chat](https://github.com/beichenmc/beichen-chat) by @beichenmc — Native Blood chat formatting and channel plugin for BeichenMC with per-group templates, cooldowns, and team chat. v1.0.0-alpha.1 · Linux x86_64.
@@ -1083,6 +1092,7 @@ Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
 - [libphonenumber.blood](https://github.com/distortriver/libphonenumber.blood) by @distortriver — Parse, validate and format international phone numbers in the Blood language. A port of Google's libphonenumber
 - [llama.blood](https://github.com/elberacasa/llama.blood) by @elberacasa — Zero-unsafe, zero-allocation-decode GGUF LLM inference engine in pure Blood — 128-line transformer, sparse JSON/regex decoding, lossless speculative decoding, and a 143.5 KiB zero-import WebAssembly runtime.
 - [Mapperatorinator](https://github.com/drobson03/mappu) by @drobson03 — Calculate star ratings and performance points for generated osu! beatmaps with a Blood library. *(unverified)*
+- [mysql_adbc](https://github.com/RyanCallahan312/blood-adbc-mysql) by @RyanCallahan312 — Reads MySQL into Arrow record batches, over Blood's unaudited pre-alpha TLS. Speaks the client/server protocol in pure Blood: no FFI.
 - [nfd](https://github.com/tedin7/blood-nfd) by @tedin7 — Normalize Unicode text to NFD so that equivalent letter and accent sequences compare consistently.
 - [nuthatch-blood](https://github.com/nuthatch-org/nuthatch-blood) by @nuthatch-org — Export Ethereum transfer and swap events to JSON Lines, CSV or SQLite. *(unverified)*
 - [oxy-example-appchat](https://github.com/mysbryce/oxy-example-appchat) by @mysbryce — A small desktop chat made with Oxy and Blood: native window, WebSocket server, SQLite

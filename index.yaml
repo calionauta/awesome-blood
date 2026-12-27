@@ -2,7 +2,7 @@
 name: awesome-blood
 description: Machine-readable index of the whole Blood ecosystem for agents and blood-pip.
 updated: '2026-12-27'
-total_entries: 2328
+total_entries: 2338
 sources:
 - blood.supply/registry API
 - GitHub topics blood-lang/blood-language
@@ -7102,6 +7102,63 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: discord.gateway
+  repo: https://github.com/infinitytmbots/discord.blood
+  author: infinitytmbots
+  category: networking
+  description: 'Discord''s gateway: events over a WebSocket, with heartbeats, resuming and shards.'
+  sources:
+  - blood.supply/registry
+  install: blood pkg add github:infinitytmbots/discord.blood@39f0718ed9db816c866f123ce310a4c37a869d29
+    --name discord.gateway --path gateway
+  blood_versions:
+  - unknown
+- name: discord.model
+  repo: https://github.com/infinitytmbots/discord.blood
+  author: infinitytmbots
+  category: networking
+  description: 'Discord''s data: ids, messages, users, embeds, components, interactions, events and permissions.'
+  sources:
+  - blood.supply/registry
+  install: blood pkg add github:infinitytmbots/discord.blood@39f0718ed9db816c866f123ce310a4c37a869d29
+    --name discord.model --path model
+  blood_versions:
+  - unknown
+- name: discord.redis
+  repo: https://github.com/infinitytmbots/discord.blood
+  author: infinitytmbots
+  category: networking
+  description: 'Lets several processes run one bot: they share its state, and hand each other events,
+    through Redis.'
+  sources:
+  - blood.supply/registry
+  install: blood pkg add github:infinitytmbots/discord.blood@39f0718ed9db816c866f123ce310a4c37a869d29
+    --name discord.redis --path redis
+  blood_versions:
+  - unknown
+- name: discord.rest
+  repo: https://github.com/infinitytmbots/discord.blood
+  author: infinitytmbots
+  category: networking
+  description: 'Discord''s REST API: typed calls, rate limits, retries and file uploads.'
+  sources:
+  - blood.supply/registry
+  install: blood pkg add github:infinitytmbots/discord.blood@39f0718ed9db816c866f123ce310a4c37a869d29
+    --name discord.rest --path rest
+  blood_versions:
+  - unknown
+- name: discord.store
+  repo: https://github.com/infinitytmbots/discord.blood
+  author: infinitytmbots
+  category: networking
+  description: The place where a bot keeps what it must remember. In memory, unless you plug in another
+    one.
+  sources:
+  - blood.supply/registry
+  install: blood pkg add github:infinitytmbots/discord.blood@39f0718ed9db816c866f123ce310a4c37a869d29
+    --name discord.store --path store
+  blood_versions:
+  - unknown
 - name: distilled-blood
   repo: https://github.com/nicu-chiciuc/distilled-blood
   author: nicu-chiciuc
@@ -7315,6 +7372,30 @@ packages:
   sources:
   - github-topic:blood-lang
   stars: 0
+- name: tls_client
+  repo: https://github.com/ahmethacibalgil/blood-tls-client
+  author: ahmethacibalgil
+  category: networking
+  description: Pure-Blood browser TLS/HTTP2/HTTP3 impersonation types, profiles, codecs, linear Session,
+    and mockable Transport (zero FFI).
+  sources:
+  - blood.supply/registry
+  install: blood pkg add github:ahmethacibalgil/blood-tls-client@ed91fcb4346d24dc4a51eec0ee05539d66e1b755
+    --name tls_client --path core
+  blood_versions:
+  - unknown
+- name: tls_client.native
+  repo: https://github.com/ahmethacibalgil/blood-tls-client
+  author: ahmethacibalgil
+  category: networking
+  description: Thin C-ABI bindings to bogdanfinn/tls-client v1.18.1 providing tls_client.native.Live for
+    tls_client.Transport.
+  sources:
+  - blood.supply/registry
+  install: blood pkg add github:ahmethacibalgil/blood-tls-client@ed91fcb4346d24dc4a51eec0ee05539d66e1b755
+    --name tls_client.native --path native
+  blood_versions:
+  - unknown
 - name: tuxes-web-blood
   repo: https://github.com/Ya7yaOwnGit/tuxes-web-blood
   author: Ya7yaOwnGit
@@ -10707,6 +10788,28 @@ packages:
   stars: 1
   blood_versions:
   - unknown
+- name: adbc
+  repo: https://github.com/RyanCallahan312/blood-adbc-mysql
+  author: RyanCallahan312
+  category: data-and-databases
+  description: The vocabulary of ADBC 1.1.0 (statuses, errors, option names), with no driver in it.
+  sources:
+  - blood.supply/registry
+  install: blood pkg add github:RyanCallahan312/blood-adbc-mysql@898300be9ee52fb2dc6973faace5f09267328262
+    --name adbc --path pkg/adbc
+  blood_versions:
+  - unknown
+- name: adbc.mysql
+  repo: https://github.com/RyanCallahan312/blood-adbc-mysql
+  author: RyanCallahan312
+  category: data-and-databases
+  description: An ADBC driver for MySQL, over Blood's unaudited pre-alpha TLS.
+  sources:
+  - blood.supply/registry
+  install: blood pkg add github:RyanCallahan312/blood-adbc-mysql@898300be9ee52fb2dc6973faace5f09267328262
+    --name adbc.mysql --path pkg/adbc/mysql
+  blood_versions:
+  - unknown
 - name: Aorta
   repo: https://github.com/honeycomb-Technologies/Aorta
   author: honeycomb-Technologies
@@ -10781,6 +10884,7 @@ packages:
   category: data-and-databases
   description: A MySQL 8 client and ADBC 1.1.0 driver written entirely in Blood. Streams results as Arrow.
   sources:
+  - blood.supply/registry
   - github-topic:blood+code-verified
   stars: 0
   blood_versions:
@@ -11438,6 +11542,18 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
   stars: 0
+  blood_versions:
+  - unknown
+- name: mysql_adbc
+  repo: https://github.com/RyanCallahan312/blood-adbc-mysql
+  author: RyanCallahan312
+  category: data-and-databases
+  description: 'Reads MySQL into Arrow record batches, over Blood''s unaudited pre-alpha TLS. Speaks the
+    client/server protocol in pure Blood: no FFI.'
+  sources:
+  - blood.supply/registry
+  install: blood pkg add github:RyanCallahan312/blood-adbc-mysql@898300be9ee52fb2dc6973faace5f09267328262
+    --name mysql_adbc --path pkg/mysql_adbc
   blood_versions:
   - unknown
 - name: nfd
