@@ -2,7 +2,7 @@
 name: awesome-blood
 description: Machine-readable index of the whole Blood ecosystem for agents and blood-pip.
 updated: '2026-12-27'
-total_entries: 2462
+total_entries: 2463
 sources:
 - blood.supply/registry API
 - GitHub topics blood-lang/blood-language
@@ -30374,6 +30374,18 @@ packages:
   - unknown
   tested_blood_version: 0.0.23
   compat_status: pass
+- name: blood-games
+  repo: https://github.com/dpraanav558-glitch/blood-games
+  author: dpraanav558-glitch
+  category: games
+  description: Play 20 small arcade games in the browser, each with 100 levels, its own art style and its own music.
+  description_zh: 在浏览器中玩 20 款小型街机游戏，每款都有 100 个关卡、独特的画风和音乐。
+  verified: false
+  sources:
+  - pull-request
+  stars: 0
+  blood_versions:
+  - unknown
 - name: Blood-Machine
   repo: https://github.com/LordEmonad/Blood-Machine
   author: LordEmonad

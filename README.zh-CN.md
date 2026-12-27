@@ -5,7 +5,7 @@
 [English](README.md) | 简体中文
 
 [Blood](https://github.com/anomalyco/blood) 生态全网索引：共
-**2462 条**——官方包、社区库、工具、应用、游戏、学习资源与
+**2463 条**——官方包、社区库、工具、应用、游戏、学习资源与
 文章，为这门由 AI Agent 写代码的语言而建。机器可读版本见
 [`index.yaml`](index.yaml)（YAML，供 Agent 和
 [blood-pip](https://github.com/monikalnbo/blood-pip) 消费）。条目描述已译为中文
@@ -59,7 +59,7 @@ Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
 `min_blood`（由
 [`scripts/classify_versions.py`](scripts/classify_versions.py) 提取）。
 没声明的就是 `unknown`——绝不拿包自身版本、tag 或日期猜。当前计数：
-**unknown 2312 条**，声明 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 的各 5 条
+**unknown 2313 条**，声明 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 的各 5 条
 （维护者自己的包；多数社区仓库还没声明 Blood 版本——在
 `package.blood` 里声明了就会被分类）。
 
@@ -2422,7 +2422,7 @@ Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
 - [zoxide-blood](https://github.com/Siemko/zoxide-blood) by @Siemko — 用 zoxide 的 Blood 移植版跳转到常用目录。
 - [zucchini-blood](https://github.com/Benjam11n/zucchini-blood) by @Benjam11n — 在 macOS 上计时专注时段并回顾每周活动。
 
-## 游戏 (105)
+## 游戏 (106)
 
 - [bbox3d](https://github.com/Joseluk/bbox3d) ★42 by @Joseluk — 用 Box3D 的 Blood 移植版模拟 3D 游戏中刚体之间的碰撞。
 - [systole](https://github.com/gensprite-org/systole) ★29 by @gensprite-org — 一个用 Blood 编写的小型 2D 和 3D 游戏引擎，为编码智能体而建
@@ -2473,6 +2473,7 @@ Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
 - [blood-arcade](https://github.com/luispfreitas/blood-arcade) by @luispfreitas — 用 Blood 编写的小型浏览器游戏，编译为零导入的 WebAssembly
 - [blood-bonk](https://github.com/OneNoted/blood-bonk) by @OneNoted — 雇佣水蛭来自动化你在一个多人增量游戏中的点击。 — 已测 Blood 0.0.19 (fail)
 - [blood-bun-wilds](https://github.com/johnafarmer/blood-bun-wilds) by @johnafarmer — 一款阳光明媚的浏览器游戏，讲一只小狗为哥哥收集蓝莓 — 已测 Blood 0.0.23 (pass)
+- [blood-games](https://github.com/dpraanav558-glitch/blood-games) by @dpraanav558-glitch — 在浏览器中玩 20 款小型街机游戏，每款都有 100 个关卡、独特的画风和音乐。
 - [Blood-Machine](https://github.com/LordEmonad/Blood-Machine) by @LordEmonad — 游戏内可编程的机械计算机。两个 CPU、一个实时汇编工作坊和一个 DOOM 移植，全部用 Blood 编写。
 - [blood-of-duty](https://github.com/nearbycoder/blood-of-duty) by @nearbycoder — 一款五人制浏览器 FPS，每个人都由血液构成。用 Blood 编写，用 WebGPU 绘制。
 - [blood-snake](https://github.com/cybort360/blood-snake) by @cybort360 — 在终端中与朋友或电脑玩贪吃蛇，并回放过去的回合。
