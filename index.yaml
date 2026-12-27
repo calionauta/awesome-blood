@@ -2,7 +2,7 @@
 name: awesome-blood
 description: Machine-readable index of the whole Blood ecosystem for agents and blood-pip.
 updated: '2026-12-27'
-total_entries: 2317
+total_entries: 2462
 sources:
 - blood.supply/registry API
 - GitHub topics blood-lang/blood-language
@@ -1507,7 +1507,7 @@ packages:
   - awesome-list:rbobillot/awesome-blood
   - verified:.blood-code
   verified: true
-  stars: 14
+  stars: 15
   blood_versions:
   - unknown
 - name: bliggity
@@ -1603,6 +1603,19 @@ packages:
   sources:
   - github-topic:blood-lang
   stars: 5
+- name: stlaplus
+  repo: https://github.com/vjeux/stlaplus
+  author: vjeux
+  category: standard-library-extensions
+  description: Explore a port of the TLA+ parser, model checker and related tools.
+  description_zh: 探索 TLA+ 解析器、模型检查器及相关工具的移植。
+  sources:
+  - awesome-list:ExtraBinoss/awesome-blood
+  - verified:.blood-code
+  verified: true
+  stars: 5
+  blood_versions:
+  - unknown
 - name: blake3
   repo: https://github.com/lukeed/blake3
   author: lukeed
@@ -1614,6 +1627,22 @@ packages:
   - verified:.blood-code
   verified: true
   stars: 4
+  blood_versions:
+  - unknown
+- name: bloodvh
+  repo: https://github.com/lassenordahl/bloodvh
+  author: lassenordahl
+  category: standard-library-extensions
+  description: 'Bounding volume hierarchy (BVH) library for the Blood language: raycasts, mouse picking,
+    closest points and collision detection for triangle meshes'
+  description_zh: Blood 语言的包围体层次（BVH）库：三角网格的光线投射、鼠标拾取、最近点与碰撞检测
+  stars: 4
+  verified: true
+  sources:
+  - github-topic:blood-lang
+  - github-topic:blood-language
+  - awesome-list:ExtraBinoss/awesome-blood
+  - awesome-list:rbobillot/awesome-blood
   blood_versions:
   - unknown
 - name: gush
@@ -1690,35 +1719,6 @@ packages:
   description_zh: 安全 Rust 中的快速 DEFLATE 与 zlib 压缩和解压缩。
   sources:
   - github-topic:blood+code-verified
-  stars: 3
-  blood_versions:
-  - unknown
-- name: bloodvh
-  repo: https://github.com/lassenordahl/bloodvh
-  author: lassenordahl
-  category: standard-library-extensions
-  description: 'Bounding volume hierarchy (BVH) library for the Blood language: raycasts, mouse picking,
-    closest points and collision detection for triangle meshes'
-  description_zh: Blood 语言的包围体层次（BVH）库：三角网格的光线投射、鼠标拾取、最近点与碰撞检测
-  stars: 3
-  verified: true
-  sources:
-  - github-topic:blood-lang
-  - github-topic:blood-language
-  - awesome-list:ExtraBinoss/awesome-blood
-  - awesome-list:rbobillot/awesome-blood
-  blood_versions:
-  - unknown
-- name: stlaplus
-  repo: https://github.com/vjeux/stlaplus
-  author: vjeux
-  category: standard-library-extensions
-  description: Explore a port of the TLA+ parser, model checker and related tools.
-  description_zh: 探索 TLA+ 解析器、模型检查器及相关工具的移植。
-  sources:
-  - awesome-list:ExtraBinoss/awesome-blood
-  - verified:.blood-code
-  verified: true
   stars: 3
   blood_versions:
   - unknown
@@ -1862,6 +1862,18 @@ packages:
   stars: 1
   blood_versions:
   - unknown
+- name: bpdf
+  repo: https://github.com/aligunesv/bpdf
+  author: aligunesv
+  category: standard-library-extensions
+  description: A zero-dependency, ultra-fast, single-binary PDF to Markdown converter and library written
+    in Pure Blood (anomalyco/blood).
+  description_zh: 用纯 Blood（anomalyco/blood）编写的零依赖、超快速、单二进制 PDF 转 Markdown 转换器与库。
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 1
 - name: btmpl
   repo: https://github.com/Markgatcha/btmpl
   author: Markgatcha
@@ -2499,18 +2511,6 @@ packages:
   sources:
   - github-topic:blood-lang
   stars: 0
-- name: bpdf
-  repo: https://github.com/aligunesv/bpdf
-  author: aligunesv
-  category: standard-library-extensions
-  description: A zero-dependency, ultra-fast, single-binary PDF to Markdown converter and library written
-    in Pure Blood (anomalyco/blood).
-  description_zh: 用纯 Blood（anomalyco/blood）编写的零依赖、超快速、单二进制 PDF 转 Markdown 转换器与库。
-  blood_versions:
-  - unknown
-  sources:
-  - github-topic:blood-lang
-  stars: 0
 - name: braceexpand-blood
   repo: https://github.com/Angroys/braceexpand-blood
   author: Angroys
@@ -3109,6 +3109,18 @@ packages:
   sources:
   - github-topic:blood-lang
   stars: 0
+- name: limulus
+  repo: https://github.com/mschieller/limulus
+  author: mschieller
+  category: standard-library-extensions
+  description: Finds mistakes in shell scripts. A fast port of ShellCheck to Blood, as a program and a
+    library.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: logfmt-blood
   repo: https://github.com/Angroys/logfmt-blood
   author: Angroys
@@ -3461,6 +3473,19 @@ packages:
     Apple silicon Mac.
   description_zh: Python 库 ppdeep 20260221 的独立 Blood 部分移植。显示两个文件相似程度的模糊哈希，与 ssdeep 兼容。Pre-alpha；需在 Linux
     或 Apple silicon Mac 上自行构建。
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
+- name: pulse
+  repo: https://github.com/qianorbit/pulse
+  author: qianorbit
+  category: standard-library-extensions
+  description: Native event-time infrastructure for market data, observability and time-series pipelines.
+    Exact nanoseconds, packed columns, strict DST policies and lossless UTC JSONL. One Blood engine for
+    Blood, Python and C.
+  description_zh: ''
   blood_versions:
   - unknown
   sources:
@@ -4338,7 +4363,7 @@ packages:
   category: graphics-and-ui
   description: Write iOS and Android apps in Blood. Real native views, run with Expo.
   description_zh: 用 Blood 编写 iOS 和 Android 应用。真正的原生视图，用 Expo 运行。
-  stars: 365
+  stars: 381
   verified: true
   sources:
   - github-topic:blood-lang
@@ -4351,7 +4376,7 @@ packages:
   category: graphics-and-ui
   description: A Blood library for cooking up terminal user interfaces (rewrite of Ratatui)
   description_zh: 用于烹制终端用户界面的 Blood 库（Ratatui 的重写）
-  stars: 94
+  stars: 96
   verified: true
   sources:
   - github-topic:blood-lang
@@ -4366,13 +4391,30 @@ packages:
   description: Send files between two computers with a short code. End-to-end encrypted, no accounts.
     Written in Blood, with a small desktop window in Rust.
   description_zh: 用短代码在两台电脑间发送文件。端到端加密，无账号。用 Blood 编写，带一个 Rust 小桌面窗口。
-  stars: 47
+  stars: 48
   verified: true
   sources:
   - github-topic:blood-lang
   - awesome-list:ExtraBinoss/awesome-blood
   - awesome-list:rbobillot/awesome-blood
   - official-issue:#2952
+  blood_versions:
+  - unknown
+  tested_blood_version: 0.0.19
+  compat_status: pass
+- name: bgpu
+  repo: https://github.com/Joseluk/bgpu
+  author: Joseluk
+  category: graphics-and-ui
+  description: Explore an experimental port of wgpu to Blood, with Vulkan and Direct3D 12 backends on
+    Windows.
+  description_zh: 探索 wgpu 到 Blood 的实验性移植，在 Windows 上带 Vulkan 和 Direct3D 12 后端。
+  sources:
+  - awesome-list:ExtraBinoss/awesome-blood
+  - awesome-list:rbobillot/awesome-blood
+  - verified:.blood-code
+  verified: true
+  stars: 47
   blood_versions:
   - unknown
   tested_blood_version: 0.0.19
@@ -4388,26 +4430,9 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   - verified:.blood-code
   verified: true
-  stars: 46
+  stars: 47
   blood_versions:
   - unknown
-- name: bgpu
-  repo: https://github.com/Joseluk/bgpu
-  author: Joseluk
-  category: graphics-and-ui
-  description: Explore an experimental port of wgpu to Blood, with Vulkan and Direct3D 12 backends on
-    Windows.
-  description_zh: 探索 wgpu 到 Blood 的实验性移植，在 Windows 上带 Vulkan 和 Direct3D 12 后端。
-  sources:
-  - awesome-list:ExtraBinoss/awesome-blood
-  - awesome-list:rbobillot/awesome-blood
-  - verified:.blood-code
-  verified: true
-  stars: 39
-  blood_versions:
-  - unknown
-  tested_blood_version: 0.0.19
-  compat_status: pass
 - name: bloodyframes
   repo: https://github.com/tuancookiez-hub/bloodyframes
   author: tuancookiez-hub
@@ -4415,7 +4440,7 @@ packages:
   description: 'Videos from code, written in Blood: SVG, captions, footage, sound, shaders and 3D. A rewrite
     of fframes for Windows and NVIDIA cards.'
   description_zh: 用代码生成视频，用 Blood 编写：SVG、字幕、素材、声音、着色器和 3D。面向 Windows 和 NVIDIA 显卡的 fframes 重写。
-  stars: 32
+  stars: 33
   verified: true
   sources:
   - github-topic:blood-lang
@@ -4436,6 +4461,19 @@ packages:
   stars: 28
   blood_versions:
   - unknown
+- name: bloodtorrent
+  repo: https://github.com/Illyism/bloodtorrent
+  author: Illyism
+  category: graphics-and-ui
+  description: Native BitTorrent client, instant video & audio streamer, and CastV2 TV player built in
+    Blood. 1.7 MB engine, Metal GPU macOS app, 0 idle ports.
+  description_zh: 用 Blood 构建的原生 BitTorrent 客户端、即时音视频流播放器和 CastV2 电视播放器。1.7 MB 引擎、Metal GPU macOS 应用、0
+    个空闲端口。
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 19
 - name: vein
   repo: https://github.com/atresnjo/vein
   author: atresnjo
@@ -4445,7 +4483,7 @@ packages:
   description_zh: 像 React Native，但面向 Blood：用 Blood 写应用，在 iPhone 和 Mac 上得到真正的 UIKit 和 AppKit 视图。
   sources:
   - github-topic:blood+code-verified
-  stars: 17
+  stars: 16
   blood_versions:
   - unknown
 - name: diskpulse
@@ -4464,19 +4502,23 @@ packages:
   - unknown
   tested_blood_version: 0.0.19
   compat_status: pass
-- name: bloodtorrent
-  repo: https://github.com/Illyism/bloodtorrent
-  author: Illyism
+- name: bloodmagic
+  repo: https://github.com/voidfab/bloodmagic
+  author: voidfab
   category: graphics-and-ui
-  description: Native BitTorrent client, instant video & audio streamer, and CastV2 TV player built in
-    Blood. 1.7 MB engine, Metal GPU macOS app, 0 idle ports.
-  description_zh: 用 Blood 构建的原生 BitTorrent 客户端、即时音视频流播放器和 CastV2 电视播放器。1.7 MB 引擎、Metal GPU macOS 应用、0
-    个空闲端口。
-  blood_versions:
-  - unknown
+  description: ui lib written in 🩸- gpu primitives, plugin architecture, single-source shaders, and zero-import
+    wasm + wgpu studio playgrounds.
+  description_zh: 用 🩸 编写的 UI 库——GPU 图元、插件架构、单源着色器，以及零导入 wasm + wgpu studio 演练场。
+  stars: 10
+  verified: true
   sources:
   - github-topic:blood-lang
-  stars: 10
+  - awesome-list:ExtraBinoss/awesome-blood
+  - awesome-list:rbobillot/awesome-blood
+  blood_versions:
+  - unknown
+  tested_blood_version: 0.0.23
+  compat_status: infra-error
 - name: yue2-web
   repo: https://github.com/khromov/yue2-web
   author: khromov
@@ -4520,23 +4562,19 @@ packages:
   stars: 6
   blood_versions:
   - unknown
-- name: bloodmagic
-  repo: https://github.com/voidfab/bloodmagic
-  author: voidfab
+- name: vein
+  repo: https://github.com/TryWorld2026/vein
+  author: TryWorld2026
   category: graphics-and-ui
-  description: ui lib written in 🩸- gpu primitives, plugin architecture, single-source shaders, and zero-import
-    wasm + wgpu studio playgrounds.
-  description_zh: 用 🩸 编写的 UI 库——GPU 图元、插件架构、单源着色器，以及零导入 wasm + wgpu studio 演练场。
-  stars: 5
+  description: 盘脉 · Vein — Windows disk space visualizer (Blood port of Leech)
+  description_zh: 盘脉 · Vein — Windows 磁盘空间可视化工具（Leech 的 Blood 移植）
   verified: true
   sources:
   - github-topic:blood-lang
   - awesome-list:ExtraBinoss/awesome-blood
-  - awesome-list:rbobillot/awesome-blood
+  stars: 6
   blood_versions:
   - unknown
-  tested_blood_version: 0.0.23
-  compat_status: infra-error
 - name: hemocharts
   repo: https://github.com/fcaravaca/hemocharts
   author: fcaravaca
@@ -4551,19 +4589,6 @@ packages:
   - github-topic:blood-lang
   - awesome-list:ExtraBinoss/awesome-blood
   - awesome-list:rbobillot/awesome-blood
-  blood_versions:
-  - unknown
-- name: vein
-  repo: https://github.com/TryWorld2026/vein
-  author: TryWorld2026
-  category: graphics-and-ui
-  description: 盘脉 · Vein — Windows disk space visualizer (Blood port of Leech)
-  description_zh: 盘脉 · Vein — Windows 磁盘空间可视化工具（Leech 的 Blood 移植）
-  verified: true
-  sources:
-  - github-topic:blood-lang
-  - awesome-list:ExtraBinoss/awesome-blood
-  stars: 5
   blood_versions:
   - unknown
 - name: bloodline
@@ -4596,6 +4621,17 @@ packages:
   - unknown
   tested_blood_version: 0.0.19
   compat_status: pass
+- name: jonlib
+  repo: https://github.com/jonathanperis/fletch
+  author: jonathanperis
+  category: graphics-and-ui
+  description: 'Jonlib: graphics and math libraries written in Bend 2, targeting raylib 6.2 parity.'
+  description_zh: Jonlib：用 Bend 2 编写的图形和数学库，以与 raylib 6.2 对等为目标。
+  sources:
+  - github-code:package.blood
+  stars: 4
+  blood_versions:
+  - unknown
 - name: ns-blood
   repo: https://github.com/NathanWalker/ns-blood
   author: NathanWalker
@@ -4626,6 +4662,19 @@ packages:
   category: graphics-and-ui
   description: Stir a pool of simulated blood and adjust the particle count in a WebGPU browser.
   description_zh: 在 WebGPU 浏览器中搅动一池模拟血液并调整粒子数量。
+  sources:
+  - awesome-list:ExtraBinoss/awesome-blood
+  - verified:.blood-code
+  verified: true
+  stars: 3
+  blood_versions:
+  - unknown
+- name: blood-html-template
+  repo: https://github.com/grierj/blood-html-template
+  author: grierj
+  category: graphics-and-ui
+  description: Render Go-style HTML templates with automatic escaping tailored to each value’s context.
+  description_zh: 渲染 Go 风格 HTML 模板，并按每个值的上下文自动转义。
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   - verified:.blood-code
@@ -4690,17 +4739,6 @@ packages:
   stars: 3
   blood_versions:
   - unknown
-- name: jonlib
-  repo: https://github.com/jonathanperis/fletch
-  author: jonathanperis
-  category: graphics-and-ui
-  description: 'Jonlib: graphics and math libraries written in Bend 2, targeting raylib 6.2 parity.'
-  description_zh: Jonlib：用 Bend 2 编写的图形和数学库，以与 raylib 6.2 对等为目标。
-  sources:
-  - github-code:package.blood
-  stars: 3
-  blood_versions:
-  - unknown
 - name: sheepit-cli
   repo: https://github.com/Microck/sheepit-cli
   author: Microck
@@ -4743,6 +4781,18 @@ packages:
   stars: 2
   blood_versions:
   - unknown
+- name: Artery
+  repo: https://github.com/VICTOREB13/Artery
+  author: VICTOREB13
+  category: graphics-and-ui
+  description: A native Windows Chromium browser written in Blood with an Arc/Zen GPU UI, dual CEF/WebView2
+    engine, and 2-stage tab hibernation.
+  description_zh: 用 Blood 编写的原生 Windows Chromium 浏览器，带 Arc/Zen GPU UI、CEF/WebView2 双引擎和两阶段标签页休眠。
+  sources:
+  - github-topic:blood-lang
+  stars: 2
+  blood_versions:
+  - unknown
 - name: blood-dm
   repo: https://github.com/D9theCoder/blood-dm
   author: D9theCoder
@@ -4771,19 +4821,6 @@ packages:
   stars: 2
   blood_versions:
   - unknown
-- name: blood-html-template
-  repo: https://github.com/grierj/blood-html-template
-  author: grierj
-  category: graphics-and-ui
-  description: Render Go-style HTML templates with automatic escaping tailored to each value’s context.
-  description_zh: 渲染 Go 风格 HTML 模板，并按每个值的上下文自动转义。
-  sources:
-  - awesome-list:ExtraBinoss/awesome-blood
-  - verified:.blood-code
-  verified: true
-  stars: 2
-  blood_versions:
-  - unknown
 - name: blood-pdf
   repo: https://github.com/ikurotime/blood-pdf
   author: ikurotime
@@ -4794,6 +4831,33 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   - verified:.blood-code
   verified: true
+  stars: 2
+  blood_versions:
+  - unknown
+- name: bloodreel
+  repo: https://github.com/D3anDark/bloodreel
+  author: D3anDark
+  category: graphics-and-ui
+  description: Play videos in a lightweight desktop player built around libmpv.
+  description_zh: 在围绕 libmpv 构建的轻量桌面播放器中播放视频。
+  sources:
+  - awesome-list:ExtraBinoss/awesome-blood
+  - verified:.blood-code
+  verified: true
+  stars: 2
+  blood_versions:
+  - unknown
+- name: bloodroot
+  repo: https://github.com/Wibias/bloodroot
+  author: Wibias
+  category: graphics-and-ui
+  description: 'Native Windows disk-space explorer written in Blood: live map, cleanup findings and read-only
+    Git worktree review.'
+  description_zh: 用 Blood 编写的原生 Windows 磁盘空间浏览器：实时地图、清理发现和只读 Git worktree 审查。
+  verified: true
+  sources:
+  - github-topic:blood-lang
+  - awesome-list:ExtraBinoss/awesome-blood
   stars: 2
   blood_versions:
   - unknown
@@ -4885,18 +4949,6 @@ packages:
   - verified:.blood-code
   verified: true
   stars: 2
-  blood_versions:
-  - unknown
-- name: Artery
-  repo: https://github.com/VICTOREB13/Artery
-  author: VICTOREB13
-  category: graphics-and-ui
-  description: A native Windows Chromium browser written in Blood with an Arc/Zen GPU UI, dual CEF/WebView2
-    engine, and 2-stage tab hibernation.
-  description_zh: 用 Blood 编写的原生 Windows Chromium 浏览器，带 Arc/Zen GPU UI、CEF/WebView2 双引擎和两阶段标签页休眠。
-  sources:
-  - github-topic:blood-lang
-  stars: 1
   blood_versions:
   - unknown
 - name: bdiff
@@ -5003,6 +5055,18 @@ packages:
   stars: 1
   blood_versions:
   - unknown
+- name: blood-ui-web
+  repo: https://github.com/tedin7/blood-ui-web
+  author: tedin7
+  category: graphics-and-ui
+  description: Pure-Blood Apple-inspired SSR web design system with WCAG light/dark themes, XSS-safe components,
+    and GuideSpec HTML + JSON-LD helpers
+  description_zh: 纯 Blood、Apple 风格的 SSR 网页设计系统，带 WCAG 明/暗主题、防 XSS 组件，以及 GuideSpec HTML + JSON-LD 辅助工具
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 1
 - name: bloodline
   repo: https://github.com/evalexpr/bloodline
   author: evalexpr
@@ -5031,33 +5095,6 @@ packages:
   sources:
   - github-topic:blood-lang
   stars: 1
-- name: bloodreel
-  repo: https://github.com/D3anDark/bloodreel
-  author: D3anDark
-  category: graphics-and-ui
-  description: Play videos in a lightweight desktop player built around libmpv.
-  description_zh: 在围绕 libmpv 构建的轻量桌面播放器中播放视频。
-  sources:
-  - awesome-list:ExtraBinoss/awesome-blood
-  - verified:.blood-code
-  verified: true
-  stars: 1
-  blood_versions:
-  - unknown
-- name: bloodroot
-  repo: https://github.com/Wibias/bloodroot
-  author: Wibias
-  category: graphics-and-ui
-  description: 'Native Windows disk-space explorer written in Blood: live map, cleanup findings and read-only
-    Git worktree review.'
-  description_zh: 用 Blood 编写的原生 Windows 磁盘空间浏览器：实时地图、清理发现和只读 Git worktree 审查。
-  verified: true
-  sources:
-  - github-topic:blood-lang
-  - awesome-list:ExtraBinoss/awesome-blood
-  stars: 1
-  blood_versions:
-  - unknown
 - name: bloodstream
   repo: https://github.com/Wibias/bloodstream
   author: Wibias
@@ -5425,6 +5462,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: Blood-Clock
+  repo: https://github.com/Marusame00/Blood-Clock
+  author: Marusame00
+  category: graphics-and-ui
+  description: An analogue clock written in Blood, drawn as a dithered pixel-art watch face on a native
+    pkg/ui canvas.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: blood-console
   repo: https://github.com/msalexms/blood-console
   author: msalexms
@@ -5662,6 +5711,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: blood-mpv
+  repo: https://github.com/alex-hjkl/blood-mpv
+  author: alex-hjkl
+  category: graphics-and-ui
+  description: Blood bindings for libmpv with linear resource ownership, asynchronous playback, gapless
+    audio and embedded video rendering.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: blood-optic
   repo: https://github.com/OneNoted/blood-optic
   author: OneNoted
@@ -5801,18 +5862,6 @@ packages:
   stars: 0
   blood_versions:
   - unknown
-- name: blood-ui-web
-  repo: https://github.com/tedin7/blood-ui-web
-  author: tedin7
-  category: graphics-and-ui
-  description: Pure-Blood Apple-inspired SSR web design system with WCAG light/dark themes, XSS-safe components,
-    and GuideSpec HTML + JSON-LD helpers
-  description_zh: 纯 Blood、Apple 风格的 SSR 网页设计系统，带 WCAG 明/暗主题、防 XSS 组件，以及 GuideSpec HTML + JSON-LD 辅助工具
-  blood_versions:
-  - unknown
-  sources:
-  - github-topic:blood-lang
-  stars: 0
 - name: blood-wayland-shm
   repo: https://github.com/adonm/blood-wayland-shm
   author: adonm
@@ -6121,7 +6170,7 @@ packages:
   blood_versions:
   - unknown
 - name: bond
-  repo: https://github.com/Kevin-Mok/bond
+  repo: https://github.com/Blood-Labs/bond
   author: Kevin-Mok
   category: graphics-and-ui
   description: 'A photo viewer where zooming never waits: every picture becomes a BC7 copy the GPU reads
@@ -6134,7 +6183,7 @@ packages:
   blood_versions:
   - unknown
 - name: bvid
-  repo: https://github.com/Kevin-Mok/bvid
+  repo: https://github.com/Blood-Labs/bvid
   author: Kevin-Mok
   category: graphics-and-ui
   description: 'Native Linux video player built in Blood on libmpv: 4K60 decoded and drawn on the GPU,
@@ -6473,6 +6522,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: lb-blood
+  repo: https://github.com/JustinasLa/lb-blood
+  author: JustinasLa
+  category: graphics-and-ui
+  description: 'loadbearer, rewritten in Blood: turn the computers you already own into one big one. Jobs
+    go over SSH to whichever machine has free CPU or GPU.'
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: leech
   repo: https://github.com/weskor/leech
   author: weskor
@@ -7030,7 +7091,7 @@ packages:
   - blood.supply/registry
   - awesome-list:ExtraBinoss/awesome-blood
   install: blood pkg add github:matthewp/artery@a1b3151e07d02bb1b09db2aab51a942a5a540d53 --path artery
-  stars: 41
+  stars: 43
   blood_versions:
   - unknown
 - name: discord
@@ -7092,6 +7153,30 @@ packages:
   - unknown
   tested_blood_version: 0.0.19
   compat_status: pass
+- name: bludcord
+  repo: https://github.com/binoverfl0w/bludcord
+  author: binoverfl0w
+  category: networking
+  description: Chat on Discord from a native client for Linux, macOS and Windows.
+  description_zh: 从 Linux、macOS 和 Windows 的原生客户端在 Discord 上聊天。
+  sources:
+  - awesome-list:ExtraBinoss/awesome-blood
+  - verified:.blood-code
+  verified: true
+  stars: 5
+  blood_versions:
+  - unknown
+- name: vein
+  repo: https://github.com/psnwd/vein
+  author: psnwd
+  category: networking
+  description: A stupidly fast, HTTP framework for Blood - typed binding, middleware, streaming, SSE/WebSockets.
+  description_zh: 面向 Blood 的快得离谱的 HTTP 框架——类型化绑定、中间件、流式、SSE/WebSockets。
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 5
 - name: blood-rpc
   repo: https://github.com/kulterryan/blood-rpc
   author: kulterryan
@@ -7103,19 +7188,6 @@ packages:
   sources:
   - pull-request
   - verified:.blood-code
-  stars: 4
-  blood_versions:
-  - unknown
-- name: bludcord
-  repo: https://github.com/binoverfl0w/bludcord
-  author: binoverfl0w
-  category: networking
-  description: Chat on Discord from a native client for Linux, macOS and Windows.
-  description_zh: 从 Linux、macOS 和 Windows 的原生客户端在 Discord 上聊天。
-  sources:
-  - awesome-list:ExtraBinoss/awesome-blood
-  - verified:.blood-code
-  verified: true
   stars: 4
   blood_versions:
   - unknown
@@ -7145,17 +7217,6 @@ packages:
   stars: 4
   blood_versions:
   - unknown
-- name: vein
-  repo: https://github.com/psnwd/vein
-  author: psnwd
-  category: networking
-  description: A stupidly fast, HTTP framework for Blood - typed binding, middleware, streaming, SSE/WebSockets.
-  description_zh: 面向 Blood 的快得离谱的 HTTP 框架——类型化绑定、中间件、流式、SSE/WebSockets。
-  blood_versions:
-  - unknown
-  sources:
-  - github-topic:blood-lang
-  stars: 4
 - name: vitals
   repo: https://github.com/cabrinha/vitals
   author: cabrinha
@@ -7250,6 +7311,19 @@ packages:
   - github-topic:blood-lang
   blood_versions:
   - unknown
+- name: bloodstream
+  repo: https://github.com/voidfab/bloodstream
+  author: voidfab
+  category: networking
+  description: Real OS, network, media & hardware connection adapters in Blood (TCP/HTTP/WS/WireRPC sockets,
+    UDP DNS/SSDP, ffmpeg video pipes, macOS CoreAudio) wired to voidfab/bloodmagic.
+  description_zh: Blood 中的真实操作系统、网络、媒体与硬件连接适配器（TCP/HTTP/WS/WireRPC 套接字、UDP DNS/SSDP、ffmpeg 视频管道、macOS
+    CoreAudio），接线到 voidfab/bloodmagic。
+  sources:
+  - github-code:package.blood
+  stars: 2
+  blood_versions:
+  - unknown
 - name: graphql-blood
   repo: https://github.com/bl42/graphql-blood
   author: bl42
@@ -7263,6 +7337,18 @@ packages:
   stars: 2
   blood_versions:
   - unknown
+- name: kardio
+  repo: https://github.com/dzmitrys-dev/kardio
+  author: dzmitrys-dev
+  category: networking
+  description: 'Full-stack web framework for Blood: explicit needs/fails, view without lifetimes, agent-first
+    CLI (WIP)'
+  description_zh: 面向 Blood 的全栈 Web 框架：显式 needs/fails、无生命周期的 view、智能体优先的 CLI（WIP）
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 2
 - name: mqtt.blood
   repo: https://github.com/infinitytmbots/mqtt.blood
   author: infinitytmbots
@@ -7274,6 +7360,17 @@ packages:
   sources:
   - github-topic:blood-lang
   - awesome-list:ExtraBinoss/awesome-blood
+  blood_versions:
+  - unknown
+- name: plasma
+  repo: https://github.com/hlix-ai/plasma
+  author: hlix-ai
+  category: networking
+  description: FastAPI-inspired, Blood-native web framework
+  description_zh: 受 FastAPI 启发、Blood 原生的 Web 框架
+  sources:
+  - github-topic:blood-lang
+  stars: 2
   blood_versions:
   - unknown
 - name: sentry-blood
@@ -7420,19 +7517,6 @@ packages:
   sources:
   - github-topic:blood-lang
   stars: 1
-- name: bloodstream
-  repo: https://github.com/voidfab/bloodstream
-  author: voidfab
-  category: networking
-  description: Real OS, network, media & hardware connection adapters in Blood (TCP/HTTP/WS/WireRPC sockets,
-    UDP DNS/SSDP, ffmpeg video pipes, macOS CoreAudio) wired to voidfab/bloodmagic.
-  description_zh: Blood 中的真实操作系统、网络、媒体与硬件连接适配器（TCP/HTTP/WS/WireRPC 套接字、UDP DNS/SSDP、ffmpeg 视频管道、macOS
-    CoreAudio），接线到 voidfab/bloodmagic。
-  sources:
-  - github-code:package.blood
-  stars: 1
-  blood_versions:
-  - unknown
 - name: bloody-k8s
   repo: https://github.com/samueltorres/bloody-k8s
   author: samueltorres
@@ -7538,18 +7622,6 @@ packages:
   stars: 1
   blood_versions:
   - unknown
-- name: kardio
-  repo: https://github.com/dzmitrys-dev/kardio
-  author: dzmitrys-dev
-  category: networking
-  description: 'Full-stack web framework for Blood: explicit needs/fails, view without lifetimes, agent-first
-    CLI (WIP)'
-  description_zh: 面向 Blood 的全栈 Web 框架：显式 needs/fails、无生命周期的 view、智能体优先的 CLI（WIP）
-  blood_versions:
-  - unknown
-  sources:
-  - github-topic:blood-lang
-  stars: 1
 - name: llm-honeypot
   repo: https://github.com/ngmisl/llm-honeypot
   author: ngmisl
@@ -7563,17 +7635,17 @@ packages:
   stars: 1
   blood_versions:
   - unknown
-- name: plasma
-  repo: https://github.com/hlix-ai/plasma
-  author: hlix-ai
+- name: pulse-asgi
+  repo: https://github.com/Bloodstride-Labs/pulse-asgi
+  author: Bloodstride-Labs
   category: networking
-  description: FastAPI-inspired, Blood-native web framework
-  description_zh: 受 FastAPI 启发、Blood 原生的 Web 框架
-  sources:
-  - github-topic:blood-lang
-  stars: 1
+  description: HTTP/1.1 and WebSocket ASGI server written in Blood for Python applications
+  description_zh: ''
   blood_versions:
   - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 1
 - name: vial
   repo: https://github.com/cabrinha/vial
   author: cabrinha
@@ -7911,6 +7983,17 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   - github-code:package.blood
   stars: 0
+- name: bloodmitm
+  repo: https://github.com/doroved/bloodmitm
+  author: doroved
+  category: networking
+  description: Experimental native macOS HTTP/HTTPS MITM debugging proxy built with Blood & bloodcn
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: bloodwrk
   repo: https://github.com/mcroydon/bloodwrk
   author: mcroydon
@@ -7923,6 +8006,28 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: bloody-impersonate
+  repo: https://github.com/moxw/bloody-impersonate
+  author: moxw
+  category: networking
+  description: Browser-impersonating TLS + HTTP/2 client in pure Blood, zero C
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
+- name: blust
+  repo: https://github.com/blustdev/blust
+  author: blustdev
+  category: networking
+  description: Routes go brrr. A stupidly tiny web framework for Blood.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:bloodlang
+  stars: 0
 - name: BSignalR
   repo: https://github.com/six-tech/BSignalR
   author: six-tech
@@ -8088,6 +8193,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: doppler
+  repo: https://github.com/mdrzn/doppler
+  author: mdrzn
+  category: networking
+  description: Native Windows task manager for Windows and WSL 2. Trace TCP ports to processes, coding
+    agents and Git worktrees. Written in Blood.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: everos-blood
   repo: https://github.com/Angroys/everos-blood
   author: Angroys
@@ -8281,6 +8398,18 @@ packages:
   sources:
   - github-topic:blood-lang
   stars: 0
+- name: sanguicord
+  repo: https://github.com/orkuhh/sanguicord
+  author: orkuhh
+  category: networking
+  description: A modular Discord API v10 library for Blood with typed events, native transport, and interactive
+    offline docs.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: sdks
   repo: https://github.com/postshiba/sdks
   author: postshiba
@@ -8391,7 +8520,7 @@ packages:
   description_zh: 从零用 Blood 编写的无头浏览器：HTML、Markdown、截图、Playwright、Puppeteer、Selenium 与 MCP 集于一文件
   sources:
   - github-topic:blood+code-verified
-  stars: 2052
+  stars: 2573
   blood_versions:
   - unknown
   tested_blood_version: 0.0.23
@@ -8405,7 +8534,7 @@ packages:
   description_zh: 把 agent 带到移动端。抓取、爬取、映射并与每个屏幕交互。用你的手机，或在云端获取真实 iPhone 与 Android 设备。
   sources:
   - github-topic:blood+code-verified
-  stars: 1232
+  stars: 1255
   blood_versions:
   - unknown
   tested_blood_version: 0.0.23
@@ -8421,7 +8550,7 @@ packages:
   - awesome-list:AkashPriyadarshii/awesome-blood
   - verified:.blood-code
   verified: true
-  stars: 518
+  stars: 519
   blood_versions:
   - unknown
   tested_blood_version: 0.0.19
@@ -8435,7 +8564,19 @@ packages:
   description_zh: 一款 Mac 应用，展示你的编码 agent 制作的设计：幻灯片、网页与应用界面置于同一实时看板。用 Blood 编写，内部无浏览器。
   sources:
   - github-code:package.blood
-  stars: 266
+  stars: 288
+  blood_versions:
+  - unknown
+- name: llama.blood
+  repo: https://github.com/Heman10x-NGU/llama.blood
+  author: Heman10x-NGU
+  category: agent-infrastructure
+  description: Native LLM inference engine in Blood + Apple Metal for up to 16 concurrent local agents
+    sharing one prompt (491 KB, zero C++, zero network access)
+  description_zh: Blood + Apple Metal 的原生 LLM 推理引擎，支持多达 16 个并发本地 agent 共享同一 prompt（491 KB，零 C++，零网络访问）
+  sources:
+  - github-topic:blood-lang
+  stars: 181
   blood_versions:
   - unknown
 - name: agent-coworker
@@ -8453,16 +8594,16 @@ packages:
   - unknown
   tested_blood_version: 0.0.19
   compat_status: fail
-- name: llama.blood
-  repo: https://github.com/Heman10x-NGU/llama.blood
-  author: Heman10x-NGU
+- name: microgpt-blood
+  repo: https://github.com/vixhal-baraiya/microgpt-blood
+  author: vixhal-baraiya
   category: agent-infrastructure
-  description: Native LLM inference engine in Blood + Apple Metal for up to 16 concurrent local agents
-    sharing one prompt (491 KB, zero C++, zero network access)
-  description_zh: Blood + Apple Metal 的原生 LLM 推理引擎，支持多达 16 个并发本地 agent 共享同一 prompt（491 KB，零 C++，零网络访问）
+  description: The most atomic way to train and inference a GPT in pure, dependency-free Blood
+  description_zh: 在纯净、无依赖的 Blood 中训练与推理 GPT 的最原子方式
+  stars: 126
+  verified: true
   sources:
   - github-topic:blood-lang
-  stars: 139
   blood_versions:
   - unknown
 - name: iosmux
@@ -8475,19 +8616,18 @@ packages:
     设备、vphone、QA 与发布。
   sources:
   - github-code:package.blood
-  stars: 122
+  stars: 123
   blood_versions:
   - unknown
-- name: microgpt-blood
-  repo: https://github.com/vixhal-baraiya/microgpt-blood
-  author: vixhal-baraiya
+- name: clot
+  repo: https://github.com/isthisben/clot
+  author: isthisben
   category: agent-infrastructure
-  description: The most atomic way to train and inference a GPT in pure, dependency-free Blood
-  description_zh: 在纯净、无依赖的 Blood 中训练与推理 GPT 的最原子方式
-  stars: 118
-  verified: true
+  description: 350 KB native macOS screen recorder + MCP server in Blood & Objective-C
+  description_zh: 350 KB 原生 macOS 录屏工具 + MCP 服务器，用 Blood 与 Objective-C 编写
   sources:
-  - github-topic:blood-lang
+  - github-topic:blood+code-verified
+  stars: 122
   blood_versions:
   - unknown
 - name: intentic
@@ -8499,18 +8639,7 @@ packages:
   description_zh: 面向编码 agent 的开源工作区，运行在你自己的机器上。更多工作。更少 AI 浪费。相同的订阅。
   sources:
   - github-code:package.blood
-  stars: 111
-  blood_versions:
-  - unknown
-- name: clot
-  repo: https://github.com/isthisben/clot
-  author: isthisben
-  category: agent-infrastructure
-  description: 350 KB native macOS screen recorder + MCP server in Blood & Objective-C
-  description_zh: 350 KB 原生 macOS 录屏工具 + MCP 服务器，用 Blood 与 Objective-C 编写
-  sources:
-  - github-topic:blood+code-verified
-  stars: 101
+  stars: 114
   blood_versions:
   - unknown
 - name: BloodDB
@@ -8520,7 +8649,7 @@ packages:
   description: Git for local data & AI agent memory — single-file versioned database with branches, 3-way
     merge, exact SIMD vector search & WASM, built in Blood.
   description_zh: 本地数据与 AI agent 记忆的 Git——单文件版本化数据库，带分支、三路合并、精确 SIMD 向量搜索与 WASM，用 Blood 构建。
-  stars: 96
+  stars: 103
   verified: true
   sources:
   - github-topic:blood-lang
@@ -8529,6 +8658,18 @@ packages:
   - official-issue:#2952
   blood_versions:
   - unknown
+- name: smokinggun
+  repo: https://github.com/morluto/smokinggun
+  author: morluto
+  category: agent-infrastructure
+  description: 'Help your agents find the smoking gun they''re looking for. Optimization evidence for
+    agents: find complexity hotspots.'
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 84
 - name: skills
   repo: https://github.com/lassejlv/skills
   author: lassejlv
@@ -8548,7 +8689,7 @@ packages:
   category: agent-infrastructure
   description: A GPU path tracer written in Blood, built for AI agents that make films
   description_zh: 用 Blood 编写的 GPU 路径追踪器，为制作影片的 AI agent 而建
-  stars: 66
+  stars: 75
   verified: true
   sources:
   - github-topic:blood-lang
@@ -8566,20 +8707,7 @@ packages:
   sources:
   - github-topic:blood-lang
   - github-topic:blood-language
-  stars: 52
-  blood_versions:
-  - unknown
-- name: typ0
-  repo: https://github.com/galfrevn/typ0
-  author: galfrevn
-  category: agent-infrastructure
-  description: Ask a terminal agent to edit project files, run commands and check the results.
-  description_zh: 让终端 agent 编辑项目文件、运行命令并检查结果。
-  sources:
-  - awesome-list:ExtraBinoss/awesome-blood
-  - verified:.blood-code
-  verified: true
-  stars: 52
+  stars: 67
   blood_versions:
   - unknown
 - name: skybleed
@@ -8593,7 +8721,20 @@ packages:
   - unknown
   sources:
   - github-topic:blood-lang
-  stars: 49
+  stars: 65
+- name: typ0
+  repo: https://github.com/galfrevn/typ0
+  author: galfrevn
+  category: agent-infrastructure
+  description: Ask a terminal agent to edit project files, run commands and check the results.
+  description_zh: 让终端 agent 编辑项目文件、运行命令并检查结果。
+  sources:
+  - awesome-list:ExtraBinoss/awesome-blood
+  - verified:.blood-code
+  verified: true
+  stars: 52
+  blood_versions:
+  - unknown
 - name: blood-computer-use
   repo: https://github.com/robzilla1738/blood-computer-use
   author: robzilla1738
@@ -8601,7 +8742,7 @@ packages:
   description: Let AI agents use the apps on your Mac in the background. MCP server, CLI, C library and
     Blood package.
   description_zh: 让 AI agent 在后台使用你 Mac 上的应用。MCP 服务器、CLI、C 库与 Blood 包。
-  stars: 39
+  stars: 41
   verified: true
   sources:
   - github-topic:blood-lang
@@ -8618,11 +8759,36 @@ packages:
   description_zh: 把 Claude Code、Codex 与其他编码 agent 变成独立创始人的 CMO：53 项技能、7 种角色与本地终端 Studio。
   sources:
   - github-topic:blood+code-verified
-  stars: 35
+  stars: 36
   blood_versions:
   - unknown
   tested_blood_version: 0.0.23
   compat_status: fail
+- name: bloodwright
+  repo: https://github.com/Thimorrow/bloodwright
+  author: Thimorrow
+  category: agent-infrastructure
+  description: Experimental browser automation in Blood for AI agents and TypeScript test suites. Native
+    Chromium, Firefox and WebKit drivers with partial Playwright compatibility.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 34
+- name: iceblood
+  repo: https://github.com/nicosuave/iceblood
+  author: nicosuave
+  category: agent-infrastructure
+  description: Query Apache Iceberg tables directly on object storage with SQL.
+  description_zh: 用 SQL 直接在对象存储上查询 Apache Iceberg 表。
+  sources:
+  - awesome-list:ExtraBinoss/awesome-blood
+  - verified:.blood-code
+  verified: true
+  stars: 29
+  blood_versions:
+  - unknown
 - name: dracula
   repo: https://github.com/danieljvdm/dracula
   author: danieljvdm
@@ -8650,19 +8816,6 @@ packages:
   sources:
   - github-code:package.blood
   stars: 28
-- name: iceblood
-  repo: https://github.com/nicosuave/iceblood
-  author: nicosuave
-  category: agent-infrastructure
-  description: Query Apache Iceberg tables directly on object storage with SQL.
-  description_zh: 用 SQL 直接在对象存储上查询 Apache Iceberg 表。
-  sources:
-  - awesome-list:ExtraBinoss/awesome-blood
-  - verified:.blood-code
-  verified: true
-  stars: 25
-  blood_versions:
-  - unknown
 - name: phone-cli
   repo: https://github.com/lusor-ai/phone-cli
   author: lusor-ai
@@ -8671,9 +8824,21 @@ packages:
   description_zh: 从命令行或 MCP 控制真实 iPhone（iOS 27+，零 Xcode）与 Android 设备。
   sources:
   - github-topic:blood+code-verified
-  stars: 21
+  stars: 27
   blood_versions:
   - unknown
+- name: blood-phone
+  repo: https://github.com/lusor-ai/blood-phone
+  author: lusor-ai
+  category: agent-infrastructure
+  description: Pure-Blood mobile phone CLI and stdio MCP server (1.5 MB single binary, ~1 ms cold start,
+    zero deps). For zero-Xcode iOS 27+ see lusor-ai/phone-cli.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 23
 - name: blood-mcp
   repo: https://github.com/AndreaGriffiths11/blood-mcp
   author: AndreaGriffiths11
@@ -8714,6 +8879,21 @@ packages:
   stars: 13
   blood_versions:
   - unknown
+- name: blood-blender
+  repo: https://github.com/lassejlv/blood-blender
+  author: lassejlv
+  category: agent-infrastructure
+  description: Run mesh operations through the command line or MCP in an early Blender port.
+  description_zh: 通过命令行或 MCP 在早期 Blender 移植中运行网格操作。
+  sources:
+  - awesome-list:ExtraBinoss/awesome-blood
+  - verified:.blood-code
+  verified: true
+  stars: 12
+  blood_versions:
+  - unknown
+  tested_blood_version: 0.0.23
+  compat_status: infra-error
 - name: leech
   repo: https://github.com/consolelabs/leech
   author: consolelabs
@@ -8727,21 +8907,6 @@ packages:
   stars: 12
   blood_versions:
   - unknown
-- name: blood-blender
-  repo: https://github.com/lassejlv/blood-blender
-  author: lassejlv
-  category: agent-infrastructure
-  description: Run mesh operations through the command line or MCP in an early Blender port.
-  description_zh: 通过命令行或 MCP 在早期 Blender 移植中运行网格操作。
-  sources:
-  - awesome-list:ExtraBinoss/awesome-blood
-  - verified:.blood-code
-  verified: true
-  stars: 11
-  blood_versions:
-  - unknown
-  tested_blood_version: 0.0.23
-  compat_status: infra-error
 - name: blood-mcp
   repo: https://github.com/jamesward/blood-mcp
   author: jamesward
@@ -8825,6 +8990,19 @@ packages:
   - awesome-list:rbobillot/awesome-blood
   blood_versions:
   - unknown
+- name: BloodTrace-Preview
+  repo: https://github.com/klownDEV/BloodTrace-Preview
+  author: klownDEV
+  category: agent-infrastructure
+  description: A local flight recorder for AI coding agents, built with Blood. Explore five interactive
+    examples for Codex CLI, Claude Code, Gemini CLI and OpenCode.
+  description_zh: 用 Blood 构建的 AI 编码 agent 本地飞行记录仪。探索面向 Codex CLI、Claude Code、Gemini CLI 与 OpenCode 的五个交互示例。
+  verified: true
+  sources:
+  - github-topic:blood-lang
+  stars: 6
+  blood_versions:
+  - unknown
 - name: clawban
   repo: https://github.com/sidpremkumar/clawban
   author: sidpremkumar
@@ -8888,19 +9066,19 @@ packages:
   stars: 3
   blood_versions:
   - unknown
-- name: BloodTrace-Preview
-  repo: https://github.com/klownDEV/BloodTrace-Preview
-  author: klownDEV
+- name: coagula
+  repo: https://github.com/Siyfion/coagula
+  author: Siyfion
   category: agent-infrastructure
-  description: A local flight recorder for AI coding agents, built with Blood. Explore five interactive
-    examples for Codex CLI, Claude Code, Gemini CLI and OpenCode.
-  description_zh: 用 Blood 构建的 AI 编码 agent 本地飞行记录仪。探索面向 Codex CLI、Claude Code、Gemini CLI 与 OpenCode 的五个交互示例。
-  verified: true
+  description: 'An API workbench in a single native binary, written in Blood: curl-style CLI, desktop
+    GUI, TUI, load, race and diff testing, plus an MCP server for your agents 🩸'
+  description_zh: 单个原生二进制中的 API 工作台，用 Blood 编写：curl 风格 CLI、桌面 GUI、TUI、负载/竞态/差异测试，以及面向 agent 的 MCP 服务器
+    🩸
+  blood_versions:
+  - unknown
   sources:
   - github-topic:blood-lang
   stars: 3
-  blood_versions:
-  - unknown
 - name: cyclops
   repo: https://github.com/jimnguyendev/cyclops
   author: jimnguyendev
@@ -8979,6 +9157,30 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   - verified:.blood-code
   verified: true
+  stars: 2
+  blood_versions:
+  - unknown
+- name: blood-core
+  repo: https://github.com/Walkercito/blood-core
+  author: Walkercito
+  category: agent-infrastructure
+  description: Keeps terminals and coding agents alive behind a small API. A rewrite of herdr-core in
+    Blood.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 2
+- name: blood-marrow
+  repo: https://github.com/austeane/blood-marrow
+  author: austeane
+  category: agent-infrastructure
+  description: Search what you and your coding agents said and did in past sessions. Fast, local, made
+    for agents.
+  description_zh: 搜索你与编码 agent 在过往会话中说过与做过的内容。快速、本地、为 agent 而造。
+  sources:
+  - github-topic:blood+code-verified
   stars: 2
   blood_versions:
   - unknown
@@ -9102,6 +9304,32 @@ packages:
   stars: 2
   blood_versions:
   - unknown
+- name: vein
+  repo: https://github.com/agilajah/vein
+  author: agilajah
+  category: agent-infrastructure
+  description: Hybrid agentic browser written in Blood — diff-first, safety firewall, warm Chrome CDP,
+    SQLite flight recorder, and MCP stdio
+  description_zh: 用 Blood 编写的混合式 agentic 浏览器——差异优先、安全防火墙、热 Chrome CDP、SQLite 飞行记录仪与 MCP stdio
+  sources:
+  - github-code:package.blood
+  stars: 2
+  blood_versions:
+  - unknown
+  tested_blood_version: 0.0.23
+  compat_status: pass
+- name: Vsection
+  repo: https://github.com/cinderflaer/Vsection
+  author: cinderflaer
+  category: agent-infrastructure
+  description: Reproducible, zero-Nix, rootless, disposable Linux FHS workspaces for coding agents — written
+    in 100% Pure Blood.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 2
 - name: wasmkeep
   repo: https://github.com/WasmKeep/wasmkeep
   author: WasmKeep
@@ -9192,18 +9420,6 @@ packages:
   stars: 1
   blood_versions:
   - unknown
-- name: blood-marrow
-  repo: https://github.com/austeane/blood-marrow
-  author: austeane
-  category: agent-infrastructure
-  description: Search what you and your coding agents said and did in past sessions. Fast, local, made
-    for agents.
-  description_zh: 搜索你与编码 agent 在过往会话中说过与做过的内容。快速、本地、为 agent 而造。
-  sources:
-  - github-topic:blood+code-verified
-  stars: 1
-  blood_versions:
-  - unknown
 - name: blood-web
   repo: https://github.com/adonm/blood-web
   author: adonm
@@ -9269,6 +9485,18 @@ packages:
   sources:
   - github-topic:blood-lang
   stars: 1
+- name: bloodwork
+  repo: https://github.com/PolariseLabs/bloodwork
+  author: PolariseLabs
+  category: agent-infrastructure
+  description: Git worktrees for coding agents, with node_modules ready to use. Private copy-on-write
+    package copies on macOS, for Claude Code, Codex and you.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 1
 - name: bloody-agents
   repo: https://github.com/hlix-ai/bloody-agents
   author: hlix-ai
@@ -9324,19 +9552,6 @@ packages:
     bpe
   blood_versions:
   - unknown
-- name: coagula
-  repo: https://github.com/Siyfion/coagula
-  author: Siyfion
-  category: agent-infrastructure
-  description: 'An API workbench in a single native binary, written in Blood: curl-style CLI, desktop
-    GUI, TUI, load, race and diff testing, plus an MCP server for your agents 🩸'
-  description_zh: 单个原生二进制中的 API 工作台，用 Blood 编写：curl 风格 CLI、桌面 GUI、TUI、负载/竞态/差异测试，以及面向 agent 的 MCP 服务器
-    🩸
-  blood_versions:
-  - unknown
-  sources:
-  - github-topic:blood-lang
-  stars: 1
 - name: context
   repo: https://github.com/timmo001/context
   author: timmo001
@@ -9348,20 +9563,6 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   - verified:.blood-code
   verified: true
-  stars: 1
-  blood_versions:
-  - unknown
-- name: CrustyRedForge
-  repo: https://github.com/cyuxSz/CrustyRedForge
-  author: cyuxSz
-  category: agent-infrastructure
-  description: CrustyRedForge — Evolutionary Rust ⇄ Blood superoptimization engine (P1..Pn beam search,
-    bit-exact SHA-256 oracle, Blood v0.0.22 + Forge v0.2.3, hardware telemetry, SQLite memory, MCP & egui
-    UI)
-  description_zh: CrustyRedForge——进化式 Rust ⇄ Blood 超优化引擎（P1..Pn 束搜索、位精确 SHA-256 oracle、Blood v0.0.22 +
-    Forge v0.2.3、硬件遥测、SQLite 记忆、MCP 与 egui UI）
-  sources:
-  - github-topic:blood-lang
   stars: 1
   blood_versions:
   - unknown
@@ -9382,6 +9583,18 @@ packages:
   - unknown
   tested_blood_version: 0.0.19
   compat_status: pass
+- name: fireblood
+  repo: https://github.com/cinderflaer/fireblood
+  author: cinderflaer
+  category: agent-infrastructure
+  description: Low-RAM Gecko/Fission browser runtime, drop-in allocator, smart cache, and Code-Mode Browser-Use
+    MCP written in Pure Blood v0.0.24.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 1
 - name: freeblood
   repo: https://github.com/darshanlarekal/freeblood
   author: darshanlarekal
@@ -9395,6 +9608,20 @@ packages:
   stars: 1
   blood_versions:
   - unknown
+- name: glitched-blood
+  repo: https://github.com/bigx333/glitched-blood
+  author: bigx333
+  category: agent-infrastructure
+  description: Glitched Nova, a Mac app and daemon for running coding agents side by side, ported from
+    Go to Blood
+  description_zh: Glitched Nova，一款并行运行编码 agent 的 Mac 应用与守护进程，从 Go 移植到 Blood
+  blood_versions:
+  - unknown
+  sources:
+  - github-code:package.blood
+  stars: 1
+  tested_blood_version: 0.0.23
+  compat_status: infra-error
 - name: hnsw
   repo: https://github.com/superintelligenceco/hnsw
   author: superintelligenceco
@@ -9526,20 +9753,19 @@ packages:
   stars: 1
   blood_versions:
   - unknown
-- name: vein
-  repo: https://github.com/agilajah/vein
-  author: agilajah
+- name: sweat
+  repo: https://github.com/shorastes/sweat
+  author: shorastes
   category: agent-infrastructure
-  description: Hybrid agentic browser written in Blood — diff-first, safety firewall, warm Chrome CDP,
-    SQLite flight recorder, and MCP stdio
-  description_zh: 用 Blood 编写的混合式 agentic 浏览器——差异优先、安全防火墙、热 Chrome CDP、SQLite 飞行记录仪与 MCP stdio
-  sources:
-  - github-code:package.blood
-  stars: 1
+  description: '"Written in Blood and Sweat" — Local-first Agent Hub to discover, install & sync AI skills
+    (SKILL.md), instructions, and MCP servers across 12 coding agents (Claude Code, Codex, OpenCode, Cursor
+    & more).'
+  description_zh: ''
   blood_versions:
   - unknown
-  tested_blood_version: 0.0.23
-  compat_status: pass
+  sources:
+  - github-topic:blood-lang
+  stars: 1
 - name: vena
   repo: https://github.com/antonsxh/vena
   author: antonsxh
@@ -9594,7 +9820,7 @@ packages:
   blood_versions:
   - unknown
 - name: agent-commander
-  repo: https://github.com/saorsa-labs/agent-commander
+  repo: https://github.com/saorsa-labs/mootstone
   author: saorsa-labs
   category: agent-infrastructure
   description: Sovereign, zero-server, multi-agent command workspace for x0x, written in Blood 0.0.23
@@ -9653,6 +9879,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: artery
+  repo: https://github.com/xyzleonn/artery
+  author: xyzleonn
+  category: agent-infrastructure
+  description: 'A sharp Linux file explorer written in Blood — tabs, preview, trash and undo, drag and
+    drop (0px, #dc1f3a, animated Blood-generated SVG assets)'
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: bccusage
   repo: https://github.com/try-to-fly/bccusage
   author: try-to-fly
@@ -9690,6 +9928,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: bleed
+  repo: https://github.com/Thibaultjaigu/bleed
+  author: Thibaultjaigu
+  category: agent-infrastructure
+  description: See where your coding agent bleeds tokens. A flamegraph of your Claude Code spend, written
+    in Blood.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: blood-3d
   repo: https://github.com/machillef/blood-3d
   author: machillef
@@ -9775,6 +10025,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: blood-bay
+  repo: https://github.com/rustybladerunner/blood-bay
+  author: rustybladerunner
+  category: agent-infrastructure
+  description: Native GPU-accelerated 3D model, animation & simulation review bay written in Blood for
+    AI-agent 3D workflows
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: blood-brain
   repo: https://github.com/Kedhareswer/blood-brain
   author: Kedhareswer
@@ -10114,6 +10376,30 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: blooddesign
+  repo: https://github.com/anything-that-has-blood/blooddesign
+  author: anything-that-has-blood
+  category: agent-infrastructure
+  description: A design tool where you and any AI model work on the same canvas. Self-hosted, with MCP
+    for coding agents. Written in Blood.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
+- name: blooddotdemo
+  repo: https://github.com/gofastercloud/blooddotdemo
+  author: gofastercloud
+  category: agent-infrastructure
+  description: blood.demo — Blazing-fast, AAA-quality native Blood product demo & launch experience engine
+    with a built-in MCP server
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: bloodflow
   repo: https://github.com/wojteksacewicz/bloodflow
   author: wojteksacewicz
@@ -10127,6 +10413,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: bloodline
+  repo: https://github.com/xyzleonn/bloodline
+  author: xyzleonn
+  category: agent-infrastructure
+  description: Sharp Linux AI coding workbench built in Blood — multi-provider agents, live quota telemetry,
+    Swarm squads, Prompt Dictionary, Voice-to-Text, and animated Blood-generated SVG assets
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: Bloodory
   repo: https://github.com/Mahdikalantari555/Bloodory
   author: Mahdikalantari555
@@ -10267,6 +10565,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: bring
+  repo: https://github.com/Blood-Labs/bring
+  author: Blood-Labs
+  category: agent-infrastructure
+  description: 'Local coding-agent orchestrator: runs Claude, Codex and OpenCode in sandboxed git worktrees,
+    keeps one event log, merges only on approval.'
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: bspent
   repo: https://github.com/tomismeta/bspent
   author: tomismeta
@@ -10290,6 +10600,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: burst
+  repo: https://github.com/Blood-Labs/burst
+  author: Blood-Labs
+  category: agent-infrastructure
+  description: 'Print-key X11 screenshots and WebM clips in Blood: drag a box, get a bordered PNG on the
+    clipboard or a clip.'
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: cctools
   repo: https://github.com/joshdavenport/cctools
   author: joshdavenport
@@ -10327,6 +10649,19 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: coag
+  repo: https://github.com/elcoosp/coag
+  author: elcoosp
+  category: agent-infrastructure
+  description: 'Campaign engine for Blood''s property-testing and fuzzing stack: persistent minimised
+    corpus, parallel coverage-guided campaigns, PCT/DPOR schedule exploration, deterministic bt1_ witnesses,
+    ledger and ratchet.'
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: columns
   repo: https://github.com/Dava96/columns
   author: Dava96
@@ -10523,20 +10858,6 @@ packages:
   stars: 0
   blood_versions:
   - unknown
-- name: glitched-blood
-  repo: https://github.com/bigx333/glitched-blood
-  author: bigx333
-  category: agent-infrastructure
-  description: Glitched Nova, a Mac app and daemon for running coding agents side by side, ported from
-    Go to Blood
-  description_zh: Glitched Nova，一款并行运行编码 agent 的 Mac 应用与守护进程，从 Go 移植到 Blood
-  blood_versions:
-  - unknown
-  sources:
-  - github-code:package.blood
-  stars: 0
-  tested_blood_version: 0.0.23
-  compat_status: infra-error
 - name: guitarmood-fcb1010
   repo: https://github.com/saada/guitarmood-fcb1010
   author: saada
@@ -10626,6 +10947,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: hylium-nocturn
+  repo: https://github.com/WestJohnson/hylium-nocturn
+  author: WestJohnson
+  category: agent-infrastructure
+  description: A native macOS dashboard for AI agents, workloads, token usage and plan limits. A functional
+    Blood + AppKit tech demo. Fork it, theme it, make it yours.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: ica-unofficial-mcp
   repo: https://github.com/Alegherix/ica-unofficial-mcp
   author: Alegherix
@@ -10652,6 +10985,28 @@ packages:
   - unknown
   sources:
   - github-topic:blood-lang
+  stars: 0
+- name: kea
+  repo: https://github.com/kitfre/kea
+  author: kitfre
+  category: agent-infrastructure
+  description: Terminal workbench for working alongside coding agents in shared rooms, written in Blood
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
+- name: khorne
+  repo: https://github.com/RickyWanga/khorne
+  author: RickyWanga
+  category: agent-infrastructure
+  description: Every agent a champion. A desktop app for Hermes agents, written in Blood.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
   stars: 0
 - name: kicad-blood
   repo: https://github.com/nyaaarc/kicad-blood
@@ -10690,6 +11045,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: library-guard
+  repo: https://github.com/pvnc228/library-guard
+  author: pvnc228
+  category: agent-infrastructure
+  description: Safety-first MP3/FLAC metadata guard for your music library — written in Blood, built by
+    AI agents in ~1.5h
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: lzstring-blood
   repo: https://github.com/Angroys/lzstring-blood
   author: Angroys
@@ -10810,6 +11177,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: morcego
+  repo: https://github.com/mineiro/morcego
+  author: mineiro
+  category: agent-infrastructure
+  description: A software-defined radio receiver for the Mac, with a bat in it. FM, aircraft, ham, boats
+    and walkie-talkies, in a window, the menu bar, a terminal or for agents.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: motion-judge
   repo: https://github.com/andcross-studio/motion-judge
   author: andcross-studio
@@ -10905,6 +11284,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: pawparazzi
+  repo: https://github.com/kashyaparun25/pawparazzi
+  author: kashyaparun25
+  category: agent-infrastructure
+  description: A tiny cat that follows your cursor, naps, types along with you and moonlights as a secret
+    agent. Pick it up and throw it. Written in Blood.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: pearl
   repo: https://github.com/vasilvestre/pearl
   author: vasilvestre
@@ -11008,6 +11399,17 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: purgatory
+  repo: https://github.com/ueberBrot/purgatory
+  author: ueberBrot
+  category: agent-infrastructure
+  description: Runs commands and coding agents in a sandbox, on a copy of your project. Written in Blood.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: radsimblood
   repo: https://github.com/MBemera/radsimblood
   author: MBemera
@@ -11071,6 +11473,17 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: REX
+  repo: https://github.com/PinkGremlin/REX
+  author: PinkGremlin
+  category: agent-infrastructure
+  description: Fast, headless ELF reverse-engineering engine for AI agents.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: rpce-blood
   repo: https://github.com/dsebban/rpce-blood
   author: dsebban
@@ -11404,6 +11817,17 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: vellum
+  repo: https://github.com/Archee-Studio/vellum
+  author: Archee-Studio
+  category: agent-infrastructure
+  description: The headless AutoCAD agents love, written in Blood.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: vena
   repo: https://github.com/goldibb/vena
   author: goldibb
@@ -11500,7 +11924,7 @@ packages:
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   - github-topic:blood-lang
-  stars: 447
+  stars: 456
   blood_versions:
   - unknown
   tested_blood_version: 0.0.23
@@ -11546,6 +11970,20 @@ packages:
   stars: 15
   blood_versions:
   - unknown
+- name: spatter
+  repo: https://github.com/rvcas/spatter
+  author: rvcas
+  category: data-and-databases
+  description: A Drizzle-like type-safe SQL query builder for Blood
+  description_zh: 面向 Blood 的类 Drizzle 类型安全 SQL 查询构建器
+  stars: 13
+  verified: true
+  sources:
+  - github-topic:blood-lang
+  - awesome-list:ExtraBinoss/awesome-blood
+  - awesome-list:hashgraph-online/awesome-blood
+  blood_versions:
+  - unknown
 - name: indexer
   repo: https://github.com/EkuboProtocol/indexer
   author: EkuboProtocol
@@ -11570,20 +12008,6 @@ packages:
   stars: 12
   blood_versions:
   - unknown
-- name: spatter
-  repo: https://github.com/rvcas/spatter
-  author: rvcas
-  category: data-and-databases
-  description: A Drizzle-like type-safe SQL query builder for Blood
-  description_zh: 面向 Blood 的类 Drizzle 类型安全 SQL 查询构建器
-  stars: 12
-  verified: true
-  sources:
-  - github-topic:blood-lang
-  - awesome-list:ExtraBinoss/awesome-blood
-  - awesome-list:hashgraph-online/awesome-blood
-  blood_versions:
-  - unknown
 - name: mongo
   repo: https://github.com/infinitytmbots/mongo.blood
   author: infinitytmbots
@@ -11599,6 +12023,17 @@ packages:
   - awesome-list:rbobillot/awesome-blood
   install: blood pkg add github:infinitytmbots/mongo.blood@13b9eff7bf1cc6081a5aefe3b7630ef4f9074802 --name
     mongo
+  blood_versions:
+  - unknown
+- name: bloodhouse
+  repo: https://github.com/sdairs/bloodhouse
+  author: sdairs
+  category: data-and-databases
+  description: A for-fun port of ClickHouse in 100% pure Blood — built in <1 day by agent swarms
+  description_zh: ClickHouse 的娱乐性移植版，100% 纯 Blood——由 agent 群在 <1 天内构建
+  sources:
+  - github-code:package.blood
+  stars: 6
   blood_versions:
   - unknown
 - name: oxy
@@ -11638,17 +12073,18 @@ packages:
   stars: 5
   blood_versions:
   - unknown
-- name: bloodhouse
-  repo: https://github.com/sdairs/bloodhouse
-  author: sdairs
+- name: pulse
+  repo: https://github.com/simonepelosi/pulse
+  author: simonepelosi
   category: data-and-databases
-  description: A for-fun port of ClickHouse in 100% pure Blood — built in <1 day by agent swarms
-  description_zh: ClickHouse 的娱乐性移植版，100% 纯 Blood——由 agent 群在 <1 天内构建
-  sources:
-  - github-code:package.blood
-  stars: 5
+  description: A minimal, ultra-low-overhead, high-performance HTTP web framework for Blood with opt-in
+    OpenAPI 3.1 & Swagger UI
+  description_zh: ''
   blood_versions:
   - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 5
 - name: slaughterhouse
   repo: https://github.com/oorestisime/slaughterhouse
   author: oorestisime
@@ -11728,6 +12164,29 @@ packages:
   stars: 3
   blood_versions:
   - unknown
+- name: Ferrocrit
+  repo: https://github.com/ssraavi/Ferrocrit
+  author: ssraavi
+  category: data-and-databases
+  description: 'Web framework written in Blood: typed routes, validation, OpenAPI 3.1 and a Django-style
+    ORM'
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 3
+- name: platelet
+  repo: https://github.com/treyorr/platelet
+  author: treyorr
+  category: data-and-databases
+  description: A fast, lightweight, streaming-first DataFrame library for Python powered by Blood.
+  description_zh: 由 Blood 驱动的快速、轻量、流式优先的 Python DataFrame 库。
+  sources:
+  - github-topic:blood+code-verified
+  stars: 3
+  blood_versions:
+  - unknown
 - name: stratum
   repo: https://github.com/tanishq-kumar/stratum
   author: tanishq-kumar
@@ -11781,6 +12240,20 @@ packages:
   stars: 2
   blood_versions:
   - unknown
+- name: blood-geo
+  repo: https://github.com/adonm/blood-geo
+  author: adonm
+  category: data-and-databases
+  description: 'Pure-Blood (caps: []) geospatial geometry, WKB/WKT/GeoJSON, STR R-Tree, CRS/PROJ transforms,
+    H3, and MVT library'
+  description_zh: '纯 Blood（caps: []）地理空间几何、WKB/WKT/GeoJSON、STR R-Tree、CRS/PROJ 变换、H3 和 MVT 库'
+  verified: true
+  sources:
+  - github-topic:blood-lang
+  - awesome-list:ExtraBinoss/awesome-blood
+  stars: 2
+  blood_versions:
+  - unknown
 - name: bloodborm
   repo: https://github.com/pabloprx/bloodborm
   author: pabloprx
@@ -11817,17 +12290,6 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   - verified:.blood-code
   verified: true
-  stars: 2
-  blood_versions:
-  - unknown
-- name: platelet
-  repo: https://github.com/treyorr/platelet
-  author: treyorr
-  category: data-and-databases
-  description: A fast, lightweight, streaming-first DataFrame library for Python powered by Blood.
-  description_zh: 由 Blood 驱动的快速、轻量、流式优先的 Python DataFrame 库。
-  sources:
-  - github-topic:blood+code-verified
   stars: 2
   blood_versions:
   - unknown
@@ -11871,6 +12333,18 @@ packages:
   sources:
   - github-topic:blood-lang
   stars: 2
+- name: aorta
+  repo: https://github.com/spiritledsoftware/aorta
+  author: spiritledsoftware
+  category: data-and-databases
+  description: High-performance ECMAScript engine and Node.js-compatible runtime written in Blood with
+    NaN-boxed VM, hidden classes, and ARM64 JIT
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 1
 - name: blood-apogee
   repo: https://github.com/OneNoted/blood-apogee
   author: OneNoted
@@ -11887,20 +12361,19 @@ packages:
   - unknown
   tested_blood_version: 0.0.19
   compat_status: pass
-- name: blood-geo
-  repo: https://github.com/adonm/blood-geo
-  author: adonm
+- name: blood-evm
+  repo: https://github.com/AlifRetro19/blood-evm
+  author: AlifRetro19
   category: data-and-databases
-  description: 'Pure-Blood (caps: []) geospatial geometry, WKB/WKT/GeoJSON, STR R-Tree, CRS/PROJ transforms,
-    H3, and MVT library'
-  description_zh: '纯 Blood（caps: []）地理空间几何、WKB/WKT/GeoJSON、STR R-Tree、CRS/PROJ 变换、H3 和 MVT 库'
-  verified: true
-  sources:
-  - github-topic:blood-lang
-  - awesome-list:ExtraBinoss/awesome-blood
-  stars: 1
+  description: Read-only EVM JSON-RPC client for block number, native balance, and ERC-20 balanceOf over
+    HTTP with exact U256 decimal output and no signing or keys.
+  description_zh: ''
   blood_versions:
   - unknown
+  sources:
+  - awesome-list:hashgraph-online/awesome-blood
+  verified: false
+  stars: 1
 - name: blood-jsonl
   repo: https://github.com/ibraschwan/blood-jsonl
   author: ibraschwan
@@ -11910,6 +12383,19 @@ packages:
   description_zh: JSONL 数据集工具：字段统计、过滤与投影、去重、OpenAI 聊天格式检查和确定性训练/测试划分。
   sources:
   - github-topic:blood-lang
+  stars: 1
+  blood_versions:
+  - unknown
+- name: blood-media
+  repo: https://github.com/mweinbach/blood-media
+  author: mweinbach
+  category: data-and-databases
+  description: Explore an early media toolkit and check which codecs and container formats it implements.
+  description_zh: 探索早期媒体工具包，并查看它实现了哪些编解码器和容器格式。
+  sources:
+  - awesome-list:ExtraBinoss/awesome-blood
+  - verified:.blood-code
+  verified: true
   stars: 1
   blood_versions:
   - unknown
@@ -12035,6 +12521,29 @@ packages:
   stars: 1
   blood_versions:
   - unknown
+- name: KOVAL
+  repo: https://github.com/cyuxSz/KOVAL
+  author: cyuxSz
+  category: data-and-databases
+  description: KOVAL — Evolutionary Rust ⇄ Blood superoptimization engine (P1..Pn beam search, bit-exact
+    SHA-256 oracle, Blood v0.0.22 + Forge v0.2.3, hardware telemetry, SQLite memory, MCP & egui UI)
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 1
+- name: linq-blood-lang
+  repo: https://github.com/dzmitrys-dev/linq-blood-lang
+  author: dzmitrys-dev
+  category: data-and-databases
+  description: LINQ-style queries and a typed SQL builder for Blood. Experimental; Blood is pre-alpha.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 1
 - name: marrow
   repo: https://github.com/pathei-kosmos/marrow
   author: pathei-kosmos
@@ -12161,6 +12670,17 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: axo
+  repo: https://github.com/MasRama/axo
+  author: MasRama
+  category: data-and-databases
+  description: 'The axios API for Blood: instances, interceptors, JSON, forms, redirects and timeouts'
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: beichen-anvilcolors
   repo: https://github.com/beichenmc/beichen-anvilcolors
   author: beichenmc
@@ -12210,6 +12730,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: biblemarrow
+  repo: https://github.com/spidercam/biblemarrow
+  author: spidercam
+  category: data-and-databases
+  description: Verse-by-verse Reformed Bible study platform for all 66 books—BSB/KJV/WEB, Hebrew, Aramaic,
+    Greek & LXX interlinears, Strong's lexicon, and 20 historic commentaries—built in Blood.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: blood-actor
   repo: https://github.com/logres-io/blood-actor
   author: logres-io
@@ -12309,19 +12841,6 @@ packages:
   stars: 0
   blood_versions:
   - unknown
-- name: blood-media
-  repo: https://github.com/mweinbach/blood-media
-  author: mweinbach
-  category: data-and-databases
-  description: Explore an early media toolkit and check which codecs and container formats it implements.
-  description_zh: 探索早期媒体工具包，并查看它实现了哪些编解码器和容器格式。
-  sources:
-  - awesome-list:ExtraBinoss/awesome-blood
-  - verified:.blood-code
-  verified: true
-  stars: 0
-  blood_versions:
-  - unknown
 - name: blood-mirror
   repo: https://github.com/blood-grimoire/blood-mirror
   author: blood-grimoire
@@ -12378,6 +12897,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: blood-pgcblock
+  repo: https://github.com/tedin7/blood-pgcblock
+  author: tedin7
+  category: data-and-databases
+  description: Pure-Blood byte-identical columnar micro-block codec (BCBLK2) for PostgreSQL STORAGE EXTERNAL
+    slicing + 128-bit additive BLAKE3 multiset hash (H128)
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: blood-pgkit
   repo: https://github.com/ericfode/blood-pgkit
   author: ericfode
@@ -12445,6 +12976,18 @@ packages:
   - unknown
   tested_blood_version: 0.0.19
   compat_status: infra-error
+- name: blood-resp
+  repo: https://github.com/euskadi31/blood-resp
+  author: euskadi31
+  category: data-and-databases
+  description: 'Redis protocol (RESP2 and RESP3) library for the Blood language: streaming decoder, encoder
+    and zero-copy lexer, for clients and servers.'
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: blood-shop
   repo: https://github.com/mattstyles333/blood-shop
   author: mattstyles333
@@ -12647,6 +13190,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: bloody-duck
+  repo: https://github.com/crazy-treyn/bloody-duck
+  author: crazy-treyn
+  category: data-and-databases
+  description: Bloody Duck embeds DuckDB in Blood apps. Run SQL in a native executable or in the browser
+    with WebAssembly and Arrow.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: bloodydb
   repo: https://github.com/TechDev009/bloodydb
   author: TechDev009
@@ -12657,6 +13212,18 @@ packages:
   - unknown
   sources:
   - github-topic:blood-lang
+  stars: 0
+- name: BloodyRemote
+  repo: https://github.com/JukeNews/BloodyRemote
+  author: JukeNews
+  category: data-and-databases
+  description: Self-hosted cross-platform PC remote control suite for Windows, macOS, Linux & Raspberry
+    Pi — Blood & Rust servers with native Android, iOS & Web PWA clients
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
   stars: 0
 - name: bloom
   repo: https://github.com/Lantianyou/bloom
@@ -12885,6 +13452,18 @@ packages:
   - unknown
   sources:
   - github-topic:blood-lang
+  stars: 0
+- name: hemodiff
+  repo: https://github.com/nateships/hemodiff
+  author: nateships
+  category: data-and-databases
+  description: 'Diff anything: text, folders, Git changes, merges, images, PDF, CSV, JSON, YAML, TOML,
+    SQLite, zip, tar and hex. Written in Blood.'
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
   stars: 0
 - name: html.blood
   repo: https://github.com/cjanietz/html.blood
@@ -13288,7 +13867,7 @@ packages:
   description_zh: 为会写代码的机器打造的编程系统。由 Y Combinator 支持（F26）。
   sources:
   - github-code:package.blood
-  stars: 3498
+  stars: 3500
   blood_versions:
   - unknown
   tested_blood_version: 0.0.23
@@ -13301,7 +13880,7 @@ packages:
   description_zh: 为调用模式描述工具的程序准备的受限 JavaScript 运行时
   sources:
   - github-code:package.blood
-  stars: 918
+  stars: 920
   blood_versions:
   - unknown
 - name: thorn
@@ -13327,7 +13906,7 @@ packages:
   - awesome-list:rbobillot/awesome-blood
   - verified:.blood-code
   verified: true
-  stars: 69
+  stars: 70
   blood_versions:
   - unknown
 - name: flex
@@ -13340,7 +13919,20 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   - verified:.blood-code
   verified: true
-  stars: 45
+  stars: 61
+  blood_versions:
+  - unknown
+- name: blood-scanner
+  repo: https://github.com/hashgraph-online/blood-scanner
+  author: hashgraph-online
+  category: tools-and-package-management
+  description: Static security scanner and trust scoring for Blood projects
+  description_zh: Blood 项目的静态安全扫描与信任评分
+  stars: 33
+  verified: true
+  sources:
+  - github-topic:blood-lang
+  - awesome-list:ExtraBinoss/awesome-blood
   blood_versions:
   - unknown
 - name: blood-nix
@@ -13370,20 +13962,7 @@ packages:
   - blood-lang.org
   - verified:.blood-code
   verified: true
-  stars: 25
-  blood_versions:
-  - unknown
-- name: blood-scanner
-  repo: https://github.com/hashgraph-online/blood-scanner
-  author: hashgraph-online
-  category: tools-and-package-management
-  description: Static security scanner and trust scoring for Blood projects
-  description_zh: Blood 项目的静态安全扫描与信任评分
-  stars: 24
-  verified: true
-  sources:
-  - github-topic:blood-lang
-  - awesome-list:ExtraBinoss/awesome-blood
+  stars: 26
   blood_versions:
   - unknown
 - name: v8-blood
@@ -13476,17 +14055,16 @@ packages:
   stars: 10
   blood_versions:
   - unknown
-- name: blood-launcher
-  repo: https://github.com/davidpdrsn/blood-launcher
-  author: davidpdrsn
+- name: bloodcn
+  repo: https://github.com/dazacode/bloodcn
+  author: dazacode
   category: tools-and-package-management
-  description: Launch apps, search clipboard history and pick emoji from the keyboard on macOS.
-  description_zh: 在 macOS 上用键盘启动应用、搜索剪贴板历史和挑选 emoji。
+  description: 'shadcn/ui for the Blood programming language: 61 native, accessible UI components, 8 themes
+    in light/dark, zero-allocation frames, headless tests.'
+  description_zh: Blood 编程语言版的 shadcn/ui：61 个原生、无障碍 UI 组件、8 套亮/暗主题、零分配帧、无头测试。
   sources:
-  - awesome-list:ExtraBinoss/awesome-blood
-  - verified:.blood-code
-  verified: true
-  stars: 7
+  - github-topic:blood-lang
+  stars: 9
   blood_versions:
   - unknown
 - name: bloody-tsc
@@ -13495,6 +14073,19 @@ packages:
   category: tools-and-package-management
   description: Try an experimental port of the TypeScript 7 compiler.
   description_zh: 试用 TypeScript 7 编译器的实验性移植版。
+  sources:
+  - awesome-list:ExtraBinoss/awesome-blood
+  - verified:.blood-code
+  verified: true
+  stars: 9
+  blood_versions:
+  - unknown
+- name: blood-launcher
+  repo: https://github.com/davidpdrsn/blood-launcher
+  author: davidpdrsn
+  category: tools-and-package-management
+  description: Launch apps, search clipboard history and pick emoji from the keyboard on macOS.
+  description_zh: 在 macOS 上用键盘启动应用、搜索剪贴板历史和挑选 emoji。
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   - verified:.blood-code
@@ -13604,15 +14195,17 @@ packages:
   stars: 5
   blood_versions:
   - unknown
-- name: bloodcn
-  repo: https://github.com/dazacode/bloodcn
-  author: dazacode
+- name: Blood-Office
+  repo: https://github.com/saboorsarem/Blood-Office
+  author: saboorsarem
   category: tools-and-package-management
-  description: 'shadcn/ui for the Blood programming language: 61 native, accessible UI components, 8 themes
-    in light/dark, zero-allocation frames, headless tests.'
-  description_zh: Blood 编程语言版的 shadcn/ui：61 个原生、无障碍 UI 组件、8 套亮/暗主题、零分配帧、无头测试。
+  description: Blood Office — native desktop office suite (Writer, Calc, Slides) written in the Blood
+    programming language, with OOXML (.docx, .xlsx, .pptx), CSV, Markdown, and PDF support and a GPU-accelerated
+    Blood UI.
+  description_zh: Blood Office——用 Blood 编程语言写的原生桌面办公套件（Writer、Calc、Slides），支持 OOXML（.docx、.xlsx、.pptx）、CSV、Markdown
+    和 PDF，带 GPU 加速的 Blood UI。
   sources:
-  - github-topic:blood-lang
+  - github-topic:blood+code-verified
   stars: 4
   blood_versions:
   - unknown
@@ -13643,6 +14236,19 @@ packages:
   stars: 4
   blood_versions:
   - unknown
+- name: ts-blood
+  repo: https://github.com/simon-marcus/ts-blood
+  author: simon-marcus
+  category: tools-and-package-management
+  description: Study an experimental implementation of the TypeScript 7 compiler in Blood.
+  description_zh: 研究 Blood 中 TypeScript 7 编译器的实验性实现。
+  sources:
+  - awesome-list:ExtraBinoss/awesome-blood
+  - verified:.blood-code
+  verified: true
+  stars: 3
+  blood_versions:
+  - unknown
 - name: blood-arabic
   repo: https://github.com/thegamern94-art/blood-arabic
   author: thegamern94-art
@@ -13666,20 +14272,6 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   - verified:.blood-code
   verified: true
-  stars: 2
-  blood_versions:
-  - unknown
-- name: Blood-Office
-  repo: https://github.com/saboorsarem/Blood-Office
-  author: saboorsarem
-  category: tools-and-package-management
-  description: Blood Office — native desktop office suite (Writer, Calc, Slides) written in the Blood
-    programming language, with OOXML (.docx, .xlsx, .pptx), CSV, Markdown, and PDF support and a GPU-accelerated
-    Blood UI.
-  description_zh: Blood Office——用 Blood 编程语言写的原生桌面办公套件（Writer、Calc、Slides），支持 OOXML（.docx、.xlsx、.pptx）、CSV、Markdown
-    和 PDF，带 GPU 加速的 Blood UI。
-  sources:
-  - github-topic:blood+code-verified
   stars: 2
   blood_versions:
   - unknown
@@ -13826,19 +14418,6 @@ packages:
   - unknown
   tested_blood_version: 0.0.19
   compat_status: fail
-- name: ts-blood
-  repo: https://github.com/simon-marcus/ts-blood
-  author: simon-marcus
-  category: tools-and-package-management
-  description: Study an experimental implementation of the TypeScript 7 compiler in Blood.
-  description_zh: 研究 Blood 中 TypeScript 7 编译器的实验性实现。
-  sources:
-  - awesome-list:ExtraBinoss/awesome-blood
-  - verified:.blood-code
-  verified: true
-  stars: 2
-  blood_versions:
-  - unknown
 - name: bcomp
   repo: https://github.com/vilmerfrost/bcomp
   author: vilmerfrost
@@ -13926,6 +14505,18 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   - verified:.blood-code
   verified: true
+  stars: 1
+  blood_versions:
+  - unknown
+- name: blood-wasm
+  repo: https://github.com/build-on-blood/blood-wasm
+  author: build-on-blood
+  category: tools-and-package-management
+  description: WebAssembly target probes, starter templates, and runtime checks for the Blood programming
+    language.
+  description_zh: 面向 Blood 编程语言的 WebAssembly 目标探针、起步模板和运行时检查。
+  sources:
+  - github-topic:blood-lang
   stars: 1
   blood_versions:
   - unknown
@@ -14153,6 +14744,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: benchfmt.blood
+  repo: https://github.com/bwplotka/benchfmt.blood
+  author: bwplotka
+  category: tools-and-package-management
+  description: golang.org/x/perf/benchfmt but for Blood language. Use `benchstat` on blood benchmarking
+    results!
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: bgit
   repo: https://github.com/wlkr-si/bgit
   author: wlkr-si
@@ -14178,6 +14781,17 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: blinter
+  repo: https://github.com/alexnicita/blinter
+  author: alexnicita
+  category: tools-and-package-management
+  description: A tiny Rust linter written in Blood. Nine checks, zero dependencies, no Cargo required.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: blood-anything
   repo: https://github.com/srsjony/blood-anything
   author: srsjony
@@ -14448,18 +15062,6 @@ packages:
   stars: 0
   blood_versions:
   - unknown
-- name: blood-wasm
-  repo: https://github.com/build-on-blood/blood-wasm
-  author: build-on-blood
-  category: tools-and-package-management
-  description: WebAssembly target probes, starter templates, and runtime checks for the Blood programming
-    language.
-  description_zh: 面向 Blood 编程语言的 WebAssembly 目标探针、起步模板和运行时检查。
-  sources:
-  - github-topic:blood-lang
-  stars: 0
-  blood_versions:
-  - unknown
 - name: blood-web
   repo: https://github.com/vibesdotdev/blood-web
   author: vibesdotdev
@@ -14510,6 +15112,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: bloodcv
+  repo: https://github.com/zeyadhost/bloodcv
+  author: zeyadhost
+  category: tools-and-package-management
+  description: A native Blood port of OpenCV 4.14.0 in progress, with SIMD kernels, differential tests
+    against C++ OpenCV, and native and WebAssembly benchmarks.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: bloodgram
   repo: https://github.com/BlindMaster24/bloodgram
   author: BlindMaster24
@@ -14562,6 +15176,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: bloodtest
+  repo: https://github.com/Thimorrow/bloodtest
+  author: Thimorrow
+  category: tools-and-package-management
+  description: A JavaScript and TypeScript test runner built with Blood and JavaScriptCore. Tracks imports
+    and reruns affected tests on macOS and Linux.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: bloodup
   repo: https://github.com/gonzalogjuka/bloodup
   author: gonzalogjuka
@@ -14907,6 +15533,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: Passage
+  repo: https://github.com/nazeeh111/Passage
+  author: nazeeh111
+  category: tools-and-package-management
+  description: A Blood compiler for migrating running workflows. Verify completed work, preserve pending
+    effects and retire old workers with checked evidence.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-language
+  stars: 0
 - name: potion
   repo: https://github.com/pranavkarthik10/potion
   author: pranavkarthik10
@@ -15005,6 +15643,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: sparemac
+  repo: https://github.com/jdqniel/sparemac
+  author: jdqniel
+  category: tools-and-package-management
+  description: 'Run your pull requests'' CI on a Mac you already own: throwaway Linux containers, warm
+    caches, no Actions minutes. Written in Blood.'
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: sudoku-race
   repo: https://github.com/tempextAI/sudoku-race
   author: tempextAI
@@ -15142,7 +15792,7 @@ packages:
   - unknown
   sources:
   - github-code:package.blood
-  stars: 4
+  stars: 5
   tested_blood_version: 0.0.23
   compat_status: pass
 - name: blood-zed
@@ -15152,7 +15802,7 @@ packages:
   description: 'Blood language support for the Zed editor: syntax highlighting, LSP, tasks, and runnable
     tests.'
   description_zh: Zed 编辑器的 Blood 语言支持：语法高亮、LSP、任务和可运行测试。
-  stars: 3
+  stars: 4
   verified: true
   sources:
   - github-topic:blood-lang
@@ -15174,6 +15824,20 @@ packages:
   stars: 3
   blood_versions:
   - unknown
+- name: bloodshot
+  repo: https://github.com/DaniGarridoNunez/bloodshot
+  author: DaniGarridoNunez
+  category: editor-support
+  description: Native Mac screen recorder and editor, written in Blood. Zooms, camera, captions, and an
+    MCP server for agents.
+  description_zh: 用 Blood 编写的原生 Mac 屏幕录制与编辑器。缩放、摄像头、字幕，以及供智能体使用的 MCP 服务器。
+  verified: true
+  sources:
+  - github-topic:blood-lang
+  - awesome-list:ExtraBinoss/awesome-blood
+  stars: 2
+  blood_versions:
+  - unknown
 - name: duckblood
   repo: https://github.com/adonm/duckblood
   author: adonm
@@ -15187,6 +15851,19 @@ packages:
   sources:
   - github-topic:blood-lang
   - awesome-list:ExtraBinoss/awesome-blood
+  blood_versions:
+  - unknown
+- name: blood-analyzer
+  repo: https://github.com/sharifhsn/blood-analyzer
+  author: sharifhsn
+  category: editor-support
+  description: Get compiler-backed language-server features for Blood in VS Code and Zed.
+  description_zh: 在 VS Code 和 Zed 中获得编译器支持的 Blood 语言服务器功能。
+  sources:
+  - awesome-list:ExtraBinoss/awesome-blood
+  - verified:.blood-code
+  verified: true
+  stars: 1
   blood_versions:
   - unknown
 - name: blood-orca
@@ -15235,20 +15912,6 @@ packages:
   description_zh: Blood 语言上的 Emacs：字节码 VM、GC、oracle TDD
   sources:
   - github-code:package.blood
-  stars: 1
-  blood_versions:
-  - unknown
-- name: bloodshot
-  repo: https://github.com/DaniGarridoNunez/bloodshot
-  author: DaniGarridoNunez
-  category: editor-support
-  description: Native Mac screen recorder and editor, written in Blood. Zooms, camera, captions, and an
-    MCP server for agents.
-  description_zh: 用 Blood 编写的原生 Mac 屏幕录制与编辑器。缩放、摄像头、字幕，以及供智能体使用的 MCP 服务器。
-  verified: true
-  sources:
-  - github-topic:blood-lang
-  - awesome-list:ExtraBinoss/awesome-blood
   stars: 1
   blood_versions:
   - unknown
@@ -15310,19 +15973,6 @@ packages:
   category: editor-support
   description: Write Markdown in a native desktop editor built with SDL3.
   description_zh: 在用 SDL3 构建的原生桌面编辑器中写 Markdown。
-  sources:
-  - awesome-list:ExtraBinoss/awesome-blood
-  - verified:.blood-code
-  verified: true
-  stars: 0
-  blood_versions:
-  - unknown
-- name: blood-analyzer
-  repo: https://github.com/sharifhsn/blood-analyzer
-  author: sharifhsn
-  category: editor-support
-  description: Get compiler-backed language-server features for Blood in VS Code and Zed.
-  description_zh: 在 VS Code 和 Zed 中获得编译器支持的 Blood 语言服务器功能。
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   - verified:.blood-code
@@ -15466,6 +16116,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: blood-ggmlq
+  repo: https://github.com/JellyPork/blood-ggmlq
+  author: JellyPork
+  category: editor-support
+  description: Read, write and multiply the quantized tensors in GGUF model files, in pure Blood. Same
+    bits as ggml. Experimental.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: blood-height
   repo: https://github.com/blood-grimoire/blood-height
   author: blood-grimoire
@@ -15527,6 +16189,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: blood-lightning
+  repo: https://github.com/xberenguer/blood-lightning
+  author: xberenguer
+  category: editor-support
+  description: Animated ASCII thunderstorm wallpaper for Wayland with synchronized keyboard backlighting.
+    Written in Blood and tested on Hyprland with ARM64 Linux. Includes a browser preview.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: blood-lsp
   repo: https://github.com/conikeec/blood-lsp
   author: conikeec
@@ -15588,6 +16262,17 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: blood-tetris
+  repo: https://github.com/varyform/blood-tetris
+  author: varyform
+  category: editor-support
+  description: 'Tetris for macOS in Blood: Metal rendering, HDR effects and fully synthesized sound'
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: blood-toll
   repo: https://github.com/blood-grimoire/blood-toll
   author: blood-grimoire
@@ -15839,7 +16524,7 @@ packages:
   description_zh: 用 Blood 编写的代码优先电影工作室
   sources:
   - github-code:package.blood
-  stars: 2894
+  stars: 3575
   blood_versions:
   - unknown
 - name: experiments
@@ -15867,7 +16552,7 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   - verified:.blood-code
   verified: true
-  stars: 472
+  stars: 473
   blood_versions:
   - unknown
   tested_blood_version: 0.0.19
@@ -15882,7 +16567,7 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   - verified:.blood-code
   verified: true
-  stars: 392
+  stars: 411
   blood_versions:
   - unknown
   tested_blood_version: 0.0.23
@@ -15896,7 +16581,7 @@ packages:
   description_zh: Mac 上免费开源的 OBS 替代品：场景和源，每个源录为单独文件（ISO），CPU 约为 OBS 的一半，CLI 和 MCP 控制。Rust，Apple silicon。
   sources:
   - github-code:package.blood
-  stars: 364
+  stars: 366
   blood_versions:
   - unknown
 - name: crypt
@@ -15909,7 +16594,7 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   - verified:.blood-code
   verified: true
-  stars: 316
+  stars: 318
   blood_versions:
   - unknown
 - name: easyracer
@@ -15938,7 +16623,7 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   - verified:.blood-code
   verified: true
-  stars: 188
+  stars: 190
   blood_versions:
   - unknown
 - name: blood
@@ -15951,7 +16636,7 @@ packages:
   - awesome-list:AkashPriyadarshii/awesome-blood
   - verified:.blood-code
   verified: true
-  stars: 160
+  stars: 164
   blood_versions:
   - unknown
   tested_blood_version: 0.0.19
@@ -15969,6 +16654,19 @@ packages:
   stars: 115
   blood_versions:
   - unknown
+- name: bloodmotion
+  repo: https://github.com/bikinmotion/bloodmotion
+  author: bikinmotion
+  category: applications
+  description: Hyperframes alternative, written in blood language, HTML to video engine, without a browser
+  description_zh: Hyperframes 替代品，用 blood 语言编写，HTML 转视频引擎，无需浏览器
+  blood_versions:
+  - unknown
+  sources:
+  - github-code:package.blood
+  stars: 104
+  tested_blood_version: 0.0.23
+  compat_status: fail
 - name: quorum
   repo: https://github.com/elianiva/quorum
   author: elianiva
@@ -15985,19 +16683,6 @@ packages:
   - unknown
   tested_blood_version: 0.0.19
   compat_status: pass
-- name: bloodmotion
-  repo: https://github.com/bikinmotion/bloodmotion
-  author: bikinmotion
-  category: applications
-  description: Hyperframes alternative, written in blood language, HTML to video engine, without a browser
-  description_zh: Hyperframes 替代品，用 blood 语言编写，HTML 转视频引擎，无需浏览器
-  blood_versions:
-  - unknown
-  sources:
-  - github-code:package.blood
-  stars: 81
-  tested_blood_version: 0.0.23
-  compat_status: fail
 - name: dotfiles
   repo: https://github.com/edmundmiller/dotfiles
   author: edmundmiller
@@ -16009,6 +16694,58 @@ packages:
   stars: 80
   blood_versions:
   - unknown
+- name: bone-native
+  repo: https://github.com/tuancookiez-hub/bone-native
+  author: tuancookiez-hub
+  category: applications
+  description: iPhone and Android apps in pure Blood. No Swift, Java, Kotlin or JavaScript files.
+  description_zh: 纯 Blood 的 iPhone 和 Android 应用。没有 Swift、Java、Kotlin 或 JavaScript 文件。
+  sources:
+  - github-topic:blood-lang
+  stars: 71
+  blood_versions:
+  - unknown
+- name: Bloodcast
+  repo: https://github.com/ChloeVPin/Bloodcast
+  author: ChloeVPin
+  category: applications
+  description: A small macOS launcher written in Blood, with native Liquid Glass.
+  description_zh: 用 Blood 编写的小型 macOS 启动器，带原生 Liquid Glass。
+  sources:
+  - github-topic:blood+code-verified
+  stars: 70
+  blood_versions:
+  - unknown
+- name: kicad-blood
+  repo: https://github.com/BackplaneWorks/kicad-blood
+  author: BackplaneWorks
+  category: applications
+  description: Experimental port of KiCad's board and schematic engine to Blood, with a desktop editor
+    in Rust
+  description_zh: KiCad 电路板和原理图引擎移植到 Blood 的实验版，带 Rust 桌面编辑器
+  sources:
+  - github-topic:blood+code-verified
+  stars: 70
+  blood_versions:
+  - unknown
+- name: marrow
+  repo: https://github.com/MarrowMC/marrow
+  author: MarrowMC
+  category: applications
+  description: Load Minecraft mods and run their logic as native Blood code.
+  description_zh: 加载 Minecraft 模组并将其逻辑作为原生 Blood 代码运行。
+  sources:
+  - awesome-list:AkashPriyadarshii/awesome-blood
+  - awesome-list:ExtraBinoss/awesome-blood
+  - awesome-list:Ucok23/awesome-blood
+  - awesome-list:rbobillot/awesome-blood
+  - verified:.blood-code
+  verified: true
+  stars: 69
+  blood_versions:
+  - unknown
+  tested_blood_version: 0.0.19
+  compat_status: fail
 - name: blood-anything
   repo: https://github.com/vincentkoc/blood-anything
   author: vincentkoc
@@ -16020,17 +16757,6 @@ packages:
   - verified:.blood-code
   verified: true
   stars: 67
-  blood_versions:
-  - unknown
-- name: bone-native
-  repo: https://github.com/tuancookiez-hub/bone-native
-  author: tuancookiez-hub
-  category: applications
-  description: iPhone and Android apps in pure Blood. No Swift, Java, Kotlin or JavaScript files.
-  description_zh: 纯 Blood 的 iPhone 和 Android 应用。没有 Swift、Java、Kotlin 或 JavaScript 文件。
-  sources:
-  - github-topic:blood-lang
-  stars: 66
   blood_versions:
   - unknown
 - name: btorrent
@@ -16046,46 +16772,6 @@ packages:
   stars: 66
   blood_versions:
   - unknown
-- name: kicad-blood
-  repo: https://github.com/BackplaneWorks/kicad-blood
-  author: BackplaneWorks
-  category: applications
-  description: Experimental port of KiCad's board and schematic engine to Blood, with a desktop editor
-    in Rust
-  description_zh: KiCad 电路板和原理图引擎移植到 Blood 的实验版，带 Rust 桌面编辑器
-  sources:
-  - github-topic:blood+code-verified
-  stars: 65
-  blood_versions:
-  - unknown
-- name: marrow
-  repo: https://github.com/MarrowMC/marrow
-  author: MarrowMC
-  category: applications
-  description: Load Minecraft mods and run their logic as native Blood code.
-  description_zh: 加载 Minecraft 模组并将其逻辑作为原生 Blood 代码运行。
-  sources:
-  - awesome-list:ExtraBinoss/awesome-blood
-  - awesome-list:rbobillot/awesome-blood
-  - awesome-list:AkashPriyadarshii/awesome-blood
-  - verified:.blood-code
-  verified: true
-  stars: 65
-  blood_versions:
-  - unknown
-  tested_blood_version: 0.0.19
-  compat_status: fail
-- name: Bloodcast
-  repo: https://github.com/ChloeVPin/Bloodcast
-  author: ChloeVPin
-  category: applications
-  description: A small macOS launcher written in Blood, with native Liquid Glass.
-  description_zh: 用 Blood 编写的小型 macOS 启动器，带原生 Liquid Glass。
-  sources:
-  - github-topic:blood+code-verified
-  stars: 64
-  blood_versions:
-  - unknown
 - name: bandage
   repo: https://github.com/anveld-dev/bandage
   author: anveld-dev
@@ -16097,7 +16783,7 @@ packages:
   - official-issue:#2952
   - verified:.blood-code
   verified: true
-  stars: 48
+  stars: 55
   blood_versions:
   - unknown
 - name: spore
@@ -16115,6 +16801,17 @@ packages:
   - unknown
   tested_blood_version: 0.0.19
   compat_status: pass
+- name: BloodHeroUI
+  repo: https://github.com/Porabuild/BloodHeroUI
+  author: Porabuild
+  category: applications
+  description: HeroUI v3 design system built on Blood (pkg/ui)
+  description_zh: 构建在 Blood 上的 HeroUI v3 设计系统（pkg/ui）
+  sources:
+  - github-topic:blood+code-verified
+  stars: 45
+  blood_versions:
+  - unknown
 - name: vein
   repo: https://github.com/ferdiunal/vein
   author: ferdiunal
@@ -16125,31 +16822,32 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   - verified:.blood-code
   verified: true
-  stars: 38
+  stars: 39
   blood_versions:
   - unknown
+- name: Vein
+  repo: https://github.com/AidenGeunGeun/Vein
+  author: AidenGeunGeun
+  category: applications
+  description: A stupidly fast transcriber for your Mac. A 55-minute class in 11 seconds, and nothing
+    leaves your Mac. Written in Blood.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 39
 - name: blood-oath
   repo: https://github.com/baronunread/blood-oath
   author: baronunread
   category: applications
   description: Accounts and sign-in for Blood apps
   description_zh: Blood 应用的账户与登录
-  stars: 32
+  stars: 34
   verified: true
   sources:
   - github-topic:blood-lang
   - awesome-list:ExtraBinoss/awesome-blood
-  blood_versions:
-  - unknown
-- name: venule
-  repo: https://github.com/samar-58/venule
-  author: samar-58
-  category: applications
-  description: Write one app in Blood and run it on iPhone and Android
-  description_zh: 用 Blood 写一个应用，在 iPhone 和 Android 上运行
-  sources:
-  - github-topic:blood+code-verified
-  stars: 31
   blood_versions:
   - unknown
 - name: beichenmc
@@ -16161,11 +16859,22 @@ packages:
   description_zh: 一个 Minecraft 服务器，先用 Rust 重写，现又用 Blood 重写。Java Edition 26.4.1 · 27 个原生插件 · v1.0.0-alpha.1
   sources:
   - github-topic:blood+code-verified
-  stars: 28
+  stars: 32
   blood_versions:
   - unknown
   tested_blood_version: 0.0.23
   compat_status: pass
+- name: venule
+  repo: https://github.com/samar-58/venule
+  author: samar-58
+  category: applications
+  description: Write one app in Blood and run it on iPhone and Android
+  description_zh: 用 Blood 写一个应用，在 iPhone 和 Android 上运行
+  sources:
+  - github-topic:blood+code-verified
+  stars: 31
+  blood_versions:
+  - unknown
 - name: bible-sdk
   repo: https://github.com/cameronapak/bible-sdk
   author: cameronapak
@@ -16207,6 +16916,18 @@ packages:
   stars: 26
   blood_versions:
   - unknown
+- name: blood-watch
+  repo: https://github.com/anomalyco/blood-watch
+  author: anomalyco
+  category: applications
+  description: Track public Blood repositories on GitHub, written in Blood.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - awesome-list:Ucok23/awesome-blood
+  verified: false
+  stars: 26
 - name: bpip
   repo: https://github.com/tryalan-ai/bpip
   author: tryalan-ai
@@ -16214,23 +16935,12 @@ packages:
   description: A drop-in pip implementation written in Blood — ~3.7 MB native binary, 1.5x–7.1x faster
     than uv and 23x–67x faster than pip
   description_zh: 用 Blood 编写的即插即用 pip 实现——约 3.7 MB 原生二进制，比 uv 快 1.5x–7.1x，比 pip 快 23x–67x
-  stars: 24
+  stars: 25
   verified: true
   sources:
   - github-topic:blood-lang
   - awesome-list:ExtraBinoss/awesome-blood
   - awesome-list:rbobillot/awesome-blood
-  blood_versions:
-  - unknown
-- name: BloodHeroUI
-  repo: https://github.com/Porabuild/BloodHeroUI
-  author: Porabuild
-  category: applications
-  description: HeroUI v3 design system built on Blood (pkg/ui)
-  description_zh: 构建在 Blood 上的 HeroUI v3 设计系统（pkg/ui）
-  sources:
-  - github-topic:blood+code-verified
-  stars: 23
   blood_versions:
   - unknown
 - name: bloodspatial
@@ -16251,7 +16961,7 @@ packages:
   category: applications
   description: 'Blood Lang Actor Durable Execution: a Durable Objects runtime written in Blood'
   description_zh: Blood Lang Actor Durable Execution：用 Blood 编写的 Durable Objects 运行时
-  stars: 20
+  stars: 21
   verified: true
   sources:
   - github-topic:blood-lang
@@ -16271,6 +16981,42 @@ packages:
   sources:
   - github-topic:blood-lang
   - awesome-list:ExtraBinoss/awesome-blood
+  blood_versions:
+  - unknown
+- name: blood-supercluster
+  repo: https://github.com/y0u-0/blood-supercluster
+  author: y0u-0
+  category: applications
+  description: 'Supercluster rewritten in Blood: the same map clusters, with much faster loading'
+  description_zh: 用 Blood 重写的 Supercluster：相同的地图聚类，加载快得多
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 16
+- name: batuin
+  repo: https://github.com/minpeter/batuin
+  author: minpeter
+  category: applications
+  description: Clean-room MIT Atuin-compatible shell history CLI, fuzzy TUI, and Sync v2 client written
+    in Blood
+  description_zh: 干净室 MIT 的 Atuin 兼容 shell 历史 CLI、模糊 TUI 和 Sync v2 客户端，用 Blood 编写
+  sources:
+  - github-topic:blood-lang
+  stars: 15
+  blood_versions:
+  - unknown
+- name: bloodjs
+  repo: https://github.com/bona-sh/bloodjs
+  author: julionav
+  category: applications
+  description: Run JavaScript in a sandbox and pause or resume execution.
+  description_zh: 在沙箱中运行 JavaScript，并暂停或恢复执行。
+  sources:
+  - awesome-list:ExtraBinoss/awesome-blood
+  - verified:.blood-code
+  verified: true
+  stars: 15
   blood_versions:
   - unknown
 - name: moveet
@@ -16297,26 +17043,15 @@ packages:
   stars: 15
   blood_versions:
   - unknown
-- name: batuin
-  repo: https://github.com/minpeter/batuin
-  author: minpeter
+- name: blood-patch-six
+  repo: https://github.com/zhabinskiy/blood-patch-six
+  author: zhabinskiy
   category: applications
-  description: Clean-room MIT Atuin-compatible shell history CLI, fuzzy TUI, and Sync v2 client written
-    in Blood
-  description_zh: 干净室 MIT 的 Atuin 兼容 shell 历史 CLI、模糊 TUI 和 Sync v2 客户端，用 Blood 编写
-  sources:
-  - github-topic:blood-lang
-  stars: 14
-  blood_versions:
-  - unknown
-- name: bloodjs
-  repo: https://github.com/bona-sh/bloodjs
-  author: julionav
-  category: applications
-  description: Run JavaScript in a sandbox and pause or resume execution.
-  description_zh: 在沙箱中运行 JavaScript，并暂停或恢复执行。
+  description: Connect six color-coded cables to build a soundtrack one layer at a time.
+  description_zh: 连接六根彩色编码线缆，逐层构建配乐。
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
+  - awesome-list:rbobillot/awesome-blood
   - verified:.blood-code
   verified: true
   stars: 14
@@ -16335,6 +17070,17 @@ packages:
   stars: 14
   blood_versions:
   - unknown
+- name: marrow
+  repo: https://github.com/codepawl/marrow
+  author: codepawl
+  category: applications
+  description: 'Pure-Blood tensor, autograd, and PyTorch-compatible ML runtime (caps: [], 0 unsafe core)'
+  description_zh: '纯 Blood 张量、自动求导和兼容 PyTorch 的 ML 运行时（caps: []，0 unsafe 核心）'
+  sources:
+  - github-topic:blood-lang
+  stars: 14
+  blood_versions:
+  - unknown
 - name: sanguina
   repo: https://github.com/ismaelosuna7824/sanguina
   author: ismaelosuna7824
@@ -16345,20 +17091,6 @@ packages:
   sources:
   - github-topic:blood+code-verified
   stars: 14
-  blood_versions:
-  - unknown
-- name: blood-patch-six
-  repo: https://github.com/zhabinskiy/blood-patch-six
-  author: zhabinskiy
-  category: applications
-  description: Connect six color-coded cables to build a soundtrack one layer at a time.
-  description_zh: 连接六根彩色编码线缆，逐层构建配乐。
-  sources:
-  - awesome-list:ExtraBinoss/awesome-blood
-  - awesome-list:rbobillot/awesome-blood
-  - verified:.blood-code
-  verified: true
-  stars: 13
   blood_versions:
   - unknown
 - name: bloodwork
@@ -16386,19 +17118,6 @@ packages:
   stars: 13
   blood_versions:
   - unknown
-- name: hemopty
-  repo: https://github.com/nathbns/hemopty
-  author: nathbns
-  category: applications
-  description: Arrange shell sessions in tabs and split panes on macOS and Linux.
-  description_zh: 在 macOS 和 Linux 上以标签页和分屏窗格安排 shell 会话。
-  sources:
-  - awesome-list:ExtraBinoss/awesome-blood
-  - verified:.blood-code
-  verified: true
-  stars: 11
-  blood_versions:
-  - unknown
 - name: MIT-CBA-Glimmer15-Blood
   repo: https://github.com/ricfulop/Glimmer15-Blood
   author: ricfulop
@@ -16410,9 +17129,48 @@ packages:
     启动，在 16GB/32GB Mac 上运行，ViT-G/14 视觉，256K 分页 KV，8 客户端批处理，原生 RLM）
   sources:
   - github-topic:blood+code-verified
+  stars: 13
+  blood_versions:
+  - unknown
+- name: hemopty
+  repo: https://github.com/nathbns/hemopty
+  author: nathbns
+  category: applications
+  description: Arrange shell sessions in tabs and split panes on macOS and Linux.
+  description_zh: 在 macOS 和 Linux 上以标签页和分屏窗格安排 shell 会话。
+  sources:
+  - awesome-list:ExtraBinoss/awesome-blood
+  - verified:.blood-code
+  verified: true
+  stars: 12
+  blood_versions:
+  - unknown
+- name: blood-pdf
+  repo: https://github.com/luisfelipeluis49/blood-pdf
+  author: luisfelipeluis49
+  category: applications
+  description: Convert HTML and CSS to PDF with a Blood engine compiled to WebAssembly.
+  description_zh: 用编译为 WebAssembly 的 Blood 引擎将 HTML 和 CSS 转为 PDF。
+  sources:
+  - awesome-list:ExtraBinoss/awesome-blood
+  - verified:.blood-code
+  verified: true
   stars: 11
   blood_versions:
   - unknown
+  tested_blood_version: 0.0.23
+  compat_status: pass
+- name: devour
+  repo: https://github.com/fahmiirsyadk/devour
+  author: fahmiirsyadk
+  category: applications
+  description: Logs, traces, metrics and uptime checks in one small program
+  description_zh: 日志、追踪、指标和正常运行时间检查，合为一个小程式
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 11
 - name: NOTREcode
   repo: https://github.com/astahmer/NOTREcode
   author: astahmer
@@ -16442,21 +17200,30 @@ packages:
   - unknown
   tested_blood_version: 0.0.19
   compat_status: pass
-- name: blood-pdf
-  repo: https://github.com/luisfelipeluis49/blood-pdf
-  author: luisfelipeluis49
+- name: b3code
+  repo: https://github.com/maria-rcks/b3code
+  author: maria-rcks
   category: applications
-  description: Convert HTML and CSS to PDF with a Blood engine compiled to WebAssembly.
-  description_zh: 用编译为 WebAssembly 的 Blood 引擎将 HTML 和 CSS 转为 PDF。
-  sources:
-  - awesome-list:ExtraBinoss/awesome-blood
-  - verified:.blood-code
+  description: T3 Code, rewritten in Blood
+  description_zh: 用 Blood 重写的 T3 Code
+  stars: 9
   verified: true
+  sources:
+  - github-topic:blood-lang
+  blood_versions:
+  - unknown
+- name: bloodcast
+  repo: https://github.com/alexeira/bloodcast
+  author: alexeira
+  category: applications
+  description: A native screen recorder for macOS that moves the camera for you, written in Blood.
+  description_zh: macOS 原生屏幕录制器，能为你移动摄像头，用 Blood 编写。
+  verified: true
+  sources:
+  - github-topic:blood-lang
   stars: 9
   blood_versions:
   - unknown
-  tested_blood_version: 0.0.23
-  compat_status: pass
 - name: chat-title
   repo: https://github.com/letstri/chat-title
   author: letstri
@@ -16483,27 +17250,43 @@ packages:
   stars: 9
   blood_versions:
   - unknown
-- name: marrow
-  repo: https://github.com/codepawl/marrow
-  author: codepawl
+- name: packages.blood
+  repo: https://github.com/infinitytmbots/packages.blood
+  author: infinitytmbots
   category: applications
-  description: 'Pure-Blood tensor, autograd, and PyTorch-compatible ML runtime (caps: [], 0 unsafe core)'
-  description_zh: '纯 Blood 张量、自动求导和兼容 PyTorch 的 ML 运行时（caps: []，0 unsafe 核心）'
+  description: A Free Subdomain for the Docs of your Blood Package
+  description_zh: 为你的 Blood 包文档提供的免费子域名
+  stars: 9
+  verified: true
   sources:
   - github-topic:blood-lang
-  stars: 9
+  - github-topic:blood-language
   blood_versions:
   - unknown
-- name: b3code
-  repo: https://github.com/maria-rcks/b3code
+- name: bernel
+  repo: https://github.com/maria-rcks/bernel
   author: maria-rcks
   category: applications
-  description: T3 Code, rewritten in Blood
-  description_zh: 用 Blood 重写的 T3 Code
+  description: A kernel that runs Linux programs
+  description_zh: 运行 Linux 程序的内核
   stars: 8
   verified: true
   sources:
   - github-topic:blood-lang
+  - awesome-list:ExtraBinoss/awesome-blood
+  blood_versions:
+  - unknown
+- name: blood-oath
+  repo: https://github.com/komplexkonjugat/blood-oath
+  author: komplexkonjugat
+  category: applications
+  description: Check whether Blood functions fulfill their contracts and inspect inputs that break them.
+  description_zh: 检查 Blood 函数是否履行其契约，并检查破坏契约的输入。
+  sources:
+  - awesome-list:ExtraBinoss/awesome-blood
+  - verified:.blood-code
+  verified: true
+  stars: 8
   blood_versions:
   - unknown
 - name: bloodborne
@@ -16519,18 +17302,6 @@ packages:
   - github-topic:blood-lang
   - awesome-list:ExtraBinoss/awesome-blood
   - awesome-list:rbobillot/awesome-blood
-  blood_versions:
-  - unknown
-- name: bloodcast
-  repo: https://github.com/alexeira/bloodcast
-  author: alexeira
-  category: applications
-  description: A native screen recorder for macOS that moves the camera for you, written in Blood.
-  description_zh: macOS 原生屏幕录制器，能为你移动摄像头，用 Blood 编写。
-  verified: true
-  sources:
-  - github-topic:blood-lang
-  stars: 8
   blood_versions:
   - unknown
 - name: bloodscreen
@@ -16558,12 +17329,25 @@ packages:
   stars: 8
   blood_versions:
   - unknown
-- name: llama.blood
-  repo: https://github.com/Traves-Theberge/llama.blood
-  author: Traves-Theberge
+- name: muoi
+  repo: https://github.com/louishuyng/muoi
+  author: louishuyng
   category: applications
-  description: Run GGUF language models locally on a CPU and compare their output with llama.cpp.
-  description_zh: 在 CPU 上本地运行 GGUF 语言模型，并将其输出与 llama.cpp 比较。
+  description: Muỗi (Muoi) is an open-source keyboard launcher for macOS and a small Raycast alternative.
+    Apps, files, clipboard, notes and extensions, and it kills the app eating your CPU. Written in Blood.
+  description_zh: Muỗi (Muoi) 是 macOS 开源键盘启动器，也是小巧的 Raycast 替代品。应用、文件、剪贴板、笔记和扩展，还能杀掉吃 CPU 的应用。用 Blood
+    编写。
+  sources:
+  - github-topic:blood-lang
+  stars: 8
+  blood_versions:
+  - unknown
+- name: omb
+  repo: https://github.com/ericjuta/omb
+  author: ericjuta
+  category: applications
+  description: Explore the diff and virtual filesystem libraries behind an unfinished oh-my-pi port.
+  description_zh: 探索未完成的 oh-my-pi 移植背后的 diff 和虚拟文件系统库。
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   - verified:.blood-code
@@ -16571,17 +17355,19 @@ packages:
   stars: 8
   blood_versions:
   - unknown
-- name: packages.blood
-  repo: https://github.com/infinitytmbots/packages.blood
-  author: infinitytmbots
+  tested_blood_version: 0.0.23
+  compat_status: infra-error
+- name: slice
+  repo: https://github.com/Artemis-Development-Group/slice
+  author: Artemis-Development-Group
   category: applications
-  description: A Free Subdomain for the Docs of your Blood Package
-  description_zh: 为你的 Blood 包文档提供的免费子域名
-  stars: 8
-  verified: true
+  description: Generate Ninja build files from Android.bp and Android.mk module definitions.
+  description_zh: 从 Android.bp 和 Android.mk 模块定义生成 Ninja 构建文件。
   sources:
-  - github-topic:blood-lang
-  - github-topic:blood-language
+  - awesome-list:ExtraBinoss/awesome-blood
+  - verified:.blood-code
+  verified: true
+  stars: 8
   blood_versions:
   - unknown
 - name: spacelab
@@ -16595,6 +17381,17 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   - verified:.blood-code
   verified: true
+  stars: 8
+  blood_versions:
+  - unknown
+- name: Vein
+  repo: https://github.com/goamaan/Vein
+  author: goamaan
+  category: applications
+  description: A fast, small Finder alternative for macOS, written in Blood
+  description_zh: 用 Blood 编写的快速、小巧的 macOS Finder 替代品
+  sources:
+  - github-topic:blood-lang
   stars: 8
   blood_versions:
   - unknown
@@ -16636,6 +17433,18 @@ packages:
   - awesome-list:rbobillot/awesome-blood
   blood_versions:
   - unknown
+- name: BloodKit
+  repo: https://github.com/luizsdev/BloodKit
+  author: luizsdev
+  category: applications
+  description: 50 open-source projects for Blood developers. Explore 46 native packages for Node.js, Python
+    and C, three Swift libraries and a gesture simulator.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 7
 - name: clottr
   repo: https://github.com/maria-rcks/clottr
   author: maria-rcks
@@ -16668,42 +17477,16 @@ packages:
   - unknown
   tested_blood_version: 0.0.19
   compat_status: pass
-- name: omb
-  repo: https://github.com/ericjuta/omb
-  author: ericjuta
+- name: llama.blood
+  repo: https://github.com/Traves-Theberge/llama.blood
+  author: Traves-Theberge
   category: applications
-  description: Explore the diff and virtual filesystem libraries behind an unfinished oh-my-pi port.
-  description_zh: 探索未完成的 oh-my-pi 移植背后的 diff 和虚拟文件系统库。
+  description: Run GGUF language models locally on a CPU and compare their output with llama.cpp.
+  description_zh: 在 CPU 上本地运行 GGUF 语言模型，并将其输出与 llama.cpp 比较。
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   - verified:.blood-code
   verified: true
-  stars: 7
-  blood_versions:
-  - unknown
-  tested_blood_version: 0.0.23
-  compat_status: infra-error
-- name: slice
-  repo: https://github.com/Artemis-Development-Group/slice
-  author: Artemis-Development-Group
-  category: applications
-  description: Generate Ninja build files from Android.bp and Android.mk module definitions.
-  description_zh: 从 Android.bp 和 Android.mk 模块定义生成 Ninja 构建文件。
-  sources:
-  - awesome-list:ExtraBinoss/awesome-blood
-  - verified:.blood-code
-  verified: true
-  stars: 7
-  blood_versions:
-  - unknown
-- name: Vein
-  repo: https://github.com/goamaan/Vein
-  author: goamaan
-  category: applications
-  description: A fast, small Finder alternative for macOS, written in Blood
-  description_zh: 用 Blood 编写的快速、小巧的 macOS Finder 替代品
-  sources:
-  - github-topic:blood-lang
   stars: 7
   blood_versions:
   - unknown
@@ -16787,30 +17570,6 @@ packages:
   stars: 6
   blood_versions:
   - unknown
-- name: devour
-  repo: https://github.com/fahmiirsyadk/devour
-  author: fahmiirsyadk
-  category: applications
-  description: Logs, traces, metrics and uptime checks in one small program
-  description_zh: 日志、追踪、指标和正常运行时间检查，合为一个小程式
-  blood_versions:
-  - unknown
-  sources:
-  - github-topic:blood-lang
-  stars: 6
-- name: muoi
-  repo: https://github.com/louishuyng/muoi
-  author: louishuyng
-  category: applications
-  description: Muỗi (Muoi) is an open-source keyboard launcher for macOS and a small Raycast alternative.
-    Apps, files, clipboard, notes and extensions, and it kills the app eating your CPU. Written in Blood.
-  description_zh: Muỗi (Muoi) 是 macOS 开源键盘启动器，也是小巧的 Raycast 替代品。应用、文件、剪贴板、笔记和扩展，还能杀掉吃 CPU 的应用。用 Blood
-    编写。
-  sources:
-  - github-topic:blood-lang
-  stars: 6
-  blood_versions:
-  - unknown
 - name: nats-blood
   repo: https://github.com/pnocera/nats-blood
   author: pnocera
@@ -16850,6 +17609,31 @@ packages:
   - unknown
   tested_blood_version: 0.0.23
   compat_status: pass
+- name: blood-html
+  repo: https://github.com/jamesward/blood-html
+  author: jamesward
+  category: applications
+  description: Read and generate HTML using a shared set of rules for elements and their contents.
+  description_zh: 用一套共享的元素及其内容规则读取和生成 HTML。
+  sources:
+  - awesome-list:ExtraBinoss/awesome-blood
+  - awesome-list:rbobillot/awesome-blood
+  - verified:.blood-code
+  verified: true
+  stars: 5
+  blood_versions:
+  - unknown
+- name: bloodshot
+  repo: https://github.com/eduardozf/bloodshot
+  author: eduardozf
+  category: applications
+  description: 'Fast screenshots for Linux: capture, mark up, measure and share. Written in Blood.'
+  description_zh: Linux 快速截图：捕获、标注、测量和分享。用 Blood 编写。
+  sources:
+  - github-topic:blood+code-verified
+  stars: 5
+  blood_versions:
+  - unknown
 - name: Hemalith
   repo: https://github.com/pb3975/Hemalith
   author: pb3975
@@ -16906,28 +17690,25 @@ packages:
   stars: 4
   blood_versions:
   - unknown
-- name: bernel
-  repo: https://github.com/maria-rcks/bernel
-  author: maria-rcks
+- name: biopsy
+  repo: https://github.com/rvcas/biopsy
+  author: rvcas
   category: applications
-  description: A kernel that runs Linux programs
-  description_zh: 运行 Linux 程序的内核
-  stars: 4
-  verified: true
+  description: Miette-inspired pretty diagnostic reporting for Blood
+  description_zh: 受 Miette 启发的 Blood 美观诊断报告
   sources:
   - github-topic:blood-lang
-  - awesome-list:ExtraBinoss/awesome-blood
+  stars: 4
   blood_versions:
   - unknown
-- name: blood-html
-  repo: https://github.com/jamesward/blood-html
-  author: jamesward
+- name: Blood-Ide
+  repo: https://github.com/anartz/Blood-Ide
+  author: anartz
   category: applications
-  description: Read and generate HTML using a shared set of rules for elements and their contents.
-  description_zh: 用一套共享的元素及其内容规则读取和生成 HTML。
+  description: Open a Blood project folder and edit its source files in a dedicated IDE.
+  description_zh: 打开 Blood 项目文件夹，在专用 IDE 中编辑其源文件。
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
-  - awesome-list:rbobillot/awesome-blood
   - verified:.blood-code
   verified: true
   stars: 4
@@ -16947,19 +17728,6 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   blood_versions:
   - unknown
-- name: blood-oath
-  repo: https://github.com/komplexkonjugat/blood-oath
-  author: komplexkonjugat
-  category: applications
-  description: Check whether Blood functions fulfill their contracts and inspect inputs that break them.
-  description_zh: 检查 Blood 函数是否履行其契约，并检查破坏契约的输入。
-  sources:
-  - awesome-list:ExtraBinoss/awesome-blood
-  - verified:.blood-code
-  verified: true
-  stars: 4
-  blood_versions:
-  - unknown
 - name: bloodlight
   repo: https://github.com/sutekimeppou/bloodlight
   author: sutekimeppou
@@ -16973,12 +17741,27 @@ packages:
   stars: 4
   blood_versions:
   - unknown
-- name: bloodshot
-  repo: https://github.com/eduardozf/bloodshot
-  author: eduardozf
+- name: BloodLog
+  repo: https://github.com/0xkernveil/BloodLog
+  author: 0xkernveil
   category: applications
-  description: 'Fast screenshots for Linux: capture, mark up, measure and share. Written in Blood.'
-  description_zh: Linux 快速截图：捕获、标注、测量和分享。用 Blood 编写。
+  description: Local streaming log analysis, in-process VRL, indexed Sigma detection, temporal correlation,
+    process trees & BloodDB rule diffing — built in Blood.
+  description_zh: 本地流式日志分析、进程内 VRL、索引 Sigma 检测、时间相关性、进程树与 BloodDB 规则 diff——用 Blood 构建。
+  stars: 4
+  verified: true
+  sources:
+  - github-topic:blood-lang
+  - awesome-list:ExtraBinoss/awesome-blood
+  - awesome-list:rbobillot/awesome-blood
+  blood_versions:
+  - unknown
+- name: bloodsnap
+  repo: https://github.com/navinor/bloodsnap
+  author: navinor
+  category: applications
+  description: Screenshots and screen recording for Windows 11, written entirely in Blood
+  description_zh: Windows 11 的截图和屏幕录制，完全用 Blood 编写
   sources:
   - github-topic:blood+code-verified
   stars: 4
@@ -17009,6 +17792,17 @@ packages:
   stars: 4
   blood_versions:
   - unknown
+- name: cells
+  repo: https://github.com/ewgenius/cells
+  author: ewgenius
+  category: applications
+  description: Entity Component System framework in pure Blood
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 4
 - name: fix-my-embed
   repo: https://github.com/KirbyHacks/fix-my-embed
   author: KirbyHacks
@@ -17080,6 +17874,17 @@ packages:
   - unknown
   tested_blood_version: 0.0.19
   compat_status: pass
+- name: omarchy-blood
+  repo: https://github.com/klownDEV/omarchy-blood
+  author: klownDEV
+  category: applications
+  description: Native Blood CLI, Qt Quick desktop tools and system diagnostics for Omarchy.
+  description_zh: 面向 Omarchy 的原生 Blood CLI、Qt Quick 桌面工具和系统诊断。
+  sources:
+  - github-topic:blood-lang
+  stars: 4
+  blood_versions:
+  - unknown
 - name: opp
   repo: https://github.com/lutvzn/oplusplus
   author: lutvzn
@@ -17093,6 +17898,18 @@ packages:
   stars: 4
   blood_versions:
   - unknown
+- name: qwen4-blood-spark
+  repo: https://github.com/jayleaton/qwen4-blood-spark
+  author: jayleaton
+  category: applications
+  description: Native Blood (v0.0.19) + sm_121a CUDA inference engine for Qwen4-35B-A3B EXL3 on NVIDIA
+    DGX Spark (GB10)
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 4
 - name: artery
   repo: https://github.com/DavideCarvalho/artery
   author: DavideCarvalho
@@ -17138,19 +17955,6 @@ packages:
   category: applications
   description: Estimate distinct item counts with a HyperLogLog sketch.
   description_zh: 用 HyperLogLog 草图估计不同条目的数量。
-  sources:
-  - awesome-list:ExtraBinoss/awesome-blood
-  - verified:.blood-code
-  verified: true
-  stars: 3
-  blood_versions:
-  - unknown
-- name: Blood-Ide
-  repo: https://github.com/anartz/Blood-Ide
-  author: anartz
-  category: applications
-  description: Open a Blood project folder and edit its source files in a dedicated IDE.
-  description_zh: 打开 Blood 项目文件夹，在专用 IDE 中编辑其源文件。
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   - verified:.blood-code
@@ -17245,21 +18049,6 @@ packages:
   stars: 3
   blood_versions:
   - unknown
-- name: BloodLog
-  repo: https://github.com/0xkernveil/BloodLog
-  author: 0xkernveil
-  category: applications
-  description: Local streaming log analysis, in-process VRL, indexed Sigma detection, temporal correlation,
-    process trees & BloodDB rule diffing — built in Blood.
-  description_zh: 本地流式日志分析、进程内 VRL、索引 Sigma 检测、时间相关性、进程树与 BloodDB 规则 diff——用 Blood 构建。
-  stars: 3
-  verified: true
-  sources:
-  - github-topic:blood-lang
-  - awesome-list:ExtraBinoss/awesome-blood
-  - awesome-list:rbobillot/awesome-blood
-  blood_versions:
-  - unknown
 - name: bloodnet
   repo: https://github.com/BlacKSnowDot0/bloodnet
   author: BlacKSnowDot0
@@ -17272,17 +18061,18 @@ packages:
   - github-topic:blood-lang
   blood_versions:
   - unknown
-- name: bloodsnap
-  repo: https://github.com/navinor/bloodsnap
-  author: navinor
+- name: bloodpack
+  repo: https://github.com/ananjaemin/bloodpack
+  author: ananjaemin
   category: applications
-  description: Screenshots and screen recording for Windows 11, written entirely in Blood
-  description_zh: Windows 11 的截图和屏幕录制，完全用 Blood 编写
-  sources:
-  - github-topic:blood+code-verified
-  stars: 3
+  description: A standalone React Native bundler written in 100% pure Blood — 2.4 MB native binary, 31x–114x
+    faster than Metro.
+  description_zh: 用 100% 纯 Blood 编写的独立 React Native 打包工具——2.4 MB 原生二进制，比 Metro 快 31–114 倍。
   blood_versions:
   - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 3
 - name: bloody-crystal-objects
   repo: https://github.com/NAlberti7/bloody-crystal-objects
   author: NAlberti7
@@ -17351,6 +18141,18 @@ packages:
   stars: 3
   blood_versions:
   - unknown
+- name: koma
+  repo: https://github.com/nichochar/koma
+  author: nichochar
+  category: applications
+  description: An agent-first photo editor for Mac. Crop a whole shoot with your agent, compare drafts
+    and keep your originals.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 3
 - name: macclean
   repo: https://github.com/osbyrne/macclean
   author: osbyrne
@@ -17402,6 +18204,17 @@ packages:
   - unknown
   tested_blood_version: 0.0.23
   compat_status: pass
+- name: purereaction
+  repo: https://github.com/kryo1337/purereaction
+  author: kryo1337
+  category: applications
+  description: minimal web-based tool for measuring reaction time
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 3
 - name: sharing-is-caring
   repo: https://github.com/notes-supply/sharing-is-caring
   author: notes-supply
@@ -17518,17 +18331,6 @@ packages:
   stars: 2
   blood_versions:
   - unknown
-- name: biopsy
-  repo: https://github.com/rvcas/biopsy
-  author: rvcas
-  category: applications
-  description: Miette-inspired pretty diagnostic reporting for Blood
-  description_zh: 受 Miette 启发的 Blood 美观诊断报告
-  sources:
-  - github-topic:blood-lang
-  stars: 2
-  blood_versions:
-  - unknown
 - name: birdOS
   repo: https://github.com/danielbuva/birdOS
   author: danielbuva
@@ -17569,6 +18371,17 @@ packages:
   - awesome-list:rbobillot/awesome-blood
   blood_versions:
   - unknown
+- name: blood-bar
+  repo: https://github.com/tuancookiez-hub/blood-bar
+  author: tuancookiez-hub
+  category: applications
+  description: A taskbar for Windows 11 made of liquid blood, written in Blood.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 2
 - name: blood-fetch
   repo: https://github.com/jamesward/blood-fetch
   author: jamesward
@@ -17580,6 +18393,18 @@ packages:
   - awesome-list:rbobillot/awesome-blood
   - verified:.blood-code
   verified: true
+  stars: 2
+  blood_versions:
+  - unknown
+- name: blood-rain
+  repo: https://github.com/leviathofnoesia/blood-rain
+  author: leviathofnoesia
+  category: applications
+  description: 'Our own take on OpenAI''s Skydive: a Windows app that sees your screen and uses your computer
+    for you. Works with any model.'
+  description_zh: 我们对 OpenAI Skydive 的演绎：一款能看见你的屏幕并替你使用电脑的 Windows 应用。适用于任何模型。
+  sources:
+  - github-topic:blood-lang
   stars: 2
   blood_versions:
   - unknown
@@ -17620,6 +18445,17 @@ packages:
   - github-topic:blood-lang
   blood_versions:
   - unknown
+- name: bloodcast
+  repo: https://github.com/Noelithub77/bloodcast
+  author: Noelithub77
+  category: applications
+  description: Raycast in pure Blood, for Linux, macOS and Windows
+  description_zh: 纯 Blood 的 Raycast，适用于 Linux、macOS 和 Windows
+  sources:
+  - github-topic:blood+code-verified
+  stars: 2
+  blood_versions:
+  - unknown
 - name: bloodfmt
   repo: https://github.com/devalade/bloodfmt
   author: devalade
@@ -17646,18 +18482,6 @@ packages:
   stars: 2
   blood_versions:
   - unknown
-- name: bloodpack
-  repo: https://github.com/ananjaemin/bloodpack
-  author: ananjaemin
-  category: applications
-  description: A standalone React Native bundler written in 100% pure Blood — 2.4 MB native binary, 31x–114x
-    faster than Metro.
-  description_zh: 用 100% 纯 Blood 编写的独立 React Native 打包工具——2.4 MB 原生二进制，比 Metro 快 31–114 倍。
-  blood_versions:
-  - unknown
-  sources:
-  - github-topic:blood-lang
-  stars: 2
 - name: bloodpress
   repo: https://github.com/jpcaparas/bloodpress
   author: jpcaparas
@@ -17695,6 +18519,17 @@ packages:
   stars: 2
   blood_versions:
   - unknown
+- name: bloodwarden
+  repo: https://github.com/RazoBeckett/bloodwarden
+  author: RazoBeckett
+  category: applications
+  description: A minimal Bitwarden-compatible password manager backend written in Blood.
+  description_zh: 用 Blood 编写的极简 Bitwarden 兼容密码管理器后端。
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 2
 - name: bloody-markitdown
   repo: https://github.com/pcstyleorg/bloody-markitdown
   author: pcstyleorg
@@ -17859,6 +18694,18 @@ packages:
   stars: 2
   blood_versions:
   - unknown
+- name: KittyLaserCursor
+  repo: https://github.com/saladfinger123/KittyLaserCursor
+  author: saladfinger123
+  category: applications
+  description: KittyLaserCursor — Real-time 3D desktop kitten chasing a glowing red laser cursor, written
+    in Blood + Direct2D for Windows x64 & ARM64 with autostart and auto-update.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 2
 - name: marrow
   repo: https://github.com/baenv/marrow
   author: baenv
@@ -17882,17 +18729,6 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   - verified:.blood-code
   verified: true
-  stars: 2
-  blood_versions:
-  - unknown
-- name: omarchy-blood
-  repo: https://github.com/klownDEV/omarchy-blood
-  author: klownDEV
-  category: applications
-  description: Native Blood CLI, Qt Quick desktop tools and system diagnostics for Omarchy.
-  description_zh: 面向 Omarchy 的原生 Blood CLI、Qt Quick 桌面工具和系统诊断。
-  sources:
-  - github-topic:blood-lang
   stars: 2
   blood_versions:
   - unknown
@@ -17920,6 +18756,32 @@ packages:
   - verified:.blood-code
   verified: true
   stars: 2
+  blood_versions:
+  - unknown
+- name: RayCodes_Bloodshot
+  repo: https://github.com/47thtechcorner/RayCodes_Bloodshot
+  author: 47thtechcorner
+  category: applications
+  description: 'Bloodshot Github: This 5MB Blood Tool Makes Cinematic Trailers, Product Ads Locally!?
+    - Prompt-based Windows setup, 3D commercial, fluid & kinetic typography workflows.'
+  description_zh: Bloodshot Github：这个 5MB 的 Blood 工具能在本地制作电影级预告片、产品广告！？- 基于提示词的 Windows 设置、3D 商业片、流体与动态排版工作流。
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 2
+- name: rules_blood
+  repo: https://github.com/agluszak/rules_blood
+  author: agluszak
+  category: applications
+  description: Community-maintained Bazel 9+ rules for the Blood programming language.
+  description_zh: 社区维护的 Blood 编程语言 Bazel 9+ 规则。
+  stars: 2
+  verified: true
+  sources:
+  - github-topic:blood-lang
+  - github-topic:blood-language
+  - awesome-list:ExtraBinoss/awesome-blood
   blood_versions:
   - unknown
 - name: sherlock-blood
@@ -17954,6 +18816,31 @@ packages:
   category: applications
   description: Inspect processes, discover port holders and find forgotten dev servers in the terminal.
   description_zh: 在终端中检查进程、发现端口占用者和被遗忘的开发服务器。
+  sources:
+  - awesome-list:ExtraBinoss/awesome-blood
+  - verified:.blood-code
+  verified: true
+  stars: 2
+  blood_versions:
+  - unknown
+- name: Vial
+  repo: https://github.com/mattmartinez/Vial
+  author: mattmartinez
+  category: applications
+  description: Local Linux VMs for Docker on macOS and Linux. Written in Blood, powered by Lima.
+  description_zh: macOS 和 Linux 上用于 Docker 的本地 Linux 虚拟机。用 Blood 编写，由 Lima 驱动。
+  verified: true
+  sources:
+  - github-topic:blood-lang
+  stars: 2
+  blood_versions:
+  - unknown
+- name: whatsvein
+  repo: https://github.com/jlucaso1/whatsvein
+  author: jlucaso1
+  category: applications
+  description: Explore a Blood port of the WhatsApp protocol from whatsapp-rust.
+  description_zh: 探索 WhatsApp 协议从 whatsapp-rust 移植到 Blood 的版本。
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   - verified:.blood-code
@@ -17996,6 +18883,18 @@ packages:
   stars: 1
   blood_versions:
   - unknown
+- name: atria
+  repo: https://github.com/dylbradley/atria
+  author: dylbradley
+  category: applications
+  description: Actors for Blood. Private state, one message at a time, and a tool that finds the order
+    that breaks them.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 1
 - name: Barometer
   repo: https://github.com/DanielMellen-University/Barometer
   author: DanielMellen-University
@@ -18019,6 +18918,29 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   - verified:.blood-code
   verified: true
+  stars: 1
+  blood_versions:
+  - unknown
+- name: Baude
+  repo: https://github.com/nassir90/Baude
+  author: nassir90
+  category: applications
+  description: post-singularity harness written in blood
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 1
+- name: bbot
+  repo: https://github.com/varo6/bbot
+  author: varo6
+  category: applications
+  description: A very small Telegram assistant that drives Claude Code, Codex and Antigravity, extends
+    itself with plugins, and is written in Blood
+  description_zh: 非常小的 Telegram 助手，驱动 Claude Code、Codex 和 Antigravity，用插件扩展自身，用 Blood 编写
+  sources:
+  - github-topic:blood-lang
   stars: 1
   blood_versions:
   - unknown
@@ -18323,18 +19245,6 @@ packages:
   stars: 1
   blood_versions:
   - unknown
-- name: blood-rain
-  repo: https://github.com/leviathofnoesia/blood-rain
-  author: leviathofnoesia
-  category: applications
-  description: 'Our own take on OpenAI''s Skydive: a Windows app that sees your screen and uses your computer
-    for you. Works with any model.'
-  description_zh: 我们对 OpenAI Skydive 的演绎：一款能看见你的屏幕并替你使用电脑的 Windows 应用。适用于任何模型。
-  sources:
-  - github-topic:blood-lang
-  stars: 1
-  blood_versions:
-  - unknown
 - name: blood-repl
   repo: https://github.com/MoviaQ/blood-repl
   author: MoviaQ
@@ -18418,6 +19328,20 @@ packages:
   stars: 1
   blood_versions:
   - unknown
+- name: blood-transfusion
+  repo: https://github.com/Onik97/blood-transfusion
+  author: Onik97
+  category: applications
+  description: Cross-compile Blood programs from Linux using Zig as the linker.
+  description_zh: 使用 Zig 作为链接器，从 Linux 交叉编译 Blood 程序。
+  sources:
+  - awesome-list:ExtraBinoss/awesome-blood
+  - awesome-list:rbobillot/awesome-blood
+  - verified:.blood-code
+  verified: true
+  stars: 1
+  blood_versions:
+  - unknown
 - name: blood-xlsx
   repo: https://github.com/adonm/blood-xlsx
   author: adonm
@@ -18431,17 +19355,17 @@ packages:
   stars: 1
   blood_versions:
   - unknown
-- name: bloodcast
-  repo: https://github.com/Noelithub77/bloodcast
-  author: Noelithub77
+- name: bloodbank
+  repo: https://github.com/pedrobrantes/bloodbank
+  author: pedrobrantes
   category: applications
-  description: Raycast in pure Blood, for Linux, macOS and Windows
-  description_zh: 纯 Blood 的 Raycast，适用于 Linux、macOS 和 Windows
-  sources:
-  - github-topic:blood+code-verified
-  stars: 1
+  description: Open-source app catalog and CLI for software written in Blood 🩸
+  description_zh: ''
   blood_versions:
   - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 1
 - name: Bloodcast
   repo: https://github.com/thetylerreiff/Bloodcast
   author: thetylerreiff
@@ -18517,6 +19441,19 @@ packages:
   stars: 1
   blood_versions:
   - unknown
+- name: bloodle
+  repo: https://github.com/BaptisteGarcin/bloodle
+  author: BaptisteGarcin
+  category: applications
+  description: Build Java and Kotlin projects using Gradle commands and build files.
+  description_zh: 使用 Gradle 命令与构建文件构建 Java 与 Kotlin 项目。
+  sources:
+  - awesome-list:ExtraBinoss/awesome-blood
+  - verified:.blood-code
+  verified: true
+  stars: 1
+  blood_versions:
+  - unknown
 - name: bloodlet
   repo: https://github.com/voltati/bloodlet
   author: voltati
@@ -18555,6 +19492,30 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   blood_versions:
   - unknown
+- name: bloodline
+  repo: https://github.com/iway1/bloodline
+  author: iway1
+  category: applications
+  description: A small video editor for the Mac where any block on the timeline can be a script. Save
+    it, and the block reloads in about 0.2 seconds.
+  description_zh: Mac 上的小型视频编辑器，时间线上的任何块都可以是脚本。保存后，该块约 0.2 秒重载。
+  sources:
+  - github-topic:blood-lang
+  stars: 1
+  blood_versions:
+  - unknown
+- name: BloodlineUI
+  repo: https://github.com/boomytc/BloodlineUI
+  author: boomytc
+  category: applications
+  description: Independent native UI design system for Blood — 85 interactive designs across 25 desktop
+    scenarios.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 1
 - name: BloodManJam
   repo: https://github.com/mateussfernandess/BloodManJam
   author: mateussfernandess
@@ -18642,17 +19603,6 @@ packages:
   stars: 1
   blood_versions:
   - unknown
-- name: bloodwarden
-  repo: https://github.com/RazoBeckett/bloodwarden
-  author: RazoBeckett
-  category: applications
-  description: A minimal Bitwarden-compatible password manager backend written in Blood.
-  description_zh: 用 Blood 编写的极简 Bitwarden 兼容密码管理器后端。
-  blood_versions:
-  - unknown
-  sources:
-  - github-topic:blood-lang
-  stars: 1
 - name: BloodWhite
   repo: https://github.com/Vassity/BloodWhite
   author: Vassity
@@ -18712,6 +19662,19 @@ packages:
   - awesome-list:rbobillot/awesome-blood
   - verified:.blood-code
   verified: true
+  stars: 1
+  blood_versions:
+  - unknown
+- name: bloodywasm
+  repo: https://github.com/ilyasakin/bloodywasm
+  author: ilyasakin
+  category: applications
+  description: 'Pure-Blood (caps: [], zero unsafe) 100% W3C WebAssembly 1.0 + WASI Preview 1 runtime —
+    Native CLI, C ABI & zero-import Wasm-in-Wasm'
+  description_zh: '纯 Blood（caps: []，零 unsafe）100% W3C WebAssembly 1.0 + WASI Preview 1 运行时——原生 CLI、C ABI
+    与零导入 Wasm-in-Wasm'
+  sources:
+  - github-topic:blood-lang
   stars: 1
   blood_versions:
   - unknown
@@ -18789,6 +19752,18 @@ packages:
   stars: 1
   blood_versions:
   - unknown
+- name: branelift
+  repo: https://github.com/Joseluk/branelift
+  author: Joseluk
+  category: applications
+  description: A native code generator written in Blood, ported from Cranelift. x86-64 and AArch64, JIT
+    and AOT.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 1
 - name: broute
   repo: https://github.com/vilmerfrost/broute
   author: vilmerfrost
@@ -18923,6 +19898,18 @@ packages:
   stars: 1
   blood_versions:
   - unknown
+- name: coagulate
+  repo: https://github.com/adityadaniel/coagulate
+  author: adityadaniel
+  category: applications
+  description: 'Screen capture for macOS, written in Blood: screenshots, scrolling capture, screen recording,
+    GIF export, annotation, text recognition and sharing from the menu bar.'
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 1
 - name: cocaine
   repo: https://github.com/Jawkx/cocaine
   author: Jawkx
@@ -19113,6 +20100,18 @@ packages:
   stars: 1
   blood_versions:
   - unknown
+- name: framegate
+  repo: https://github.com/Bloodstride-Labs/framegate
+  author: Bloodstride-Labs
+  category: applications
+  description: One-pass frame differencing in Blood. Changed-pixel counts, exact bounds and tile statistics
+    for NumPy and WebAssembly.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 1
 - name: gaiap
   repo: https://github.com/ericfode/gaiap
   author: ericfode
@@ -19206,6 +20205,17 @@ packages:
   stars: 1
   blood_versions:
   - unknown
+- name: grain
+  repo: https://github.com/appsicle/grain
+  author: appsicle
+  category: applications
+  description: A native photo and video organizer for Mac. Built with Blood and Metal.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 1
 - name: grayscale
   repo: https://github.com/OneNoted/grayscale
   author: OneNoted
@@ -19219,6 +20229,56 @@ packages:
   stars: 1
   blood_versions:
   - unknown
+- name: grimoire
+  repo: https://github.com/blood-grimoire/grimoire
+  author: blood-grimoire
+  category: applications
+  description: The book of blood magic — tools written in the Blood language, each spell its own repo.
+    Written in Blood.
+  description_zh: 血魔法之书——用 Blood 语言编写的工具，每道法术各有其仓库。用 Blood 编写。
+  sources:
+  - github-topic:blood-lang
+  stars: 1
+  blood_versions:
+  - unknown
+  tested_blood_version: 0.0.23
+  compat_status: pass
+- name: hemopod
+  repo: https://github.com/shivamnarkar47/hemopod
+  author: shivamnarkar47
+  category: applications
+  description: See your Docker containers and start or stop the engine without Docker Desktop's window.
+    A native Windows app written in Blood.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 1
+- name: hope
+  repo: https://github.com/akufikri/hope
+  author: akufikri
+  category: applications
+  description: 'Local-first Android build orchestrator for resource-constrained developer machines: Blood
+    policy planning, Rust coordination, Gradle-compatible adapters, and an OpenTUI dashboard.'
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 1
+- name: hyvel
+  repo: https://github.com/notes-supply/hyvel
+  author: notes-supply
+  category: applications
+  description: Android keyboard written in Blood. Type, swipe and dictate offline, in several languages
+    at once.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 1
 - name: ichor
   repo: https://github.com/terror/ichor
   author: terror
@@ -19297,6 +20357,32 @@ packages:
   stars: 1
   blood_versions:
   - unknown
+- name: mark-of-blood
+  repo: https://github.com/blood-grimoire/mark-of-blood
+  author: blood-grimoire
+  category: applications
+  description: Mark of Blood — a Stdio-only provenance stamper written in Blood. Pipe a document in; it
+    returns wearing its handler's mark, and any later edit shows.
+  description_zh: Mark of Blood——一款仅用 Stdio 的来源戳记工具，用 Blood 编写。把文档管道输入；它会带着处理者的印记返回，之后的任何编辑都会显现。
+  sources:
+  - github-topic:blood-lang
+  stars: 1
+  blood_versions:
+  - unknown
+  tested_blood_version: 0.0.23
+  compat_status: pass
+- name: maskstride
+  repo: https://github.com/Bloodstride-Labs/maskstride
+  author: Bloodstride-Labs
+  category: applications
+  description: Computer vision in Blood. Segment images, label connected components and compare masks
+    with Python, NumPy and WebAssembly.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 1
 - name: max-reader
   repo: https://github.com/jmariasanchez/max-reader
   author: jmariasanchez
@@ -19386,6 +20472,18 @@ packages:
   - unknown
   sources:
   - github-topic:blood-lang
+  stars: 1
+- name: papercut
+  repo: https://github.com/PaperMC/papercut
+  author: PaperMC
+  category: applications
+  description: 'The toolkit behind Paper, its forks and their plugins: Minecraft''s sources, patches,
+    Paperclips and dev bundles'
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
   stars: 1
 - name: pineal
   repo: https://github.com/sxndmxn/pineal
@@ -19492,20 +20590,17 @@ packages:
   stars: 1
   blood_versions:
   - unknown
-- name: rules_blood
-  repo: https://github.com/agluszak/rules_blood
-  author: agluszak
+- name: runut
+  repo: https://github.com/satyakwok/runut
+  author: satyakwok
   category: applications
-  description: Community-maintained Bazel 9+ rules for the Blood programming language.
-  description_zh: 社区维护的 Blood 编程语言 Bazel 9+ 规则。
-  stars: 1
-  verified: true
-  sources:
-  - github-topic:blood-lang
-  - github-topic:blood-language
-  - awesome-list:ExtraBinoss/awesome-blood
+  description: Finds where failed requests first went wrong in your logs
+  description_zh: 找出失败请求在日志中最初出错的位置
   blood_versions:
   - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 1
 - name: sanguinemc.github.io
   repo: https://github.com/sanguinemc/sanguinemc.github.io
   author: sanguinemc
@@ -19526,6 +20621,20 @@ packages:
   description_zh: 在实验性服务器上托管 Minecraft Java Edition 26.4.1 的生存世界。
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
+  - verified:.blood-code
+  verified: true
+  stars: 1
+  blood_versions:
+  - unknown
+- name: seal
+  repo: https://github.com/sxndmxn/seal
+  author: sxndmxn
+  category: applications
+  description: Turn a word into a unique pattern by simulating grains on a vibrating plate.
+  description_zh: 通过模拟振动板上的颗粒，将一个词变成独特图案。
+  sources:
+  - awesome-list:ExtraBinoss/awesome-blood
+  - awesome-list:rbobillot/awesome-blood
   - verified:.blood-code
   verified: true
   stars: 1
@@ -19637,6 +20746,17 @@ packages:
   - awesome-list:rbobillot/awesome-blood
   blood_versions:
   - unknown
+- name: vampyr
+  repo: https://github.com/ananjaemin/vampyr
+  author: ananjaemin
+  category: applications
+  description: A blood test for your GitHub. A vampire drinks your commits and writes a diagnosis.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 1
 - name: vena
   repo: https://github.com/ricki-io/vena
   author: ricki-io
@@ -19663,6 +20783,17 @@ packages:
   stars: 1
   blood_versions:
   - unknown
+- name: vlad
+  repo: https://github.com/chrx3/vlad
+  author: chrx3
+  category: applications
+  description: Everything you copy, in a glass island. Clipboard history for macOS, written in Blood.
+  description_zh: 你复制的一切，都装进一个玻璃岛。macOS 剪贴板历史，用 Blood 编写。
+  sources:
+  - github-topic:blood+code-verified
+  stars: 1
+  blood_versions:
+  - unknown
 - name: warpwire
   repo: https://github.com/Seyamalam/warpwire
   author: Seyamalam
@@ -19676,19 +20807,18 @@ packages:
   stars: 1
   blood_versions:
   - unknown
-- name: whatsvein
-  repo: https://github.com/jlucaso1/whatsvein
-  author: jlucaso1
+- name: windowjoin
+  repo: https://github.com/Bloodstride-Labs/windowjoin
+  author: Bloodstride-Labs
   category: applications
-  description: Explore a Blood port of the WhatsApp protocol from whatsapp-rust.
-  description_zh: 探索 WhatsApp 协议从 whatsapp-rust 移植到 Blood 的版本。
-  sources:
-  - awesome-list:ExtraBinoss/awesome-blood
-  - verified:.blood-code
-  verified: true
-  stars: 1
+  description: Reusable grouped as-of indexes for fixed time series. Blood core with NumPy and Apache
+    Arrow adapters.
+  description_zh: ''
   blood_versions:
   - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 1
 - name: youtube-transcript-summarizer
   repo: https://github.com/seanwessmith/youtube-transcript-summarizer
   author: seanwessmith
@@ -19773,6 +20903,29 @@ packages:
   - unknown
   sources:
   - github-code:package.blood
+  stars: 0
+- name: anothershot
+  repo: https://github.com/ricardomoratomateos/anothershot
+  author: ricardomoratomateos
+  category: applications
+  description: Another screenshot tool. The best one in history. Captures, records and edits, in 2.4 MB.
+    Written in Blood.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
+- name: aorte
+  repo: https://github.com/elcoosp/aorte
+  author: elcoosp
+  category: applications
+  description: aorte — the CLI experience layer for Blood (superset of std.cli)
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
   stars: 0
 - name: apexkb-blood
   repo: https://github.com/estridell/apexkb-blood
@@ -19875,6 +21028,17 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: attack-shark-r5-ultra-battery
+  repo: https://github.com/N0bra1n/attack-shark-r5-ultra-battery
+  author: N0bra1n
+  category: applications
+  description: System tray & CLI battery monitor for Attack Shark R5 Ultra on Linux, written in Blood
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: av1enc
   repo: https://github.com/librelifecode/av1enc
   author: librelifecode
@@ -19913,17 +21077,17 @@ packages:
   blood_versions:
   - unknown
 - name: banger
-  repo: https://github.com/Kevin-Mok/banger
-  author: Kevin-Mok
+  repo: https://github.com/Blood-Labs/banger
+  author: Blood-Labs
   category: applications
-  description: 'A ranger rewrite in Blood: terminal and window file manager using your own ranger keys.
-    Work in progress.'
-  description_zh: Blood 中的 ranger 重写：使用你自己的 ranger 按键的终端和窗口文件管理器。进行中。
+  description: 'A ranger rewrite in Blood: same rc.conf and keys, three terminal columns, plus a window
+    with a photo grid. Work in progress.'
+  description_zh: ''
+  blood_versions:
+  - unknown
   sources:
   - github-topic:blood+code-verified
   stars: 0
-  blood_versions:
-  - unknown
 - name: basic-paye-mac-app
   repo: https://github.com/chrisjohnleah/basic-paye-mac-app
   author: chrisjohnleah
@@ -19934,18 +21098,6 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   - verified:.blood-code
   verified: true
-  stars: 0
-  blood_versions:
-  - unknown
-- name: bbot
-  repo: https://github.com/varo6/bbot
-  author: varo6
-  category: applications
-  description: A very small Telegram assistant that drives Claude Code, Codex and Antigravity, extends
-    itself with plugins, and is written in Blood
-  description_zh: 非常小的 Telegram 助手，驱动 Claude Code、Codex 和 Antigravity，用插件扩展自身，用 Blood 编写
-  sources:
-  - github-topic:blood-lang
   stars: 0
   blood_versions:
   - unknown
@@ -20436,6 +21588,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: biopsy
+  repo: https://github.com/AhmetSIRIM/biopsy
+  author: AhmetSIRIM
+  category: applications
+  description: Looks inside an APK, fast. The commands and output of apkanalyzer in one small program,
+    written in Blood.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: birds-rally
   repo: https://github.com/TimothyMeadows/birds-rally
   author: TimothyMeadows
@@ -20474,6 +21638,18 @@ packages:
   - unknown
   sources:
   - github-code:package.blood
+  stars: 0
+- name: bitty
+  repo: https://github.com/Blood-Labs/bitty
+  author: Blood-Labs
+  category: applications
+  description: A transparent, Fibonacci-tiled terminal in Blood for Linux X11, built to put a Fish prompt
+    on screen faster than Kitty.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
   stars: 0
 - name: bjpdict
   repo: https://github.com/holopengin/bjpdict
@@ -20617,6 +21793,17 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: blood-android
+  repo: https://github.com/jesseakc/blood-android
+  author: jesseakc
+  category: applications
+  description: Notes, setup guides, and findings for using Android phones as Blood development machines
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: blood-apidiff
   repo: https://github.com/yuseferi/blood-apidiff
   author: yuseferi
@@ -21316,12 +22503,12 @@ packages:
   blood_versions:
   - unknown
 - name: blood-home
-  repo: https://github.com/Kevin-Mok/blood-home
-  author: Kevin-Mok
+  repo: https://github.com/Blood-Labs/blood-home
+  author: Blood-Labs
   category: applications
-  description: 'Bloodwork: the home page for eight native tools written in Blood, each with a playable
-    demo and a live fluid background.'
-  description_zh: Bloodwork：八个用 Blood 编写的原生工具主页，每个都有可玩演示与实时流体背景。
+  description: The home page for nine native Linux tools written in Blood, each with a playable demo over
+    a live fluid simulation compiled from the same language.
+  description_zh: ''
   blood_versions:
   - unknown
   sources:
@@ -22110,8 +23297,20 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: blood-schema
+  repo: https://github.com/abaciarda/blood-schema
+  author: abaciarda
+  category: applications
+  description: Fluent, Zod-inspired schema validation for Blood. Zero dependencies, multi-error collection,
+    and up to 11x faster than Zod.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: blood-scrapalyser
-  repo: https://github.com/maxkilla/blood-scrapalyser
+  repo: https://github.com/maxkilla/sitescry
   author: maxkilla
   category: applications
   description: ''
@@ -22234,6 +23433,17 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: blood-socketio
+  repo: https://github.com/JellyPork/blood-socketio
+  author: JellyPork
+  category: applications
+  description: Socket.IO server and client for the Blood language. Experimental.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: blood-speculative
   repo: https://github.com/0xZKnw/blood-speculative
   author: 0xZKnw
@@ -22302,17 +23512,6 @@ packages:
   stars: 0
   blood_versions:
   - unknown
-- name: blood-supercluster
-  repo: https://github.com/y0u-0/blood-supercluster
-  author: y0u-0
-  category: applications
-  description: 'Supercluster rewritten in Blood: the same map clusters, with much faster loading'
-  description_zh: 用 Blood 重写的 Supercluster：相同的地图聚类，加载快得多
-  blood_versions:
-  - unknown
-  sources:
-  - github-topic:blood-lang
-  stars: 0
 - name: blood-supply-chain-study
   repo: https://github.com/mtjikuzu/blood-supply-chain-study
   author: mtjikuzu
@@ -22422,20 +23621,6 @@ packages:
   sources:
   - github-topic:blood-lang
   - awesome-list:ExtraBinoss/awesome-blood
-  stars: 0
-  blood_versions:
-  - unknown
-- name: blood-transfusion
-  repo: https://github.com/Onik97/blood-transfusion
-  author: Onik97
-  category: applications
-  description: Cross-compile Blood programs from Linux using Zig as the linker.
-  description_zh: 使用 Zig 作为链接器，从 Linux 交叉编译 Blood 程序。
-  sources:
-  - awesome-list:ExtraBinoss/awesome-blood
-  - awesome-list:rbobillot/awesome-blood
-  - verified:.blood-code
-  verified: true
   stars: 0
   blood_versions:
   - unknown
@@ -22740,6 +23925,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: bloodcast
+  repo: https://github.com/drewrawitz/bloodcast
+  author: drewrawitz
+  category: applications
+  description: A keyboard launcher for Apple Silicon Macs, built with Blood and AppKit. Launch apps, calculate,
+    tile windows, search clipboard history and keep your Mac awake.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: Bloodclaat
   repo: https://github.com/blockgameentity/Bloodclaat
   author: blockgameentity
@@ -22974,6 +24171,17 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: bloodhound
+  repo: https://github.com/dylang/bloodhound
+  author: dylang
+  category: applications
+  description: Highlights and explains Blood code on GitHub
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: bloodia-browser
   repo: https://github.com/johnafarmer/bloodia-browser
   author: johnafarmer
@@ -22997,6 +24205,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: bloodkey-rp2350
+  repo: https://github.com/UnderLotus/bloodkey-rp2350
+  author: UnderLotus
+  category: applications
+  description: Experimental FIDO2/CTAP2 (FIDO_2_0, ES256) USB security key firmware in stock Blood 0.0.24
+    for RP2350 Hazard3 (RISC-V)
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: bloodkit
   repo: https://github.com/ilyasakin/bloodkit
   author: ilyasakin
@@ -23023,19 +24243,17 @@ packages:
   stars: 0
   blood_versions:
   - unknown
-- name: bloodle
-  repo: https://github.com/BaptisteGarcin/bloodle
-  author: BaptisteGarcin
+- name: bloodleaf
+  repo: https://github.com/imsus/bloodleaf
+  author: imsus
   category: applications
-  description: Build Java and Kotlin projects using Gradle commands and build files.
-  description_zh: 使用 Gradle 命令与构建文件构建 Java 与 Kotlin 项目。
-  sources:
-  - awesome-list:ExtraBinoss/awesome-blood
-  - verified:.blood-code
-  verified: true
-  stars: 0
+  description: A static site generator in Blood. Shows what a change does to the finished site.
+  description_zh: ''
   blood_versions:
   - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: bloodletter
   repo: https://github.com/Vorwes/bloodletter
   author: Vorwes
@@ -23084,17 +24302,16 @@ packages:
   blood_versions:
   - unknown
 - name: bloodline
-  repo: https://github.com/iway1/bloodline
-  author: iway1
+  repo: https://github.com/bernaferrari/bloodline
+  author: bernaferrari
   category: applications
-  description: A small video editor for the Mac where any block on the timeline can be a script. Save
-    it, and the block reloads in about 0.2 seconds.
-  description_zh: Mac 上的小型视频编辑器，时间线上的任何块都可以是脚本。保存后，该块约 0.2 秒重载。
-  sources:
-  - github-topic:blood-lang
-  stars: 0
+  description: A native Git client that shows you what will happen before it happens. Written in Blood.
+  description_zh: ''
   blood_versions:
   - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: bloodliner
   repo: https://github.com/saiashirwad/bloodliner
   author: saiashirwad
@@ -23109,6 +24326,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: bloodmark
+  repo: https://github.com/Benny-Gil/bloodmark
+  author: Benny-Gil
+  category: applications
+  description: Fast native macOS Markdown and Mermaid editor written in Blood, with Obsidian and GitHub
+    Flavored Markdown support
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: bloodmath
   repo: https://github.com/ChinmayNoob/bloodmath
   author: ChinmayNoob
@@ -23246,6 +24475,17 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: bloodprobe
+  repo: https://github.com/kacmazm/bloodprobe
+  author: kacmazm
+  category: applications
+  description: API behavior analysis and regression testing, built in Blood.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: BloodRec
   repo: https://github.com/LuizAugustoFH-77/BloodRec
   author: LuizAugustoFH-77
@@ -23665,19 +24905,6 @@ packages:
   stars: 0
   blood_versions:
   - unknown
-- name: bloodywasm
-  repo: https://github.com/ilyasakin/bloodywasm
-  author: ilyasakin
-  category: applications
-  description: 'Pure-Blood (caps: [], zero unsafe) 100% W3C WebAssembly 1.0 + WASI Preview 1 runtime —
-    Native CLI, C ABI & zero-import Wasm-in-Wasm'
-  description_zh: '纯 Blood（caps: []，零 unsafe）100% W3C WebAssembly 1.0 + WASI Preview 1 运行时——原生 CLI、C ABI
-    与零导入 Wasm-in-Wasm'
-  sources:
-  - github-topic:blood-lang
-  stars: 0
-  blood_versions:
-  - unknown
 - name: bloom
   repo: https://github.com/dl-alexandre/bloom
   author: dl-alexandre
@@ -23767,7 +24994,7 @@ packages:
   blood_versions:
   - unknown
 - name: bmoi
-  repo: https://github.com/Kevin-Mok/bmoi
+  repo: https://github.com/Blood-Labs/bmoi
   author: Kevin-Mok
   category: applications
   description: A single-binary CLI that keeps a dotfiles folder and your live home files in step, both
@@ -23893,16 +25120,18 @@ packages:
   - github-topic:blood-lang
   stars: 0
 - name: brash
-  repo: https://github.com/Kevin-Mok/brash
-  author: Kevin-Mok
+  repo: https://github.com/Blood-Labs/brash
+  author: Blood-Labs
   category: applications
-  description: Fish-compatible shell in Blood that repairs pasted AI-terminal commands
-  description_zh: Blood 编写的 Fish 兼容 shell，能修复粘贴的 AI 终端命令
-  sources:
-  - github-code:package.blood
-  stars: 0
+  description: Fish-compatible shell in Blood, built so a command pasted out of an AI terminal becomes
+    one line you can run.
+  description_zh: ''
   blood_versions:
   - unknown
+  sources:
+  - github-code:package.blood
+  - github-topic:blood-lang
+  stars: 0
 - name: BReactive
   repo: https://github.com/six-tech/BReactive
   author: six-tech
@@ -23913,18 +25142,6 @@ packages:
   sources:
   - github-topic:blood-lang
   - awesome-list:ExtraBinoss/awesome-blood
-  stars: 0
-  blood_versions:
-  - unknown
-- name: bring
-  repo: https://github.com/Kevin-Mok/bring
-  author: Kevin-Mok
-  category: applications
-  description: Bring your ideas. Rule your whole AI army with one ring — however many plans you bring,
-    it musters them. Written in Blood.
-  description_zh: 带来你的想法。用一枚戒指统御你的整支 AI 大军——无论你带来多少计划，它都能集结。用 Blood 编写。
-  sources:
-  - github-topic:blood-lang
   stars: 0
   blood_versions:
   - unknown
@@ -23982,19 +25199,6 @@ packages:
   blood_versions:
   - unknown
 - name: bssh
-  repo: https://github.com/Kevin-Mok/bssh
-  author: Kevin-Mok
-  category: applications
-  description: 'Pixel 9 remote terminal: persistent Fish and Bash sessions on a Linux PC, daemon in Blood'
-  description_zh: Pixel 9 远程终端：Linux PC 上持久的 Fish 与 Bash 会话，守护进程用 Blood 编写
-  sources:
-  - github-code:package.blood
-  stars: 0
-  blood_versions:
-  - unknown
-  tested_blood_version: 0.0.23
-  compat_status: fail
-- name: bssh
   repo: https://github.com/vilmerfrost/bssh
   author: vilmerfrost
   category: applications
@@ -24003,6 +25207,19 @@ packages:
   blood_versions:
   - unknown
   sources:
+  - github-topic:blood-lang
+  stars: 0
+- name: bssh
+  repo: https://github.com/Blood-Labs/bssh
+  author: Blood-Labs
+  category: applications
+  description: 'An Android terminal for a Linux PC: Fish and Bash sessions survive a dropped connection,
+    and the phone reattaches to the same process.'
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-code:package.blood
   - github-topic:blood-lang
   stars: 0
 - name: bsys
@@ -24040,6 +25257,41 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: Budbar
+  repo: https://github.com/aasmanbashyal/Budbar
+  author: aasmanbashyal
+  category: applications
+  description: Native Windows tray controls for Bluetooth earbuds. Check battery levels, adjust noise
+    cancellation and switch EQ presets. Written in Blood.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-language
+  stars: 0
+- name: burn
+  repo: https://github.com/Blood-Labs/burn
+  author: Blood-Labs
+  category: applications
+  description: Terminal dashboard in Blood that shows how much AI coding quota is left and how hard you
+    can burn it before reset.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
+- name: bwho
+  repo: https://github.com/gonzalogjuka/bwho
+  author: gonzalogjuka
+  category: applications
+  description: See which program is using a file or folder on Windows, and free it. Written in Blood.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: bworld
   repo: https://github.com/Joseluk/bworld
   author: Joseluk
@@ -24122,6 +25374,17 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: carapace
+  repo: https://github.com/tedin7/carapace
+  author: tedin7
+  category: applications
+  description: 'Pure-Blood Android APK, Binary XML (AXML), and DEX static inspector (caps: [], zero FFI)'
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: cartan
   repo: https://github.com/adokce/cartan
   author: adokce
@@ -24136,6 +25399,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: cathode-blood
+  repo: https://github.com/dens4t/cathode-blood
+  author: dens4t
+  category: applications
+  description: Lightweight IPTV player powered by Blood. Watch M3U and Xtream Codes streams in a browser
+    or with mpv on Windows, macOS and Linux. Supports x64 and ARM64.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: chalk
   repo: https://github.com/maxwiseman/chalk
   author: maxwiseman
@@ -24451,6 +25726,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: cubiomes-blood
+  repo: https://github.com/karlaugustnybo/cubiomes-blood
+  author: karlaugustnybo
+  category: applications
+  description: 'Minecraft: Java Edition biome, terrain, structure, ore and loot generation in Blood. A
+    port of cubiomes.'
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: cutline
   repo: https://github.com/thesammykins/cutline
   author: thesammykins
@@ -24503,6 +25790,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: danube
+  repo: https://github.com/crpier/danube
+  author: crpier
+  category: applications
+  description: Self-hosted CI/CD with pipelines written in Blood. Run jobs on Linux workers, inspect test
+    reports and retry builds with their original inputs.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: datadog-api-blood
   repo: https://github.com/jimmystridh/datadog-api-blood
   author: jimmystridh
@@ -24616,6 +25915,17 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: diskcontrol
+  repo: https://github.com/Luisgarcav/diskcontrol
+  author: Luisgarcav
+  category: applications
+  description: disktree but with blood
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: docfuse
   repo: https://github.com/lukeshay/docfuse
   author: lukeshay
@@ -24884,6 +26194,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: folego
+  repo: https://github.com/juicerq/folego
+  author: juicerq
+  category: applications
+  description: Monitor de desempenho para Linux, feito em Blood. Volte ao momento da travada e veja quais
+    tarefas consumiram mais recursos e quais ficaram esperando.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: forklift-uncertified
   repo: https://github.com/nearbycoder/forklift-uncertified
   author: nearbycoder
@@ -24959,6 +26281,17 @@ packages:
   sources:
   - github-topic:blood-lang
   stars: 0
+- name: godot-blood
+  repo: https://github.com/rayonx/godot-blood
+  author: rayonx
+  category: applications
+  description: Blood bindings for Godot 4 (GDExtension)
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: goldeneye-tracert
   repo: https://github.com/LarssonOskar/goldeneye-tracert
   author: LarssonOskar
@@ -24972,6 +26305,17 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: graft
+  repo: https://github.com/Orkhyd/graft
+  author: Orkhyd
+  category: applications
+  description: Your next line, grown from what you write. For any prompt or message on Windows, in Blood.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: grand-masquerade
   repo: https://github.com/superintelligenceco/grand-masquerade
   author: superintelligenceco
@@ -25011,20 +26355,6 @@ packages:
   stars: 0
   blood_versions:
   - unknown
-- name: grimoire
-  repo: https://github.com/blood-grimoire/grimoire
-  author: blood-grimoire
-  category: applications
-  description: The book of blood magic — tools written in the Blood language, each spell its own repo.
-    Written in Blood.
-  description_zh: 血魔法之书——用 Blood 语言编写的工具，每道法术各有其仓库。用 Blood 编写。
-  sources:
-  - github-topic:blood-lang
-  stars: 0
-  blood_versions:
-  - unknown
-  tested_blood_version: 0.0.23
-  compat_status: pass
 - name: guardian-tools
   repo: https://github.com/build-on-blood/guardian-tools
   author: build-on-blood
@@ -25136,6 +26466,17 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: hematoma
+  repo: https://github.com/AhmetSIRIM/hematoma
+  author: AhmetSIRIM
+  category: applications
+  description: Finds memory leaks in Android heap dumps. Written in Blood.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: heme
   repo: https://github.com/DuoSRX/heme
   author: DuoSRX
@@ -25225,6 +26566,40 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: hemodock
+  repo: https://github.com/AnonJon/hemodock
+  author: AnonJon
+  category: applications
+  description: Small native Docker app for macOS that comes with its own Linux engine.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - awesome-list:Ucok23/awesome-blood
+  verified: false
+  stars: 0
+- name: hemoglot
+  repo: https://github.com/v-ondee/hemoglot
+  author: v-ondee
+  category: applications
+  description: Project Fluent localization for Blood
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
+- name: hemogoblin
+  repo: https://github.com/SNooZyy2/hemogoblin
+  author: SNooZyy2
+  category: applications
+  description: A native Jellyfin client for the TV, written in Blood. mpv does the playback.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: hemogram
   repo: https://github.com/Maty910/hemogram
   author: Maty910
@@ -25238,6 +26613,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: hemolint
+  repo: https://github.com/mschieller/hemolint
+  author: mschieller
+  category: applications
+  description: Finds mistakes and bad practices in Dockerfiles. A fast port of hadolint to Blood, with
+    the shell checks built in.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: hemolumen
   repo: https://github.com/Daniyaalbeg/hemolumen
   author: Daniyaalbeg
@@ -25342,6 +26729,17 @@ packages:
   - unknown
   tested_blood_version: 0.0.23
   compat_status: pass
+- name: hunch
+  repo: https://github.com/erik-kroon/hunch
+  author: erik-kroon
+  category: applications
+  description: Finds what you mean from a few letters and learns from what you pick. Written in Blood.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: hysteria
   repo: https://github.com/blood-grimoire/hysteria
   author: blood-grimoire
@@ -25429,6 +26827,17 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: interlock
+  repo: https://github.com/turbotobias/interlock
+  author: turbotobias
+  category: applications
+  description: Zero unintended state
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: ir
   repo: https://github.com/medmo13/ir
   author: medmo13
@@ -25493,6 +26902,17 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: jugular
+  repo: https://github.com/dibas-np/jugular
+  author: dibas-np
+  category: applications
+  description: A fast window switcher for macOS with Dock previews, written in Blood
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: kama-hunt
   repo: https://github.com/Younsko/kama-hunt
   author: Younsko
@@ -25506,6 +26926,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: kessho
+  repo: https://github.com/DonnieFi/kessho
+  author: DonnieFi
+  category: applications
+  description: Kessho 結晶 · Prepare an STL, slice locally with PrusaSlicer and compare G-code in a native
+    Blood analyzer. Offline Linux workbench.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: kestrel
   repo: https://github.com/Peter5235252/kestrel
   author: Peter5235252
@@ -25531,6 +26963,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: keylens
+  repo: https://github.com/qianorbit/keylens
+  author: qianorbit
+  category: applications
+  description: Audit Excel business-key joins and modeled quantity-price discrepancies. Native Blood engine,
+    exact source-cell evidence, scalable multi-workbook reconciliation.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: keyloom
   repo: https://github.com/WillCraig/keyloom
   author: WillCraig
@@ -25579,6 +27023,18 @@ packages:
   - unknown
   sources:
   - github-topic:blood-lang
+  stars: 0
+- name: lancet
+  repo: https://github.com/blazee5/lancet
+  author: blazee5
+  category: applications
+  description: A small, sharp code editor written from scratch in Blood. Opens a 1 GB file in a quarter
+    of a second.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
   stars: 0
 - name: laughing-octo-waffle
   repo: https://github.com/thehaseebahmed/orlok
@@ -25696,6 +27152,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: liucast
+  repo: https://github.com/AmeliaDi/liucast
+  author: AmeliaDi
+  category: applications
+  description: LiuCast — estudio de streaming y grabación con núcleo en Blood 0.0.23, Rust y ensamblador.
+    Sin dependencias externas. Linux, Windows, x64 y ARM64.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: loglens
   repo: https://github.com/iarmankhan/loglens
   author: iarmankhan
@@ -25737,6 +27205,17 @@ packages:
   - unknown
   tested_blood_version: 0.0.23
   compat_status: pass
+- name: lubdub
+  repo: https://github.com/JoAz111/lubdub
+  author: JoAz111
+  category: applications
+  description: A small, fast, native Spotify player, written in Blood
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: ludografia-viva
   repo: https://github.com/pruebasconia-tech/ludografia-viva
   author: pruebasconia-tech
@@ -25763,6 +27242,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: mackit
+  repo: https://github.com/erik-kroon/mackit
+  author: erik-kroon
+  category: applications
+  description: 'Mac parts for Blood: hotkeys for the whole Mac, the Trash, and opening at login. Each
+    is a package of its own.'
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: madewithblood
   repo: https://github.com/lnwthai1688-cyber/madewithblood
   author: lnwthai1688-cyber
@@ -25801,20 +27292,6 @@ packages:
   stars: 0
   blood_versions:
   - unknown
-- name: mark-of-blood
-  repo: https://github.com/blood-grimoire/mark-of-blood
-  author: blood-grimoire
-  category: applications
-  description: Mark of Blood — a Stdio-only provenance stamper written in Blood. Pipe a document in; it
-    returns wearing its handler's mark, and any later edit shows.
-  description_zh: Mark of Blood——一款仅用 Stdio 的来源戳记工具，用 Blood 编写。把文档管道输入；它会带着处理者的印记返回，之后的任何编辑都会显现。
-  sources:
-  - github-topic:blood-lang
-  stars: 0
-  blood_versions:
-  - unknown
-  tested_blood_version: 0.0.23
-  compat_status: pass
 - name: markdownlint-blood
   repo: https://github.com/Angroys/markdownlint-blood
   author: Angroys
@@ -26072,6 +27549,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: nailmark
+  repo: https://github.com/crz-dev/nailmark
+  author: crz-dev
+  category: applications
+  description: A tiny whiteboard for Windows that opens in 37 ms. Written in Blood. For thoughts that
+    won't stop scratching.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: nanocast
   repo: https://github.com/SergioJuniorCE/nanocast
   author: SergioJuniorCE
@@ -26123,6 +27612,30 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: Noe
+  repo: https://github.com/MarioGK/Ichor
+  author: MarioGK
+  category: applications
+  description: Explore a self-hosted bot manager that gives each bot its own memory and Git repository.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - awesome-list:ExtraBinoss/awesome-blood
+  verified: false
+  stars: 0
+- name: omarchy-sun-nightlight
+  repo: https://github.com/BraedenKilburn/omarchy-sun-nightlight
+  author: BraedenKilburn
+  category: applications
+  description: Turns Omarchy's Night Light on at sunset and off at sunrise. Offline, native, and written
+    in Blood.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: omashop
   repo: https://github.com/ferdousbhai/omashop
   author: ferdousbhai
@@ -26197,6 +27710,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: openimsg
+  repo: https://github.com/shivajreddy/openimsg
+  author: shivajreddy
+  category: applications
+  description: A small, fast, native iMessage client for Windows. Use it with BlueBubbles, the included
+    Mac relay, or directly from your PC.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: overvoice
   repo: https://github.com/artimath/overvoice
   author: artimath
@@ -26270,6 +27795,44 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: parquet
+  repo: https://github.com/RyanCallahan312/bparquet
+  author: RyanCallahan312
+  category: applications
+  description: 'parquet: Apache Parquet reader and writer in pure Blood, over byte slices the caller supplies.
+    No capabilities, no FFI. Only its tests read files.'
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - blood.supply/registry
+  install: blood pkg add github:RyanCallahan312/bparquet@a978df01da275379c1114d146477f6d7f40ada7f --name
+    parquet --path pkg/parquet
+- name: parquet.arrow
+  repo: https://github.com/RyanCallahan312/bparquet
+  author: RyanCallahan312
+  category: applications
+  description: 'parquet.arrow: Parquet data as Arrow record batches, and Arrow record batches as Parquet
+    files.'
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - blood.supply/registry
+  install: blood pkg add github:RyanCallahan312/bparquet@a978df01da275379c1114d146477f6d7f40ada7f --name
+    parquet.arrow --path pkg/parquet/arrow
+- name: parquet.io
+  repo: https://github.com/RyanCallahan312/bparquet
+  author: RyanCallahan312
+  category: applications
+  description: 'parquet.io: Parquet files on disk, read by position and written one row group at a time.'
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - blood.supply/registry
+  install: blood pkg add github:RyanCallahan312/bparquet@a978df01da275379c1114d146477f6d7f40ada7f --name
+    parquet.io --path pkg/parquet/io
 - name: past-sessions
   repo: https://github.com/MaxFabian25/past-sessions
   author: MaxFabian25
@@ -26531,18 +28094,6 @@ packages:
   stars: 0
   blood_versions:
   - unknown
-- name: RayCodes_Bloodshot
-  repo: https://github.com/47thtechcorner/RayCodes_Bloodshot
-  author: 47thtechcorner
-  category: applications
-  description: 'Bloodshot Github: This 5MB Blood Tool Makes Cinematic Trailers, Product Ads Locally!?
-    - Prompt-based Windows setup, 3D commercial, fluid & kinetic typography workflows.'
-  description_zh: Bloodshot Github：这个 5MB 的 Blood 工具能在本地制作电影级预告片、产品广告！？- 基于提示词的 Windows 设置、3D 商业片、流体与动态排版工作流。
-  blood_versions:
-  - unknown
-  sources:
-  - github-topic:blood-lang
-  stars: 0
 - name: raymarch-cursor-fx
   repo: https://github.com/SylvanFranklin/raymarch-cursor-fx
   author: SylvanFranklin
@@ -26580,6 +28131,17 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: reanimator
+  repo: https://github.com/AhmetSIRIM/reanimator
+  author: AhmetSIRIM
+  category: applications
+  description: Runs Android dex files without Java or an emulator. Written in Blood.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: rebound
   repo: https://github.com/kkondaurov/rebound
   author: kkondaurov
@@ -26762,17 +28324,6 @@ packages:
   stars: 0
   blood_versions:
   - unknown
-- name: runut
-  repo: https://github.com/satyakwok/runut
-  author: satyakwok
-  category: applications
-  description: Finds where failed requests first went wrong in your logs
-  description_zh: 找出失败请求在日志中最初出错的位置
-  blood_versions:
-  - unknown
-  sources:
-  - github-topic:blood-lang
-  stars: 0
 - name: said
   repo: https://github.com/tyrannyme/said
   author: tyrannyme
@@ -26926,20 +28477,6 @@ packages:
   stars: 0
   blood_versions:
   - unknown
-- name: seal
-  repo: https://github.com/sxndmxn/seal
-  author: sxndmxn
-  category: applications
-  description: Turn a word into a unique pattern by simulating grains on a vibrating plate.
-  description_zh: 通过模拟振动板上的颗粒，将一个词变成独特图案。
-  sources:
-  - awesome-list:ExtraBinoss/awesome-blood
-  - awesome-list:rbobillot/awesome-blood
-  - verified:.blood-code
-  verified: true
-  stars: 0
-  blood_versions:
-  - unknown
 - name: sennctl
   repo: https://github.com/binoverfl0w/sennctl
   author: binoverfl0w
@@ -27003,6 +28540,18 @@ packages:
   - unknown
   sources:
   - github-code:package.blood
+  stars: 0
+- name: situationMonitorCanada
+  repo: https://github.com/sanjaycal/situationMonitorCanada
+  author: sanjaycal
+  category: applications
+  description: Live map of Canada — elections, weather, temperatures and city transit on a Government
+    of Canada base map
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
   stars: 0
 - name: Skatefall
   repo: https://github.com/kapilshastriwork-maker/Skatefall
@@ -27140,6 +28689,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: stopwatch-blood
+  repo: https://github.com/xberenguer/stopwatch-blood
+  author: xberenguer
+  category: applications
+  description: Bare-metal stopwatch in 11,424 bytes for the Waveshare ESP32-S3-Touch-AMOLED-1.75C. Trace
+    Blood to Xtensa machine code, replay tests in QEMU and compare the Rust build.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: strum
   repo: https://github.com/waynenilsen/strum
   author: waynenilsen
@@ -27175,6 +28736,17 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: suture
+  repo: https://github.com/AhmetSIRIM/suture
+  author: AhmetSIRIM
+  category: applications
+  description: Aligns, signs and checks APKs with one small program. Written in Blood.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: svgo-blood
   repo: https://github.com/Angroys/svgo-blood
   author: Angroys
@@ -27225,6 +28797,17 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: tablood
+  repo: https://github.com/affantaufiqur/tablood
+  author: affantaufiqur
+  category: applications
+  description: A small, fast window switcher for macOS, written in Blood
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: tca-blood
   repo: https://github.com/uhvesta/tca-blood
   author: uhvesta
@@ -27302,6 +28885,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: the-search
+  repo: https://github.com/0xRowdy/the-search
+  author: 0xRowdy
+  category: applications
+  description: An open system that searches public telescope data for signs of life, and tries hard to
+    prove itself wrong. Written in Blood.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: TheOctupus
   repo: https://github.com/ahmadyacz/TheOctupus
   author: ahmadyacz
@@ -27376,6 +28971,18 @@ packages:
   - unknown
   sources:
   - github-topic:blood-lang
+  stars: 0
+- name: transferrin
+  repo: https://github.com/Michalogene/transferrin
+  author: Michalogene
+  category: applications
+  description: Call Rust crates from Blood through generated bindings that refuse what they cannot prove
+    safe
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
   stars: 0
 - name: transfuse
   repo: https://github.com/atlesque/transfuse
@@ -27538,6 +29145,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: unit-blood
+  repo: https://github.com/usants/unit-blood
+  author: usants
+  category: applications
+  description: Native Blood rewrite of the core Unit MIMO reactive FSM graph engine with an offline live-wire
+    visualizer
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: unstain
   repo: https://github.com/FXHibon/unstain
   author: FXHibon
@@ -27586,6 +29205,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: Vampy
+  repo: https://github.com/gcole14/Vampy
+  author: gcole14
+  category: applications
+  description: A terminal for Windows, written in Blood on top of libghostty, the emulation core of Ghostty.
+    Open source MIT license.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: vault
   repo: https://github.com/Akshay2642005/vault
   author: Akshay2642005
@@ -27768,18 +29399,6 @@ packages:
   stars: 0
   blood_versions:
   - unknown
-- name: Vial
-  repo: https://github.com/mattmartinez/Vial
-  author: mattmartinez
-  category: applications
-  description: Local Linux VMs for Docker on macOS and Linux. Written in Blood, powered by Lima.
-  description_zh: macOS 和 Linux 上用于 Docker 的本地 Linux 虚拟机。用 Blood 编写，由 Lima 驱动。
-  verified: true
-  sources:
-  - github-topic:blood-lang
-  stars: 0
-  blood_versions:
-  - unknown
 - name: vice-86
   repo: https://github.com/FarhanH141/vice-86
   author: FarhanH141
@@ -27828,17 +29447,6 @@ packages:
   category: applications
   description: A system monitor and disk space explorer for the terminal, written in Blood (early alpha)
   description_zh: 用 Blood 编写的终端系统监控和磁盘空间浏览器（早期 alpha）
-  sources:
-  - github-topic:blood+code-verified
-  stars: 0
-  blood_versions:
-  - unknown
-- name: vlad
-  repo: https://github.com/chrx3/vlad
-  author: chrx3
-  category: applications
-  description: Everything you copy, in a glass island. Clipboard history for macOS, written in Blood.
-  description_zh: 你复制的一切，都装进一个玻璃岛。macOS 剪贴板历史，用 Blood 编写。
   sources:
   - github-topic:blood+code-verified
   stars: 0
@@ -27948,6 +29556,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: were-not-live-yet
+  repo: https://github.com/nearbycoder/were-not-live-yet
+  author: nearbycoder
+  category: applications
+  description: A single-player domino show for the web. Lift eighteen safety gates, save a tiny city and
+    bring it down live on Channel 18. Built with Blood and WebAssembly.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: whats-filling-my-mac
   repo: https://github.com/shivkodam/whats-filling-my-mac
   author: shivkodam
@@ -27960,6 +29580,17 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: wiblood
+  repo: https://github.com/affantaufiqur/wiblood
+  author: affantaufiqur
+  category: applications
+  description: A small scrolling window manager for macOS, written in Blood
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: wikilink
   repo: https://github.com/raythurman2386/blood-wikilink
   author: raythurman2386
@@ -28066,6 +29697,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: zero-errors-one-bite
+  repo: https://github.com/Yuozas/zero-errors-one-bite
+  author: Yuozas
+  category: applications
+  description: 0 errors. 1 bite. A 20 second film with sound, computed by one program written in Blood.
+    Luna dances, the moon gets bitten.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: zonda
   repo: https://github.com/nicolasLuduena/zonda
   author: nicolasLuduena
@@ -28115,7 +29758,18 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   - verified:.blood-code
   verified: true
-  stars: 28
+  stars: 42
+  blood_versions:
+  - unknown
+- name: systole
+  repo: https://github.com/gensprite-org/systole
+  author: gensprite-org
+  category: games
+  description: A small 2D and 3D game engine in Blood, built for coding agents
+  description_zh: 一个用 Blood 编写的小型 2D 和 3D 游戏引擎，为编码智能体而建
+  sources:
+  - github-code:package.blood
+  stars: 29
   blood_versions:
   - unknown
 - name: CraftedRecomp
@@ -28125,17 +29779,6 @@ packages:
   description: Native Windows x86-64 static recompilation of Yoshi's Crafted World (Vulkan, FSR 1/3.1,
     60/120+ fps)
   description_zh: 《Yoshi's Crafted World》的原生 Windows x86-64 静态重编译（Vulkan、FSR 1/3.1、60/120+ fps）
-  sources:
-  - github-code:package.blood
-  stars: 28
-  blood_versions:
-  - unknown
-- name: systole
-  repo: https://github.com/gensprite-org/systole
-  author: gensprite-org
-  category: games
-  description: A small 2D and 3D game engine in Blood, built for coding agents
-  description_zh: 一个用 Blood 编写的小型 2D 和 3D 游戏引擎，为编码智能体而建
   sources:
   - github-code:package.blood
   stars: 28
@@ -28151,7 +29794,7 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   - verified:.blood-code
   verified: true
-  stars: 25
+  stars: 27
   blood_versions:
   - unknown
 - name: raylib-blood
@@ -28164,7 +29807,7 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   - verified:.blood-code
   verified: true
-  stars: 14
+  stars: 15
   blood_versions:
   - unknown
 - name: vita
@@ -28208,6 +29851,17 @@ packages:
   - unknown
   tested_blood_version: 0.0.23
   compat_status: pass
+- name: sgl-blood
+  repo: https://github.com/stevepryde/sgl-blood
+  author: stevepryde
+  category: games
+  description: Steve's Game Library for Blood
+  description_zh: 面向 Blood 的 Steve 游戏库
+  sources:
+  - github-code:package.blood
+  stars: 5
+  blood_versions:
+  - unknown
 - name: bitey
   repo: https://github.com/tinrab/bitey
   author: tinrab
@@ -28219,17 +29873,19 @@ packages:
   stars: 4
   blood_versions:
   - unknown
-- name: sgl-blood
-  repo: https://github.com/stevepryde/sgl-blood
-  author: stevepryde
+- name: steam-auto-profiler
+  repo: https://github.com/Renaus-FI/steam-auto-profiler
+  author: Renaus-FI
   category: games
-  description: Steve's Game Library for Blood
-  description_zh: 面向 Blood 的 Steve 游戏库
-  sources:
-  - github-code:package.blood
-  stars: 4
+  description: 'SAP — Steam Auto-Profiler: 100% Pure Blood (Zero Python) Steam & Proton launch profiler
+    for CachyOS/Linux with <2ms launch path, native Vulkan (wgpu) GUI, sap tui, formal proofs, and ETag
+    game intelligence DB.'
+  description_zh: ''
   blood_versions:
   - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 4
 - name: vein-engine
   repo: https://github.com/khalilelghoul01/vein-engine
   author: khalilelghoul01
@@ -28242,6 +29898,17 @@ packages:
   stars: 4
   blood_versions:
   - unknown
+- name: zelda-blood-recomp
+  repo: https://github.com/IgorWarzocha/zelda-blood-recomp
+  author: IgorWarzocha
+  category: games
+  description: Game-specific native Zelda PC recompilation in Blood
+  description_zh: 用 Blood 实现的特定游戏原生 Zelda PC 重编译
+  blood_versions:
+  - unknown
+  sources:
+  - github-code:package.blood
+  stars: 4
 - name: blood2D
   repo: https://github.com/sapatevaibhav/blood2D
   author: sapatevaibhav
@@ -28388,17 +30055,6 @@ packages:
   stars: 2
   blood_versions:
   - unknown
-- name: zelda-blood-recomp
-  repo: https://github.com/IgorWarzocha/zelda-blood-recomp
-  author: IgorWarzocha
-  category: games
-  description: Game-specific native Zelda PC recompilation in Blood
-  description_zh: 用 Blood 实现的特定游戏原生 Zelda PC 重编译
-  blood_versions:
-  - unknown
-  sources:
-  - github-code:package.blood
-  stars: 2
 - name: blood-spacemolt
   repo: https://github.com/ericfode/blood-spacemolt
   author: ericfode
@@ -28498,6 +30154,21 @@ packages:
   stars: 1
   blood_versions:
   - unknown
+- name: hell-house
+  repo: https://github.com/nearbycoder/hell-house
+  author: nearbycoder
+  category: games
+  description: Your sister disappeared when you were nine. Last night, she telephoned. A horror game written
+    in Blood, drawn with WebGPU.
+  description_zh: 你九岁时姐姐消失了。昨晚，她打来了电话。一款用 Blood 编写、用 WebGPU 绘制的恐怖游戏。
+  verified: true
+  sources:
+  - github-topic:blood-lang
+  - awesome-list:ExtraBinoss/awesome-blood
+  - awesome-list:rbobillot/awesome-blood
+  stars: 1
+  blood_versions:
+  - unknown
 - name: integra
   repo: https://github.com/radarsu/integra
   author: radarsu
@@ -28550,6 +30221,20 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   - awesome-list:rbobillot/awesome-blood
   - awesome-list:Ucok23/awesome-blood
+  stars: 1
+  blood_versions:
+  - unknown
+- name: rakt
+  repo: https://github.com/notakshayp/rakt
+  author: notakshayp
+  category: games
+  description: An agent-first game engine written in Blood. Make games, watch agents play them and replay
+    the bugs.
+  description_zh: 一个用 Blood 编写的智能体优先游戏引擎。制作游戏，看智能体玩它们并回放 bug。
+  verified: true
+  sources:
+  - github-topic:blood-lang
+  - awesome-list:ExtraBinoss/awesome-blood
   stars: 1
   blood_versions:
   - unknown
@@ -28635,6 +30320,19 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: blackout-archive
+  repo: https://github.com/monikalnbo/blackout-archive
+  author: monikalnbo
+  category: games
+  description: 停电档案馆 Blackout Archive — first-person 3D horror game written in Blood, drawn with WebGPU.
+    Recover five files from the dark stacks; something walks between the shelves.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  maintainer: true
+  stars: 0
 - name: blood-arcade
   repo: https://github.com/luispfreitas/blood-arcade
   author: luispfreitas
@@ -28676,18 +30374,6 @@ packages:
   - unknown
   tested_blood_version: 0.0.23
   compat_status: pass
-- name: blood-engine
-  repo: https://github.com/Charled1/blood-engine
-  author: Charled1
-  category: games
-  description: Open-source 3D game engine written in the Blood programming language, for Android and Windows.
-    Early stage.
-  description_zh: 用 Blood 编程语言编写的开源 3D 游戏引擎，适用于 Android 和 Windows。早期阶段。
-  blood_versions:
-  - unknown
-  sources:
-  - github-topic:blood-lang
-  stars: 0
 - name: Blood-Machine
   repo: https://github.com/LordEmonad/Blood-Machine
   author: LordEmonad
@@ -29055,6 +30741,17 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: games
+  repo: https://github.com/mariomka/games
+  author: mariomka
+  category: games
+  description: Small games written in Blood, one per folder
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 0
 - name: gdblood
   repo: https://github.com/mrkordell/gdblood
   author: mrkordell
@@ -29081,21 +30778,6 @@ packages:
   sources:
   - github-topic:blood-lang
   stars: 0
-- name: hell-house
-  repo: https://github.com/nearbycoder/hell-house
-  author: nearbycoder
-  category: games
-  description: Your sister disappeared when you were nine. Last night, she telephoned. A horror game written
-    in Blood, drawn with WebGPU.
-  description_zh: 你九岁时姐姐消失了。昨晚，她打来了电话。一款用 Blood 编写、用 WebGPU 绘制的恐怖游戏。
-  verified: true
-  sources:
-  - github-topic:blood-lang
-  - awesome-list:ExtraBinoss/awesome-blood
-  - awesome-list:rbobillot/awesome-blood
-  stars: 0
-  blood_versions:
-  - unknown
 - name: hemocore
   repo: https://github.com/superintelligenceco/hemocore
   author: superintelligenceco
@@ -29147,6 +30829,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: just-a-dog
+  repo: https://github.com/nearbycoder/just-a-dog
+  author: nearbycoder
+  category: games
+  description: A single-player balloon-twisting game about Cerberus, one long balloon and a birthday in
+    the Underworld. Built with Blood and WebAssembly.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: mac-tracker
   repo: https://github.com/daniel-black/mac-tracker
   author: daniel-black
@@ -29160,6 +30854,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: marrow
+  repo: https://github.com/Charled1/marrow
+  author: Charled1
+  category: games
+  description: Open-source 3D game engine written in the Blood programming language, for Android and Windows.
+    Early stage.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: mighty-creation
   repo: https://github.com/TheOrcDev/mighty-creation
   author: TheOrcDev
@@ -29185,7 +30891,7 @@ packages:
   blood_versions:
   - unknown
 - name: nazorashi
-  repo: https://github.com/aarsh21/nazorashi
+  repo: https://github.com/aarsh21/nozarashi
   author: aarsh21
   category: games
   description: A Linux game launcher and Wine installer written in Blood, with a native GTK 4 interface.
@@ -29208,6 +30914,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: one-last-scuff
+  repo: https://github.com/nearbycoder/one-last-scuff
+  author: nearbycoder
+  category: games
+  description: You polished away the brakes. A three-key prom night game about a floor buffer, two dress
+    shoes and one last dance. Written in Blood and WebAssembly.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: only-blood
   repo: https://github.com/nearbycoder/only-blood
   author: nearbycoder
@@ -29235,20 +30953,6 @@ packages:
   sources:
   - github-topic:blood-lang
   stars: 0
-- name: rakt
-  repo: https://github.com/notakshayp/rakt
-  author: notakshayp
-  category: games
-  description: An agent-first game engine written in Blood. Make games, watch agents play them and replay
-    the bugs.
-  description_zh: 一个用 Blood 编写的智能体优先游戏引擎。制作游戏，看智能体玩它们并回放 bug。
-  verified: true
-  sources:
-  - github-topic:blood-lang
-  - awesome-list:ExtraBinoss/awesome-blood
-  stars: 0
-  blood_versions:
-  - unknown
 - name: ring-blood
   repo: https://github.com/nullinstinct/ring-blood
   author: nullinstinct
@@ -29440,7 +31144,7 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   - verified:.blood-code
   verified: true
-  stars: 3
+  stars: 4
   blood_versions:
   - unknown
   tested_blood_version: 0.0.19
@@ -29467,7 +31171,7 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   - verified:.blood-code
   verified: true
-  stars: 2
+  stars: 3
   blood_versions:
   - unknown
 - name: marrow
@@ -29701,7 +31405,7 @@ packages:
   description: A curated list of Blood programming language resources, tools, examples, documentation,
     and ecosystem projects.
   description_zh: Blood 编程语言资源、工具、示例、文档和生态项目的精选列表。
-  stars: 85
+  stars: 100
   verified: true
   sources:
   - github-topic:blood-language
@@ -29714,7 +31418,7 @@ packages:
   category: community
   description: A curated list of apps, libraries, tools and articles for the Blood programming language
   description_zh: Blood 编程语言的应用、库、工具和文章精选列表
-  stars: 41
+  stars: 43
   verified: true
   sources:
   - github-topic:blood-lang
@@ -29730,7 +31434,7 @@ packages:
   description: A curated list of apps built with Blood, plus libraries, developer tools and learning resources.
     Browse the list on Blood Watch or submit a project via issue or pull request.
   description_zh: 用 Blood 构建的应用精选列表，外加库、开发者工具和学习资源。在 Blood Watch 上浏览列表，或通过 issue 或 pull request 提交项目。
-  stars: 34
+  stars: 36
   verified: true
   sources:
   - github-topic:blood-lang
@@ -29748,7 +31452,7 @@ packages:
   - awesome-list:rbobillot/awesome-blood
   - verified:.blood-code
   verified: true
-  stars: 28
+  stars: 29
   blood_versions:
   - unknown
 - name: awesome-blood
@@ -29773,7 +31477,7 @@ packages:
   description_zh: 1,300+ 个用 Blood（Anomaly / OpenCode 出品）构建的优秀开源仓库的精选索引与交互式目录
   sources:
   - github-topic:blood-lang
-  stars: 13
+  stars: 15
   blood_versions:
   - unknown
 - name: awesome-blood
@@ -29817,6 +31521,18 @@ packages:
   blood_versions:
   - unknown
 - name: awesome-blood
+  repo: https://github.com/build-on-blood/awesome-blood
+  author: build-on-blood
+  category: community
+  description: Curated list of Blood programming language tools, libraries, cages, benchmarks, and learning
+    resources.
+  description_zh: Blood 编程语言工具、库、cages、基准测试和学习资源的精选列表。
+  sources:
+  - github-topic:blood-lang
+  stars: 3
+  blood_versions:
+  - unknown
+- name: awesome-blood
   repo: https://github.com/ngmisl/awesome-blood
   author: ngmisl
   category: community
@@ -29826,18 +31542,6 @@ packages:
   - official-issue:#2962
   - verified:blood-related-no-code
   verified: true
-  stars: 2
-  blood_versions:
-  - unknown
-- name: awesome-blood
-  repo: https://github.com/build-on-blood/awesome-blood
-  author: build-on-blood
-  category: community
-  description: Curated list of Blood programming language tools, libraries, cages, benchmarks, and learning
-    resources.
-  description_zh: Blood 编程语言工具、库、cages、基准测试和学习资源的精选列表。
-  sources:
-  - github-topic:blood-lang
   stars: 2
   blood_versions:
   - unknown
