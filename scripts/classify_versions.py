@@ -6,7 +6,8 @@ Reads each repo's root package.blood / manifest.json (batched GraphQL,
 declarations (blood_version / blood_versions / min_blood / "blood": "0.0.x").
 Entries with no explicit declaration get blood_versions: [unknown] --
 never guessed from the package's own version, tags or commit dates.
-Existing non-unknown classifications are preserved. Declared
+Every repo is re-read on each run and newly declared versions are
+merged in (follow each repo as it declares new Blood versions). Declared
 compatibility is not CI verification, so entries also carry
 tested_blood_version / compat_status from the daily `blood check`
 results published at https://awesome-blood.pages.dev/data/compat.json
@@ -20,7 +21,7 @@ ROOT = Path(__file__).resolve().parent.parent
 GH_REPO = re.compile(r'^https://github\.com/([\w.-]+)/([\w.-]+?)(?:\.git)?/?$')
 VER = r'0\.0\.\d+'
 PATTERNS = [
-    re.compile(r'blood_versions?\s*[:=]\s*\[([^\]]*)\]'),
+    re.compile(r'"?blood_versions?"?\s*[:=]\s*\[([^\]]*)\]'),
     re.compile(r'"(?:blood_version|min_blood|blood)"\s*:\s*"v?(' + VER + r')"'),
     re.compile(r'(?:blood_version|min_blood)\s*:\s*"?v?(' + VER + r')"'),
     re.compile(r'\bblood\s*:\s*"v?(' + VER + r')"'),
@@ -92,14 +93,14 @@ def main():
     stats = collections.Counter()
     for e in entries:
         existing = [v for v in e.get('blood_versions') or [] if v != 'unknown']
-        if existing:
-            stats['preserved'] += 1
-            continue
         found = extract(blobs.get(e['repo'].lower(), ''))
-        e['blood_versions'] = found or ['unknown']
-        stats['extracted' if found else 'unknown'] += 1
-        if found:
-            print(f" {e['name']}: {found}")
+        merged = sorted(set(existing) | set(found),
+                        key=lambda v: int(v.rsplit('.', 1)[1]))
+        e['blood_versions'] = merged or ['unknown']
+        stats['declared' if merged else 'unknown'] += 1
+        if set(found) - set(existing):
+            stats['newly_declared'] += 1
+            print(f" {e['name']}: {merged}")
     # CI-tested versions from AkashPriyadarshii's compat data (credited).
     tested = {}
     try:
@@ -107,7 +108,13 @@ def main():
             'https://awesome-blood.pages.dev/data/compat.json',
             headers={'User-Agent': 'awesome-blood-versions/1.0'})
         compat = json.loads(urllib.request.urlopen(req, timeout=60).read())
+        if compat.get('schema_version') != 1:
+            raise ValueError(f"compat schema_version {compat.get('schema_version')} != 1; not ingesting")
         tested = {k.lower(): v for k, v in compat.get('results', {}).items()}
+        indexed = {e['repo'].lower().removeprefix('https://github.com/') for e in entries}
+        missing = sorted(set(tested) - indexed)
+        if missing:
+            print(f'compat entries not in index ({len(missing)}, not auto-added):', missing)
     except Exception as e:
         print('compat.json fetch failed:', e)
     n_tested = 0
@@ -118,6 +125,9 @@ def main():
             e['tested_blood_version'] = hit['blood_version']
             e['compat_status'] = hit.get('status', 'unknown')
             n_tested += 1
+        elif tested:
+            e.pop('tested_blood_version', None)
+            e.pop('compat_status', None)
     print(f'compat-tested entries: {n_tested}')
     counts = collections.Counter(
         v for e in entries for v in e['blood_versions'])

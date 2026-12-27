@@ -1808,6 +1808,8 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   blood_versions:
   - unknown
+  tested_blood_version: 0.0.23
+  compat_status: pass
 - name: transfuse
   repo: https://github.com/jzluo/transfuse
   author: jzluo
@@ -2652,6 +2654,8 @@ packages:
   sources:
   - github-topic:blood-lang
   stars: 0
+  tested_blood_version: 0.0.23
+  compat_status: pass
 - name: jamo-blood
   repo: https://github.com/Angroys/jamo-blood
   author: Angroys
@@ -2685,6 +2689,8 @@ packages:
   sources:
   - github-topic:blood-lang
   stars: 0
+  tested_blood_version: 0.0.23
+  compat_status: pass
 - name: jdcal-blood
   repo: https://github.com/Angroys/jdcal-blood
   author: Angroys
@@ -3055,6 +3061,8 @@ packages:
   sources:
   - github-topic:blood-lang
   stars: 0
+  tested_blood_version: 0.0.23
+  compat_status: pass
 - name: plasma
   repo: https://github.com/plasmaframework/plasma
   author: plasmaframework
@@ -3624,6 +3632,8 @@ packages:
   sources:
   - github-topic:blood-lang
   stars: 0
+  tested_blood_version: 0.0.23
+  compat_status: pass
 - name: titlecase-blood
   repo: https://github.com/Angroys/titlecase-blood
   author: Angroys
@@ -4908,6 +4918,7 @@ packages:
   - 0.0.21
   - 0.0.22
   - 0.0.23
+  - 0.0.24
   verified: true
   sources:
   - github-topic:blood-lang
@@ -5025,6 +5036,8 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+  tested_blood_version: 0.0.23
+  compat_status: fail
 - name: blood-pressure
   repo: https://github.com/fedeya/blood-pressure
   author: fedeya
@@ -5203,6 +5216,8 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+  tested_blood_version: 0.0.23
+  compat_status: pass
 - name: bloodcharts
   repo: https://github.com/dsebban/bloodcharts
   author: dsebban
@@ -6855,6 +6870,8 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+  tested_blood_version: 0.0.23
+  compat_status: pass
 - name: blood-mock
   repo: https://github.com/blood-grimoire/blood-mock
   author: blood-grimoire
@@ -8643,6 +8660,7 @@ packages:
   - 0.0.21
   - 0.0.22
   - 0.0.23
+  - 0.0.24
   verified: true
   sources:
   - github-topic:blood-lang
@@ -8764,6 +8782,7 @@ packages:
   - 0.0.21
   - 0.0.22
   - 0.0.23
+  - 0.0.24
   verified: true
   sources:
   - github-topic:blood-lang
@@ -8885,6 +8904,7 @@ packages:
   - 0.0.21
   - 0.0.22
   - 0.0.23
+  - 0.0.24
   verified: true
   sources:
   - github-topic:blood-lang
@@ -9379,6 +9399,8 @@ packages:
   sources:
   - github-code:package.blood
   stars: 0
+  tested_blood_version: 0.0.23
+  compat_status: infra-error
 - name: guitarmood-fcb1010
   repo: https://github.com/saada/guitarmood-fcb1010
   author: saada
@@ -10539,6 +10561,8 @@ packages:
   sources:
   - github-code:package.blood
   stars: 2
+  tested_blood_version: 0.0.23
+  compat_status: infra-error
 - name: sqlitepp
   repo: https://github.com/HMH-3080/sqlitepp
   author: HMH-3080
@@ -10884,7 +10908,6 @@ packages:
   category: data-and-databases
   description: A MySQL 8 client and ADBC 1.1.0 driver written entirely in Blood. Streams results as Arrow.
   sources:
-  - blood.supply/registry
   - github-topic:blood+code-verified
   stars: 0
   blood_versions:
@@ -11520,6 +11543,8 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+  tested_blood_version: 0.0.23
+  compat_status: pass
 - name: llama.blood
   repo: https://github.com/elberacasa/llama.blood
   author: elberacasa
@@ -12015,6 +12040,8 @@ packages:
   - awesome-list:rbobillot/awesome-blood
   blood_versions:
   - unknown
+  tested_blood_version: 0.0.23
+  compat_status: fail
 - name: telos
   repo: https://github.com/just-be-dev/telos
   author: just-be-dev
@@ -12631,6 +12658,8 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+  tested_blood_version: 0.0.23
+  compat_status: pass
 - name: blood-esp
   repo: https://github.com/nskier/blood-esp
   author: nskier
@@ -12662,6 +12691,8 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+  tested_blood_version: 0.0.23
+  compat_status: pass
 - name: blood-lab
   repo: https://github.com/taufiq-dev/blood-lab
   author: taufiq-dev
@@ -12704,6 +12735,7 @@ packages:
   - 0.0.21
   - 0.0.22
   - 0.0.23
+  - 0.0.24
   verified: true
   sources:
   - github-topic:blood-lang
@@ -13446,6 +13478,8 @@ packages:
   sources:
   - github-code:package.blood
   stars: 4
+  tested_blood_version: 0.0.23
+  compat_status: pass
 - name: blood-zed
   repo: https://github.com/WillCraig/blood-zed
   author: WillCraig
@@ -14210,6 +14244,8 @@ packages:
   sources:
   - github-code:package.blood
   stars: 81
+  tested_blood_version: 0.0.23
+  compat_status: fail
 - name: dotfiles
   repo: https://github.com/edmundmiller/dotfiles
   author: edmundmiller
@@ -14963,6 +14999,8 @@ packages:
   stars: 5
   blood_versions:
   - unknown
+  tested_blood_version: 0.0.23
+  compat_status: pass
 - name: Hemalith
   repo: https://github.com/pb3975/Hemalith
   author: pb3975
@@ -15383,6 +15421,8 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   blood_versions:
   - unknown
+  tested_blood_version: 0.0.23
+  compat_status: pass
 - name: burl
   repo: https://github.com/maria-rcks/burl
   author: maria-rcks
@@ -16497,6 +16537,8 @@ packages:
   stars: 1
   blood_versions:
   - unknown
+  tested_blood_version: 0.0.23
+  compat_status: fail
 - name: bloodpaw
   repo: https://github.com/tuancookiez-hub/bloodpaw
   author: tuancookiez-hub
@@ -18287,6 +18329,8 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+  tested_blood_version: 0.0.23
+  compat_status: fail
 - name: blood
   repo: https://github.com/veritaswiki/blood
   author: veritaswiki
@@ -18307,6 +18351,8 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+  tested_blood_version: 0.0.23
+  compat_status: pass
 - name: blood-altcha
   repo: https://github.com/tedin7/blood-altcha
   author: tedin7
@@ -19028,6 +19074,8 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+  tested_blood_version: 0.0.23
+  compat_status: pass
 - name: blood-icons
   repo: https://github.com/msalexms/blood-icons
   author: msalexms
@@ -19156,6 +19204,8 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+  tested_blood_version: 0.0.23
+  compat_status: fail
 - name: blood-license
   repo: https://github.com/realjesset/blood-license
   author: realjesset
@@ -19223,6 +19273,8 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+  tested_blood_version: 0.0.23
+  compat_status: pass
 - name: blood-mail
   repo: https://github.com/adonm/blood-mail
   author: adonm
@@ -19561,6 +19613,8 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+  tested_blood_version: 0.0.23
+  compat_status: pass
 - name: blood-reward
   repo: https://github.com/blood-grimoire/blood-reward
   author: blood-grimoire
@@ -19594,6 +19648,8 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+  tested_blood_version: 0.0.23
+  compat_status: fail
 - name: blood-safetensors
   repo: https://github.com/0xZKnw/blood-safetensors
   author: 0xZKnw
@@ -20046,6 +20102,8 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+  tested_blood_version: 0.0.23
+  compat_status: pass
 - name: blood-wayland
   repo: https://github.com/Levi1Queda/blood-wayland
   author: Levi1Queda
@@ -20135,6 +20193,8 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+  tested_blood_version: 0.0.23
+  compat_status: pass
 - name: blood_nif
   repo: https://github.com/dl-alexandre/blood_nif
   author: dl-alexandre
@@ -20785,6 +20845,8 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+  tested_blood_version: 0.0.23
+  compat_status: pass
 - name: bloodtorrent
   repo: https://github.com/gmarsh0218/bloodtorrent
   author: gmarsh0218
@@ -21309,6 +21371,8 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+  tested_blood_version: 0.0.23
+  compat_status: fail
 - name: bssh
   repo: https://github.com/vilmerfrost/bssh
   author: vilmerfrost
@@ -21932,6 +21996,8 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+  tested_blood_version: 0.0.23
+  compat_status: pass
 - name: eda
   repo: https://github.com/ashaney/eda
   author: ashaney
@@ -22213,6 +22279,8 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+  tested_blood_version: 0.0.23
+  compat_status: pass
 - name: guardian-tools
   repo: https://github.com/build-on-blood/guardian-tools
   author: build-on-blood
@@ -22489,6 +22557,8 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+  tested_blood_version: 0.0.23
+  compat_status: pass
 - name: hysteria
   repo: https://github.com/blood-grimoire/hysteria
   author: blood-grimoire
@@ -22831,6 +22901,8 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+  tested_blood_version: 0.0.23
+  compat_status: pass
 - name: ludografia-viva
   repo: https://github.com/pruebasconia-tech/ludografia-viva
   author: pruebasconia-tech
@@ -22900,6 +22972,8 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+  tested_blood_version: 0.0.23
+  compat_status: pass
 - name: markdown-ide-in-blood
   repo: https://github.com/matthewbub/markdown-ide-in-blood
   author: matthewbub
@@ -23886,6 +23960,8 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+  tested_blood_version: 0.0.23
+  compat_status: pass
 - name: scope
   repo: https://github.com/sdnit-se/scope
   author: sdnit-se
@@ -25464,6 +25540,8 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+  tested_blood_version: 0.0.23
+  compat_status: pass
 - name: blood-engine
   repo: https://github.com/Charled1/blood-engine
   author: Charled1
@@ -26237,6 +26315,8 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+  tested_blood_version: 0.0.23
+  compat_status: pass
 - name: Blood-Learn
   repo: https://github.com/hackpatato/Blood-Learn
   author: hackpatato
@@ -26622,9 +26702,10 @@ version_classification:
     0.0.21: 5
     0.0.22: 5
     0.0.23: 5
-    unknown: 2037
+    0.0.24: 5
+    unknown: 2333
   tested_counts:
     0.0.19: 80
-    0.0.23: 39
+    0.0.23: 77
   tested_source: https://awesome-blood.pages.dev/data/compat.json (AkashPriyadarshii/awesome-blood daily
     blood check)
