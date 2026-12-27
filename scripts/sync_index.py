@@ -7,7 +7,9 @@ category by stars, so counts never go stale between new-entry syncs.
 Speed is the point: run daily (see .github/workflows/sync.yml, plus the
 maintainer's 08:00/18:00 Asia/Shanghai syncs) so new Blood projects are
 indexed within a day of appearing anywhere.
-Usage: GITHUB_TOKEN=... python3 scripts/sync_index.py [--dry-run] [--no-stars]
+Usage: GITHUB_TOKEN=... python3 scripts/sync_index.py [--dry-run] [--no-stars] [--render]
+--render re-renders index.yaml + both READMEs even when nothing changed
+(e.g. after filling in description_zh translations or verified flags).
 Without GITHUB_TOKEN the local `gh` CLI login is used when available."""
 import json, os, re, sys, subprocess, urllib.request, urllib.parse, collections, datetime, concurrent.futures
 from pathlib import Path
@@ -64,6 +66,13 @@ def classify(name,desc,official=False):
     return 'applications'
 
 DENY=ROOT/'scripts'/'checked_non_blood.yaml'
+REMOVED=ROOT/'scripts'/'removed_entries.yaml'
+def removed_repos():
+    """Repos verified as not Blood / gone and removed from the index.
+    Community lists still carry them, so fetch_new must not re-add them.
+    Each entry in removed_entries.yaml records repo + reason + date."""
+    if not REMOVED.exists(): return set()
+    return {str(e['repo']).lower() for e in (yaml.safe_load(REMOVED.read_text()) or [])}
 def has_blood_code(full):
     """True if repo tree contains .blood files (topic:blood alone is ambiguous)."""
     try:
@@ -73,8 +82,9 @@ def has_blood_code(full):
     except Exception:
         return False
 def fetch_new(existing,existing_repos):
-    found={}
+    found={}; removed=removed_repos()
     def add(name,repo,author,desc,source,verified,official=False,stars=None,install=None,shared=False):
+        if repo.lower() in removed and not official: return
         key=(name.lower(),repo.lower())
         if key in existing or key in found: return
         # Registry sub-packages legitimately share one repo (e.g. the five
@@ -86,6 +96,10 @@ def fetch_new(existing,existing_repos):
         if name=='.github' or re.match(r'https://github\.com/(topics|orgs|features|sponsors)/',repo): return
         e={'name':name,'repo':repo,'author':author,'category':classify(name,desc,official),
            'description':clean_desc(desc),
+           # Chinese translation of description; empty until translated.
+           # render() falls back to the English text and main() reports
+           # every untranslated entry so it never silently stays English.
+           'description_zh':'',
            'blood_versions':['unknown'],
            'sources':[source]}
         if stars: e['stars']=stars
@@ -269,28 +283,42 @@ def render(entries,lang):
         for e in entries:
             if e['category']!=slug: continue
             star=f" ★{e['stars']}" if e.get('stars') else ''
-            mark=" *(maintainer's package)*" if e.get('maintainer') else ''
-            unv=' *(unverified)*' if e.get('verified') is False else ''
+            if lang=='zh':
+                mark=' *(维护者的包)*' if e.get('maintainer') else ''
+                unv=' *(未经证实)*' if e.get('verified') is False else ''
+            else:
+                mark=" *(maintainer's package)*" if e.get('maintainer') else ''
+                unv=' *(unverified)*' if e.get('verified') is False else ''
             declared=[v for v in e.get('blood_versions') or [] if v!='unknown']
             bv=f" — Blood {' / '.join(declared)}" if declared else ''
             if e.get('tested_blood_version'):
-                bv+=f" — tested Blood {e['tested_blood_version']} ({e.get('compat_status','unknown')})"
-            desc=f" — {e['description']}" if e.get('description') else ''
+                tested='已测 Blood' if lang=='zh' else 'tested Blood'
+                bv+=f" — {tested} {e['tested_blood_version']} ({e.get('compat_status','unknown')})"
+            text=(e.get('description_zh') or e.get('description')) if lang=='zh' else e.get('description')
+            desc=f" — {text}" if text else ''
             out.append(f"- [{e['name']}]({e['repo']}){star} by @{e['author']}{desc}{mark}{unv}{bv}")
     return '\n'.join(out)
 def main():
     dry='--dry-run' in sys.argv
     index=yaml.safe_load((ROOT/'index.yaml').read_text(encoding='utf-8'))
     existing={(e['name'].lower(),e['repo'].lower()) for e in index['packages']}
-    new=fetch_new(existing,{e['repo'].lower() for e in index['packages']})
-    print(f"{len(new)} new entries")
-    for e in new[:20]: print(' +',e['repo'])
+    if '--render-only' in sys.argv:
+        new=[]; print('render-only: skipping fetch and star refresh')
+    else:
+        new=fetch_new(existing,{e['repo'].lower() for e in index['packages']})
+        print(f"{len(new)} new entries")
+        for e in new[:20]: print(' +',e['repo'])
     entries=index['packages']+new
     stats={'entries_changed':0}
-    if '--no-stars' not in sys.argv: stats=refresh_stars(entries)
+    if '--no-stars' not in sys.argv and '--render-only' not in sys.argv: stats=refresh_stars(entries)
     entries=dedupe_moved(entries)
     if dry: return
-    if not new and not stats['entries_changed']:
+    untranslated=[e for e in entries if e.get('description') and not e.get('description_zh')]
+    if untranslated:
+        print(f"WARNING: {len(untranslated)} entries have no Chinese description yet "
+              f"(description_zh empty; zh README falls back to English):")
+        for e in untranslated[:20]: print('  untranslated:',e['repo'])
+    if not new and not stats['entries_changed'] and '--render' not in sys.argv and '--render-only' not in sys.argv:
         print('no new entries and no star changes; index unchanged'); return
     for e in entries: e['description']=clean_desc(e.get('description'))
     order={c[0]:i for i,c in enumerate(CATS)}

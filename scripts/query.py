@@ -18,7 +18,7 @@ def main():
         if a.author and e['author'].lower()!=a.author.lower(): continue
         if a.blood_version and a.blood_version not in (e.get('blood_versions') or []) \
            and a.blood_version!=e.get('tested_blood_version'): continue
-        if kw and kw not in (e['name']+' '+e.get('description','')+' '+e['author']).lower(): continue
+        if kw and kw not in (e['name']+' '+e.get('description','')+' '+e.get('description_zh','')+' '+e['author']).lower(): continue
         hits.append(e)
     for e in hits[:a.limit]:
         print(f"{e['name']}  [{e['category']}]  @{e['author']}  {e['repo']}")

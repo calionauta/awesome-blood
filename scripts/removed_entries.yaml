@@ -1,0 +1,44 @@
+# Entries removed after individual verification; sync_index.py must not
+# re-add them from community lists. Delete a line to allow re-indexing.
+- repo: https://github.com/nawszym/blood-serial
+  reason: repo unreachable (GitHub 404) and never verified; removed 2026-12-27
+- repo: https://github.com/tachote/bloodshot
+  reason: repo unreachable (GitHub 404) and never verified; removed 2026-12-27
+- repo: https://github.com/Peter5235252/crimson
+  reason: rewritten from Blood to Zig to Rust; no .blood code remains (checked 2026-12-27)
+- repo: https://github.com/dhaneshdutta/sacrifice
+  reason: repo unreachable (GitHub 404) and never verified; removed 2026-12-27
+- repo: https://github.com/anomalyco/thorn-packages
+  reason: Thorn package registry, not Blood; no .blood code (checked 2026-12-27)
+- repo: https://github.com/RoiSoleil/eripgrep
+  reason: Eclipse ripgrep plugin (Java), not Blood; no .blood code (checked 2026-12-27)
+- repo: https://github.com/uhvesta/CheapHand
+  reason: Rust coding agent, no Blood relation found; no .blood code (checked 2026-12-27)
+- repo: https://github.com/subplanehq/normadb
+  reason: Rust database, no Blood relation found; no .blood code (checked 2026-12-27)
+- repo: https://github.com/Fushi500/dualspeakers
+  reason: repo unreachable (GitHub 404) and never verified; removed 2026-12-27
+- repo: https://github.com/karthikeyan-amk/asteroids
+  reason: Three.js browser game, not Blood; no .blood code (checked 2026-12-27)
+- repo: https://github.com/luxus/bargain_poe2
+  reason: repo unreachable (GitHub 404) and never verified; removed 2026-12-27
+- repo: https://github.com/BenPfeffer-bot/blood-everything
+  reason: repo unreachable (GitHub 404) and never verified; removed 2026-12-27
+- repo: https://github.com/kazisean/blood_stuff
+  reason: repo unreachable (GitHub 404) and never verified; removed 2026-12-27
+- repo: https://github.com/matthewbub/markdown-ide-in-blood
+  reason: repo unreachable (GitHub 404) and never verified; removed 2026-12-27
+- repo: https://github.com/MarioGK/Ichor
+  reason: TypeScript agent app, no Blood relation found; no .blood code (checked 2026-12-27)
+- repo: https://github.com/simonteague6/openrgb-ambient
+  reason: repo unreachable (GitHub 404) and never verified; removed 2026-12-27
+- repo: https://github.com/binoverfl0w/senn-waybar
+  reason: repo unreachable (GitHub 404) and never verified; removed 2026-12-27
+- repo: https://github.com/argenestel/bloodengine
+  reason: repo unreachable (GitHub 404) and never verified; removed 2026-12-27
+- repo: https://github.com/kletse/kicker-game
+  reason: repo unreachable (GitHub 404) and never verified; removed 2026-12-27
+- repo: https://github.com/iway1/slop-party
+  reason: repo unreachable (GitHub 404) and never verified; removed 2026-12-27
+- repo: https://github.com/ngmisl/awesome-rattle
+  reason: Rattle (a different language) list, not Blood (checked 2026-12-27)

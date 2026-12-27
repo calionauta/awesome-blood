@@ -42,11 +42,36 @@ def main() -> int:
             errors.append(f"{name}: tested_blood_version malformed {tv!r}")
         desc = pkg.get("description") or ""
         if "\n" in desc or "\\n" in desc: errors.append(f"{name}: description contains newline bleed")
+        desc_zh = pkg.get("description_zh") or ""
+        if "\n" in desc_zh or "\\n" in desc_zh: errors.append(f"{name}: description_zh contains newline bleed")
+        # A filled translation must actually land in the Chinese README;
+        # an empty one is reported below (new entries await translation),
+        # never silently treated as translated.
+        if desc_zh and desc_zh not in readme_zh:
+            errors.append(f"{name}: description_zh missing from README.zh-CN.md")
+        if "verified" in pkg and not isinstance(pkg["verified"], bool):
+            errors.append(f"{name}: verified must be a bool, got {pkg['verified']!r}")
     for label, text in (("README.md", readme), ("README.zh-CN.md", readme_zh)):
         for line in text.splitlines():
             if line.startswith("-  -"): errors.append(f"{label}: nameless entry row: {line[:80]}")
     if index.get("total_entries") != len(seen):
         errors.append("total_entries does not match packages count")
+    # English and Chinese READMEs render the same entries: the category
+    # sections must carry identical entry-row counts.
+    def entry_rows(text, start, end):
+        try: section = text[text.index(start):text.index(end)]
+        except ValueError: return -1
+        return sum(1 for line in section.splitlines() if line.startswith("- ["))
+    rows_en = entry_rows(readme, "## Official packages", "## Early launch incentive")
+    rows_zh = entry_rows(readme_zh, "## 官方包", "## 前期启动激励")
+    if rows_en != len(seen) or rows_zh != len(seen):
+        errors.append(f"README entry rows en={rows_en} zh={rows_zh} != packages {len(seen)}")
+    untranslated = sum(1 for p in index.get("packages", [])
+                       if p.get("description") and not p.get("description_zh"))
+    unverified = sum(1 for p in index.get("packages", []) if p.get("verified") is False)
+    described = sum(1 for p in index.get("packages", []) if p.get("description"))
+    print(f"description_zh coverage: {described-untranslated}/{described} translated, "
+          f"{untranslated} awaiting translation; unverified entries: {unverified}")
     if errors:
         print("index validation FAILED:"); [print(f"  - {e}") for e in errors[:30]]; return 1
     print(f"index validation OK: {len(seen)} packages, {len(categories)} categories")
