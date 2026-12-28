@@ -92,7 +92,7 @@ Pick by what the project does, not by what it is written in:
 - **Declare your Blood version** in your own `package.blood` — the
   classification refresh will pick it up automatically.
 - **Featured spot** — want your project at the top of the index? Contact
-  lnbo at [2725854295@qq.com](mailto:2725854295@qq.com).
+  lnbo at [lnbo@muse.ai](mailto:lnbo@muse.ai).
 
 Early launch incentive: **3 merged PRs = 0.5 USD** across this index and
 the maintainer's five packages (blood-kit, blood-graphics, blood-net,
@@ -108,4 +108,4 @@ one-year mark. Only CI-passing merged PRs count; filler PRs do not.
   三处同步，字段格式见上；`verified` 只认 .blood / package.blood
   实证，版本没声明就写 `unknown`，不许猜。
 - 提交前跑 `python3 scripts/validate_index.py`，CI 同样校验。
-- 作者要求移除的照办。推荐位联系 lnbo：2725854295@qq.com。
+- 作者要求移除的照办。推荐位联系 lnbo：lnbo@muse.ai。

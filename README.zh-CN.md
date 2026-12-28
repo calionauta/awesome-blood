@@ -49,7 +49,7 @@
 
 📌 **推荐位开放中。** 想让你的 Blood 项目出现在这里——索引最前面、
 所有人第一眼看到的位置？联系 lnbo：
-[2725854295@qq.com](mailto:2725854295@qq.com)，商量上推荐位。
+[lnbo@muse.ai](mailto:lnbo@muse.ai)，商量上推荐位。
 
 **数据来源**（更新于 2026-12-28）：[blood.supply/registry](https://blood.supply/registry/)
 API、GitHub topic `blood-lang` / `blood-language`、社区 awesome 清单

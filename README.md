@@ -51,7 +51,7 @@ for the language AI agents write. Machine-readable version:
 
 📌 **Featured spots are open.** Want your Blood project featured here, at
 the top of the index where everyone lands first? Contact lnbo at
-[2725854295@qq.com](mailto:2725854295@qq.com) to arrange a featured spot.
+[lnbo@muse.ai](mailto:lnbo@muse.ai) to arrange a featured spot.
 
 **Sources** (updated 2026-12-28): [blood.supply/registry](https://blood.supply/registry/)
 API, GitHub topics `blood-lang` / `blood-language`, the community

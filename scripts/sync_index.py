@@ -16,6 +16,10 @@ from pathlib import Path
 import yaml
 ROOT=Path(__file__).resolve().parent.parent
 UA={'User-Agent':'awesome-blood-sync/1.0'}
+# Featured-spot contact shown in both READMEs. Enforced on every render so
+# a hand edit or merge cannot silently revert it to the old QQ address.
+CONTACT_EMAIL='lnbo@muse.ai'
+OLD_CONTACT_EMAILS=('2725854295@qq.com',)
 CATS=[('official-packages','Official packages','官方包'),('standard-library-extensions','Standard-library extensions','标准库扩展'),
 ('graphics-and-ui','Graphics and UI','图形与 UI'),('networking','Networking','网络'),
 ('agent-infrastructure','Agent infrastructure','Agent 基础设施'),('data-and-databases','Data and databases','数据与数据库'),
@@ -343,6 +347,7 @@ def main():
     for fname,lang,start,end in [('README.md','en','## Official packages','## Early launch incentive'),
                                   ('README.zh-CN.md','zh','## 官方包','## 前期启动激励')]:
         text=(ROOT/fname).read_text(encoding='utf-8')
+        for old in OLD_CONTACT_EMAILS: text=text.replace(old,CONTACT_EMAIL)
         text=re.sub(r'\*\*\d+ (entries|条)\*\*',f"**{len(entries)} {'entries' if lang=='en' else '条'}**",text)
         text=re.sub(r'(\(updated |（更新于 )\d{4}-\d{2}-\d{2}',rf"\g<1>{index['updated']}",text)
         # Badges + version counts are derived from the records, never hand-edited.

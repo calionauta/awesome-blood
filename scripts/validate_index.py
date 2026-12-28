@@ -15,6 +15,15 @@ def main() -> int:
     if not categories: errors.append("categories is empty")
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     readme_zh = (ROOT / "README.zh-CN.md").read_text(encoding="utf-8")
+    contributing = (ROOT / "CONTRIBUTING.md").read_text(encoding="utf-8")
+    # Featured-spot contact must stay lnbo@muse.ai (maintainer decision
+    # 2026-12-28); fail CI if the old QQ address creeps back anywhere.
+    for label, text in (("README.md", readme), ("README.zh-CN.md", readme_zh),
+                        ("CONTRIBUTING.md", contributing)):
+        if "2725854295@qq.com" in text:
+            errors.append(f"{label}: old contact email 2725854295@qq.com must be lnbo@muse.ai")
+        if "lnbo@muse.ai" not in text:
+            errors.append(f"{label}: contact email lnbo@muse.ai missing")
     seen = set()
     for pkg in index.get("packages", []):
         name = pkg.get("name", "?")
