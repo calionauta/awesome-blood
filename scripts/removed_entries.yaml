@@ -42,3 +42,23 @@
   reason: repo unreachable (GitHub 404) and never verified; removed 2026-12-27
 - repo: https://github.com/ngmisl/awesome-rattle
   reason: Rattle (a different language) list, not Blood (checked 2026-12-27)
+- repo: https://github.com/ashik-maybe/analog-clock
+  reason: no .blood code in repo tree; not a Blood project (checked 2026-12-28)
+- repo: https://github.com/englishcompiler/dr-octo
+  reason: repo unreachable (GitHub 404) and never verified; removed 2026-12-28
+- repo: https://github.com/lassejlv/bloodvault
+  reason: repo unreachable (GitHub 404) and never verified; removed 2026-12-28
+- repo: https://github.com/lassejlv/bsearch
+  reason: repo unreachable (GitHub 404) and never verified; removed 2026-12-28
+- repo: https://github.com/nejcm/repo-forest
+  reason: repo unreachable (GitHub 404) and never verified; removed 2026-12-28
+- repo: https://github.com/pjtf93/tesla-blood
+  reason: repo unreachable (GitHub 404) and never verified; removed 2026-12-28
+- repo: https://github.com/shivajreddy/apex
+  reason: no .blood code in repo tree; not a Blood project (checked 2026-12-28)
+- repo: https://github.com/sxnzs/psammead
+  reason: repo unreachable (GitHub 404) and never verified; removed 2026-12-28
+- repo: https://github.com/thelapyae/mterm
+  reason: no .blood code in repo tree; not a Blood project (checked 2026-12-28)
+- repo: https://github.com/vestergaardtechnology/bloodcast
+  reason: no .blood code in repo tree; not a Blood project (checked 2026-12-28)
