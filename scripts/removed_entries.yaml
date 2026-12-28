@@ -62,3 +62,5 @@
   reason: no .blood code in repo tree; not a Blood project (checked 2026-12-28)
 - repo: https://github.com/vestergaardtechnology/bloodcast
   reason: no .blood code in repo tree; not a Blood project (checked 2026-12-28)
+- repo: https://github.com/vestergaardtechnology/bloodcast
+  reason: Rust macOS spotlight app, name only; no .blood code (checked 2026-12-28)
