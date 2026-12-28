@@ -120,7 +120,12 @@ def fetch_new(existing,existing_repos):
     except Exception as e: print('registry fetch failed:',e)
     for topic in ['blood-lang','blood-language','bloodlang','blood-package']:
         for page in range(1,11):
-            try: d=json.loads(get(f'https://api.github.com/search/repositories?q=topic:{topic}&per_page=100&page={page}',True))
+            # sort=updated, not best-match: topic:blood-lang passed the
+            # search API's 1000-result cap (1145 on 2026-12-28), and
+            # best-match paging silently drops the newest 0-star repos.
+            # Recently-updated first is what a daily sync must not miss;
+            # older repos beyond the cap are already in the index.
+            try: d=json.loads(get(f'https://api.github.com/search/repositories?q=topic:{topic}&per_page=100&page={page}&sort=updated&order=desc',True))
             except Exception as e: print('topic fetch failed:',topic,e); break
             for it in d.get('items',[]):
                 add(it['name'],it['html_url'],it['owner']['login'],it.get('description'),
@@ -213,10 +218,18 @@ def refresh_stars(entries):
     if not github_token():
         print('star refresh skipped: no GITHUB_TOKEN and no gh login'); return stats
     found={}
+    import time
     for i in range(0,len(repos),100):
         batch=repos[i:i+100]
-        try: found.update(_graphql_stars(batch))
-        except Exception as e: print(f'star batch {i//100} failed: {e}')
+        # Rapid-fire GraphQL batches hit secondary rate limits (403 on
+        # batches 33-35, 2026-12-28): pace them and retry with backoff
+        # instead of silently leaving 300 repos' stars stale.
+        for attempt,delay in enumerate([0,5,20,60]):
+            if delay: time.sleep(delay)
+            try: found.update(_graphql_stars(batch)); break
+            except Exception as e:
+                print(f'star batch {i//100} attempt {attempt+1} failed: {e}')
+        time.sleep(0.5)
     # GraphQL misses renames; REST follows the redirect to the new name.
     missing=[r for r in repos if r[0] not in found]
     def rest_star(r):
@@ -234,7 +247,10 @@ def refresh_stars(entries):
         if key not in found: continue
         stars,canonical=found[key]; es=by_repo[key]
         if canonical.lower()!=key:  # renamed/transferred: follow it
-            for e in es: e['repo']=canonical
+            new_owner=canonical.rstrip('/').rsplit('/',2)[-2]
+            for e in es:
+                e['repo']=canonical
+                if not e.get('official'): e['author']=new_owner
             stats['entries_changed']+=1
             print(f" repo moved: {key} -> {canonical}")
         if len(es)>1:
@@ -327,6 +343,17 @@ def main():
     stats={'entries_changed':0}
     if '--no-stars' not in sys.argv and '--render-only' not in sys.argv: stats=refresh_stars(entries)
     entries=dedupe_moved(entries)
+    # A repo can enter under an old name from a community list and only
+    # reveal itself as a removed non-Blood repo when refresh_stars follows
+    # the rename (lassejlv/bloodcast -> vestergaardtechnology/bloodcast,
+    # 2026-12-28). Drop anything landing on the removed list.
+    removed=removed_repos()
+    kept=[e for e in entries if e.get('official') or e['repo'].lower() not in removed]
+    if len(kept)!=len(entries):
+        for e in entries:
+            if e not in kept: print(' dropped removed repo:',e['repo'])
+        stats['entries_changed']=stats.get('entries_changed',0)+(len(entries)-len(kept))
+        entries=kept
     if dry: return
     untranslated=[e for e in entries if e.get('description') and not e.get('description_zh')]
     if untranslated:
