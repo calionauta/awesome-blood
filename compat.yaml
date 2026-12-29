@@ -6,7 +6,7 @@ sources:
 - monikalnbo/awesome-blood (scripts/probe_compat.py)
 - 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
 selection_cap: 250
-total_probed: 251
+total_probed: 479
 results:
 - repo: 0xCydral/blood-anything
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
@@ -18,6 +18,18 @@ results:
   subdir: examples/closest
   verdict: pass
   detail: 'blood check passed (exit 0) [subdir: examples/closest]'
+- repo: 0xkernveil/BloodDB
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:00Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 6f27f610b1ca9d5420d0cc759a09fe753e201a48
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
 - repo: 0xZKnw/blood-mcp
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -48,6 +60,19 @@ results:
   subdir: assembly
   verdict: fail
   detail: 'blood check reported diagnostics (exit 1) [subdir: assembly]'
+- repo: 0xZKnw/trellis
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:03:26Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 7cb3a4d0dd935a4c8cb116cdc69b52770dde7f62
+  has_package_blood: true
+  subdir: desktop/app
+  verdict: fail
+  detail: 'error: package.lock: `motion` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: 1uv0cean/blood-hangul
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -88,6 +113,69 @@ results:
   subdir: blood/relay
   verdict: fail
   detail: 'blood check reported diagnostics (exit 1) [subdir: blood/relay]'
+- repo: aahmed-se/vena
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:36Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 354a07deff2158f0ab28eaab3aba72eb3dd57a6a
+  has_package_blood: true
+  subdir: native
+  verdict: fail
+  detail: 'error: package.lock: `http` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: aarushvan/Aorta
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:10Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 9f59bfdfbe15d949c35fdb67d143568ec1445c96
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: 180 definition(s) refused'
+  tier: C-verified-stars
+- repo: abdelkareemkobo/hexengine
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:48Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 7e958a6c75cc3b36774d952fa1d4a40aa8f5e8a9
+  has_package_blood: true
+  subdir: docs
+  verdict: fail
+  detail: 'error: package.lock: `md` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: abradburne/rain
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:47Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 4a178527c04747278a3b45a81e76c3b5c0e2a86c
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `watch` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: acifani/vita
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:25Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: e2534c03e154f906fe7b15d3c4cc3239bbea7ef6
+  has_package_blood: true
+  subdir: blood/vita
+  verdict: fail
+  detail: 'error: 3 definition(s) refused'
+  tier: C-verified-stars
 - repo: acoyfellow/spore
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -98,6 +186,32 @@ results:
   subdir: examples/blood-warden-wasm
   verdict: pass
   detail: 'blood check passed (exit 0) [subdir: examples/blood-warden-wasm]'
+- repo: acsandmann/riftborders
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:16Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 988621dbf9c1b22b16030a871dc875edcd367ef1
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `toml` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: adirbenyossef/lovablood
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:03:57Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 7761000d5685954ec8bbd0d4f8c87fe23b63d91b
+  has_package_blood: true
+  subdir: vein
+  verdict: fail
+  detail: 'error: package.lock: `html` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: adityavardhansharma/bloodfiles
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -118,6 +232,18 @@ results:
   subdir: ''
   verdict: infra-error
   detail: blood pkg update failed (exit 1)
+- repo: adonm/zuko
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:06Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: da2b4171ef3cd991b134cea1068737e72ee00a9e
+  has_package_blood: true
+  subdir: pkg/web_vt
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
 - repo: AfkaraLP/transfusion
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -128,6 +254,19 @@ results:
   subdir: pkg/cli
   verdict: fail
   detail: 'blood check reported diagnostics (exit 1) [subdir: pkg/cli]'
+- repo: afomera/fullbleed
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:13Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: b0ebc2875d9dfbab9c086f4b85174be8d460ce7f
+  has_package_blood: true
+  subdir: syntax
+  verdict: fail
+  detail: 'error: package.lock: `regex` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: agilajah/vein
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -138,6 +277,44 @@ results:
   subdir: ''
   verdict: pass
   detail: blood check passed (exit 0)
+- repo: ahmed-dev25/bloodmcp
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:06:54Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: b3cca3dae95a1ca0c3cb718e06232427acd7f198
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `mcp` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: ahmed-dev25/bloodnote
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:11Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 8de4bc6ff4a38358c6885fb7faadfda3c6c12663
+  has_package_blood: true
+  subdir: vellum
+  verdict: fail
+  detail: 'error: package.lock: `sql.sqlite` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: AidenGeunGeun/Vein
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:14Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: a6f04d70388ec2e7551e43423f87e11fca3e6cf2
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
 - repo: AkashPriyadarshii/blood-croniter
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -178,6 +355,31 @@ results:
   subdir: ''
   verdict: skip
   detail: no package.blood manifest found
+- repo: alexeira/bloodcast
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:23Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 39c4792e20f227dbc301bd5518de904320ef0312
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `http` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: amragaey/blust
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:49Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 08409aec7769063b6b2d44bafd183f849a1972d1
+  has_package_blood: true
+  subdir: blust
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
 - repo: ananjaemin/bloodpack
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -188,6 +390,31 @@ results:
   subdir: ''
   verdict: pass
   detail: blood check passed (exit 0)
+- repo: andcross-studio/open-library
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:37Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 189433cb2fd3ac3419061baa109f981190645172
+  has_package_blood: true
+  subdir: blood/syriac
+  verdict: fail
+  detail: 'error: package.lock: `regex` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: AndreaGriffiths11/blood-mcp
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:35Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 77536622ac77882fbf6761757a8309004bafe58b
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
 - repo: Angroys/iso8601-blood
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -228,6 +455,194 @@ results:
   subdir: ''
   verdict: pass
   detail: blood check passed (exit 0)
+- repo: anomalyco/blood-benchmarks
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:02Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 0e90979cd3e180ba52350dc0aea21c9154237f90
+  has_package_blood: true
+  subdir: benches/brotli/blood
+  verdict: fail
+  detail: '61 |                 let w: u64 = try { brotli.decompress_into(comp[i].view_of(), mut out,
+    want)? } catch { _ => return 6u8 }'
+  tier: C-verified-stars
+- repo: anomalyco/blood-watch
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:14Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 405932fd8ca80c6b254bff035e17442fb6856058
+  has_package_blood: true
+  subdir: og
+  verdict: fail
+  detail: 'error: package.lock: `csv` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: anomalyco/blood-web
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:07Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 49f7dca595840836a4edbdd2894113de9f5e3cd0
+  has_package_blood: true
+  subdir: examples/todo
+  verdict: fail
+  detail: 'error: 2 definition(s) refused'
+  tier: C-verified-stars
+- repo: anomalyco/bloodshot
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:04Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 7e6d4b05b6dc5380feb8438d1fee99dc83240488
+  has_package_blood: true
+  subdir: tools
+  verdict: fail
+  detail: 'error: /tmp/blood-probe-15suo4yc/repo/workspace.blood: member `pkg/abi` is not a directory
+    inside the checkout'
+  tier: C-verified-stars
+- repo: anomalyco/bpack
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:22Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 1b916d47e8befbac98a46b037a7fa7971597f119
+  has_package_blood: true
+  subdir: examples/embedded
+  verdict: fail
+  detail: 'error: lib/bpack/package.blood: dependency ''http'' is not a workspace member; add it to workspace.blood
+    or specify a source (.Blood, .Git, .Path)'
+  tier: C-verified-stars
+- repo: anomalyco/casket
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:16Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 5c27b97f980427ec01ec124ba0d02a4ac550ba6f
+  has_package_blood: true
+  subdir: cli
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
+- repo: anomalyco/crypt
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:05Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 20f65cd26f069021614217d236d3131610694d8f
+  has_package_blood: true
+  subdir: client
+  verdict: fail
+  detail: 'error: /tmp/blood-probe-glvyrl81/repo/workspace.blood: member `pkg/abi` is not a directory
+    inside the checkout'
+  tier: C-verified-stars
+- repo: anomalyco/homebrew-tap
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:04:31Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: b7c65077bd76d8fa0318d3cf05501864c39967a9
+  has_package_blood: false
+  subdir: ''
+  verdict: error
+  detail: no .blood files in tree
+  tier: C-verified-stars
+- repo: anomalyco/isocast
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:01:58Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: e687a0b4ba864c053ac663172837fa234ea0d590
+  has_package_blood: true
+  subdir: blood/take-qa
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
+- repo: anomalyco/psychoscript
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:00Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: aebf7d674d4c1467d543d125d1b00e3827797ac8
+  has_package_blood: true
+  subdir: blood/psychoscript
+  verdict: fail
+  detail: 'error: psychoscript/package.blood: dependency ''regex'' is not a workspace member; add it to
+    workspace.blood or specify a source (.Blood, .Git, .Path)'
+  tier: C-verified-stars
+- repo: anomalyco/switchblade
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:02Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 08d399f0c33a4dbd70de789be7c789a3c44cc847
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
+- repo: anomalyco/thermite
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:23Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 568c2e78696ff20ace2ce691a8c0842c0184f04a
+  has_package_blood: true
+  subdir: blood/thermite
+  verdict: fail
+  detail: 'error: pkg/psychoscript/package.blood: dependency ''zip'' is not a workspace member; add it
+    to workspace.blood or specify a source (.Blood, .Git, .Path)'
+  tier: C-verified-stars
+- repo: anomalyco/thorn
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:09Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 09cbc7b63f8d21a33768423d40206fd404f372fa
+  has_package_blood: true
+  subdir: cli
+  verdict: fail
+  detail: 'error: /tmp/blood-probe-obo6unvd/repo/workspace.blood: member `psychoscript` is not a directory
+    inside the checkout'
+  tier: C-verified-stars
+- repo: anomalyco/tree-sitter-blood
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:03:37Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 53868306130cb4039580b2d12bf9d57684f93ab8
+  has_package_blood: false
+  subdir: ''
+  verdict: error
+  detail: no .blood files in tree
+  tier: C-verified-stars
+- repo: anveld-dev/bandage
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:05Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 48a51c37fce36ab75a721a974a68cf8db90cbdcb
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
 - repo: aoprisan/ccsync
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -248,6 +663,19 @@ results:
   subdir: blood
   verdict: pass
   detail: 'blood check passed (exit 0) [subdir: blood]'
+- repo: arhen/pi-blood
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:09Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: ae8802bedd2d0f555768722cfae482d1c3194452
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `fuzzy` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: arjaythedev/twelve-dollar-server-challenge
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -258,6 +686,18 @@ results:
   subdir: submissions/blood-iouring-oh-meh
   verdict: pass
   detail: 'blood check passed (exit 0) [subdir: submissions/blood-iouring-oh-meh]'
+- repo: Artemis-Development-Group/slice
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:04:38Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 2dafa30a427f69bd6277ca9ba0bbe8d1c7b7e72a
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
 - repo: artisan-build/php-blood
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -268,6 +708,31 @@ results:
   subdir: ''
   verdict: fail
   detail: blood check reported diagnostics (exit 1)
+- repo: arxhr007/blood-bank
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:03:54Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 8cc722f5704670d5676848aa987135c32ae45ba5
+  has_package_blood: true
+  subdir: kit
+  verdict: fail
+  detail: 'error: package.lock: `walk` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: astahmer/NOTREcode
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:03:29Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: fbcbdbe75e2c6a921f0938d95d7ddb0b629e010f
+  has_package_blood: true
+  subdir: poc/native-cores/blood
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
 - repo: atbender/blood-kernels
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -278,6 +743,44 @@ results:
   subdir: ''
   verdict: fail
   detail: blood check reported diagnostics (exit 1)
+- repo: atresnjo/vein
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:05:58Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 3fee6eb22f62ae3824d7347c3058fb757c69441c
+  has_package_blood: true
+  subdir: objc
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
+- repo: awesamarth/bloodify
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:01:59Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 033a3712e2231d8a26f0102d34bb88c4e8eba99a
+  has_package_blood: true
+  subdir: vorbis
+  verdict: fail
+  detail: 'error: package.lock: `image` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: AZGDO/flex
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:05Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 87d35451bd8ed98481d605ffb1236203873b62a3
+  has_package_blood: true
+  subdir: emu
+  verdict: fail
+  detail: 'error: package.lock: `bsqlite` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: AZGDO/PROJECTNORTH
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -288,6 +791,18 @@ results:
   subdir: blood/north_mm
   verdict: pass
   detail: 'blood check passed (exit 0) [subdir: blood/north_mm]'
+- repo: BackplaneWorks/kicad-blood
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:20Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: cddb648fec478bd137f0f3a4453f9aafdf4b298b
+  has_package_blood: true
+  subdir: pkg/router_probe
+  verdict: fail
+  detail: 'error: 125 definition(s) refused'
+  tier: C-verified-stars
 - repo: baney75/power-in-the-blood
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -298,6 +813,19 @@ results:
   subdir: ''
   verdict: pass
   detail: blood check passed (exit 0)
+- repo: baronunread/blood-oath
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:48Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 37e50318fecc6fbd5a453995869869499b25ecc0
+  has_package_blood: true
+  subdir: oath.github
+  verdict: fail
+  detail: 'error: package.lock: `http` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: bbarker/concur-blood
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -318,6 +846,31 @@ results:
   subdir: ''
   verdict: fail
   detail: blood check reported diagnostics (exit 1)
+- repo: BenGFly/retina
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:21Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 7c46f7f9592b0ea3572c173b74ec0787e1a9bcb6
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `image` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: benjilx/cli-kit
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:06Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: e88e6ab1e77783e327d74a6ea88f7e9466378966
+  has_package_blood: true
+  subdir: bpm
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
 - repo: bentonow/bento-blood
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -328,6 +881,57 @@ results:
   subdir: ''
   verdict: pass
   detail: blood check passed (exit 0)
+- repo: bentsignal/blood-borne
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:26Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: a0771c29901f39fe328ec49c0cfa54f8eda60d1f
+  has_package_blood: true
+  subdir: bridge
+  verdict: fail
+  detail: 'error: package.lock: `image` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: bentsignal/vial
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:06:23Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 0f1ea339a5ff51246a54911b2ee9e54270b117e0
+  has_package_blood: true
+  subdir: library
+  verdict: fail
+  detail: 'error: package.lock: `image` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: Bernardxu123/sudu
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:49Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 20d551190c97402ad9f11f35fab19f17747339bd
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
+- repo: BerriAI/litellm-blood
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:04:33Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 8e5e6e5651ee55e54e346d0bbcfc8dc0196460d1
+  has_package_blood: true
+  subdir: blood
+  verdict: fail
+  detail: 'error: package.lock: `http` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: bigwhite/experiments
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -358,6 +962,19 @@ results:
   subdir: ''
   verdict: fail
   detail: blood check reported diagnostics (exit 1)
+- repo: binoverfl0w/bludcord
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:03:41Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: ce4353d39a723e34f2471408bb7eeec85e46e829
+  has_package_blood: true
+  subdir: apps/bludcord
+  verdict: fail
+  detail: 'error: package.lock: `image` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: binoverfl0w/senn-waybar
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -378,16 +995,43 @@ results:
   subdir: ''
   verdict: fail
   detail: blood check reported diagnostics (exit 1)
+- repo: bjarneo/b2d
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:15Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 91be0bd3a6a21d5788219abb525d7be36346d861
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `image` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: BlacKSnowDot0/bloodnet
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:42Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: ef0aae434f5b5f2940d0e440bc7372344cc31377
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
 - repo: blockgameentity/Bloody
-  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
-  probe_runner: AkashPriyadarshii/awesome-blood compat probe
-  blood_version: 0.0.25
-  checked_at: '2026-12-27T16:15:38.111Z'
-  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52135530595
-  head_sha: 9abe14fa95900f6c79b6c8bfa97e0467a6756515
-  subdir: blood/fork/pkg/snappy
-  verdict: infra-error
-  detail: 'blood check timed out after 180s [subdir: blood/fork/pkg/snappy]'
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:33Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 79540235bf0fb4ef55d1c3aeee370121746cf72f
+  has_package_blood: true
+  subdir: blood/kernels
+  verdict: fail
+  detail: '365 | @c_fn("victory_blood_xma_pcm2", signal_safe: true, trusted_abi: true) @overflow(wrap)'
+  tier: C-verified-stars
 - repo: blood-grimoire/grimoire
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -428,6 +1072,57 @@ results:
   subdir: ''
   verdict: infra-error
   detail: blood pkg fetch failed (exit 1)
+- repo: bona-sh/bloodjs
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:49Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 9c425348da35d81cc6cb6ea249ef55413f31185a
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `verify` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: BrimVeyn/aimux
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:03:43Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 1d3023e079ce782e020f27ba3f085947bf70cd3a
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `brotli` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: build-on-blood/awesome-blood
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:24Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 44ec4052f832e35ea0cb0df59b83cd9d46af4df8
+  has_package_blood: false
+  subdir: ''
+  verdict: error
+  detail: no .blood files in tree
+  tier: C-verified-stars
+- repo: butttons/dora
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:01:56Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 786b94ac60ed0dfaa9f0523cc8d4c9fc6a577e43
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `git` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: cagatayldzz/bcode
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -478,6 +1173,69 @@ results:
   subdir: ''
   verdict: pass
   detail: blood check passed (exit 0)
+- repo: ChloeVPin/Bloodcast
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:22Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 2b5828994a4c34b39e71f99e4d9e06c97c071e0d
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `ui` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: clavia-labs/tardigrade
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:01:54Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: a8665f565441d982c4fa49f705d55a913ae3773e
+  has_package_blood: true
+  subdir: blood/bench
+  verdict: fail
+  detail: 'error: package.lock: `bsqlite` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: cleanunicorn/drove
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:27Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 1edcf9ac5d6be041d8fc139789b55ed2620ee5a7
+  has_package_blood: true
+  subdir: src/drove/_gguf
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
+- repo: cleverlang/clevernet
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:02Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: bda8c2930b57f1a42e8fdaf62607e6efc0c6f977
+  has_package_blood: true
+  subdir: bench/rivals/blood/bbench/w5
+  verdict: fail
+  detail: 'error: /tmp/blood-probe-_hfg0m44/repo/bench/rivals/blood/workspace.blood: member `std` is not
+    a directory inside the checkout'
+  tier: C-verified-stars
+- repo: cmdr-chara/blood-anything
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:25Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: c70a38330ad91433c527a973975352e99c4ad9f1
+  has_package_blood: true
+  subdir: examples/line-count/port
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
 - repo: codecrafters-io/build-your-own-redis
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -488,16 +1246,84 @@ results:
   subdir: compiled_starters/blood
   verdict: pass
   detail: 'blood check passed (exit 0) [subdir: compiled_starters/blood]'
-- repo: context-dot-dev/blood-browser
-  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
-  probe_runner: AkashPriyadarshii/awesome-blood compat probe
-  blood_version: 0.0.23
-  checked_at: '2026-12-26T06:50:22.125Z'
-  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51911520034
-  head_sha: 7930f96fe879378198cea02b83ea434246986418
+- repo: codejunkie99/blender-blood
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:41Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: ac165712f4863fe1f5e4511b18f83d8911708616
+  has_package_blood: true
   subdir: ''
-  verdict: infra-error
-  detail: blood pkg update failed (exit 1)
+  verdict: fail
+  detail: 'error: package.lock: `color` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: codepawl/marrow
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:04:30Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 2cad4b8d3c7b6240c026c2e7c816d225bb0e26ed
+  has_package_blood: true
+  subdir: tools/marrow_run
+  verdict: fail
+  detail: 'error: package.lock: `blas` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: consolelabs/hemorrhage
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:03:42Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: bf4bb943fc3891f225a246b2a2093d4aa08e7994
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `shader` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: consolelabs/leech
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:29Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: d8b251ba77463cf3b773aeb2e796c4841c349f34
+  has_package_blood: true
+  subdir: bench
+  verdict: fail
+  detail: 'error: package.lock: `http` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: context-dot-dev/blood-browser
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:01:58Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 8a0a7900ee43631b1f7bff8639b57a79a16c47e4
+  has_package_blood: true
+  subdir: bench/memory
+  verdict: fail
+  detail: 'error: package.lock: `brotli` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: corasan/platelet
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:18Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 4651b42f5aef2d20d1f08cb2eddeeceb46283e64
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `image` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: cortesi/blu
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -548,6 +1374,19 @@ results:
   subdir: ''
   verdict: pass
   detail: blood check passed (exit 0)
+- repo: Dafenxz0/blooddesk
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:01:59Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: bc3ab762856ac7b8a223ce92ddcc0a50f92fb3d3
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `verify` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: dallas-ng/bsoup
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -598,6 +1437,95 @@ results:
   subdir: ''
   verdict: fail
   detail: blood check reported diagnostics (exit 1)
+- repo: davidfowl/wirelab
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:01:58Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 4f50a77769bf94c619dcfddfe71a93d580899ea5
+  has_package_blood: true
+  subdir: vigil
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
+- repo: davidpdrsn/blood-launcher
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:03:46Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 7c5ad5357665f6a03bc393bf2ed83054357dee50
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `ui` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: davidsmorais/vein
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:06:24Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: ad1e09956905284e1ed247f8b4e34da77c1f770d
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `image` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: dazacode/bloodcn
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:03:37Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 61e18c43eec5372071c5197008e61724f54c890c
+  has_package_blood: true
+  subdir: web
+  verdict: fail
+  detail: 'error: package.lock: `ui` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: decocereus/blood-code
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:17Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: d968b96a6dba3c0a9adb0a36a210e1713dfb8ddd
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `md` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: Deepam02/bloodvm
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:47Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: da15244a9f85af3a433de4ce1bbb3e2601c53dc9
+  has_package_blood: true
+  subdir: bloodvm
+  verdict: fail
+  detail: 94 |     let w = std.bytes.Writer.new()
+  tier: C-verified-stars
+- repo: Den1zzDev/bliggity
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:04:32Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: ca3378bfaaad7122b4f71cd4f5bfaed64d043830
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `tui` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: Den1zzDev/gdblood
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -608,6 +1536,31 @@ results:
   subdir: ''
   verdict: pass
   detail: blood check passed (exit 0)
+- repo: devagrawal09/clots
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:28Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 1901e645927d139fca44381f6f16d0d9b7797601
+  has_package_blood: true
+  subdir: ui
+  verdict: fail
+  detail: 'error: package.blood: dependency ''ui'' is not a workspace member; add it to workspace.blood
+    or specify a source (.Blood, .Git, .Path)'
+  tier: C-verified-stars
+- repo: devswha/awesome-blood
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:20Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 898e60663bac8a7e8f4a6e38af2950605635116d
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
 - repo: devteapot/bloody
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -678,6 +1631,32 @@ results:
   subdir: ''
   verdict: pass
   detail: blood check passed (exit 0)
+- repo: dmmulroy/counterscroll
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:04:38Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: c1f2b4dd046415d326badf3794649240a7edefa2
+  has_package_blood: true
+  subdir: app
+  verdict: fail
+  detail: 'error: package.lock: `image` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: drj613/crip
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:49Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 6229600355a13311dd50e619bf30e9d9867ef7ae
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `http` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: dzmitrys-dev/kardio
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -698,6 +1677,31 @@ results:
   subdir: ''
   verdict: fail
   detail: blood check reported diagnostics (exit 1)
+- repo: edmundmiller/dotfiles
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:12Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 30abfc7b9f9949c90808bfd6659d9a3d19eddc7c
+  has_package_blood: true
+  subdir: packages/voice-memos-to-vault
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
+- repo: EkuboProtocol/indexer
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:26Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: bbb81724d174e5854321c7a489936d6222d0c597
+  has_package_blood: true
+  subdir: blood/pkg_types
+  verdict: fail
+  detail: 'error: package.lock: `http` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: elcoosp/fibrine
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -738,6 +1742,19 @@ results:
   subdir: site/scripts/annotate
   verdict: fail
   detail: 'blood check reported diagnostics (exit 1) [subdir: site/scripts/annotate]'
+- repo: Ennyw/bloodrawr
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:10Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 8ca155b1e01f326f912e3242c2f218a0ca520980
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `motion` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: entrptaher/bloodstro
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -749,15 +1766,44 @@ results:
   verdict: fail
   detail: 'blood check reported diagnostics (exit 1) [subdir: bloodstro/loaders]'
 - repo: ericjuta/omb
-  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
-  probe_runner: AkashPriyadarshii/awesome-blood compat probe
-  blood_version: 0.0.23
-  checked_at: '2026-12-26T06:54:05.332Z'
-  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51911520034
-  head_sha: 54b46ef2d847acaa8df09e6cc9f80adc95f8d528
-  subdir: packages/ca_print
-  verdict: infra-error
-  detail: 'blood check timed out after 180s [subdir: packages/ca_print]'
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:38Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 6c0510c9bb724741e7b7fb4da6b2815f79456327
+  has_package_blood: true
+  subdir: packages/predict
+  verdict: fail
+  detail: 'error: package.lock: `brotli` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: erik-kroon/bloodstream
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:10Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: b055937471aad4f305b44fa5f2195c109b77e96c
+  has_package_blood: true
+  subdir: tools
+  verdict: fail
+  detail: 'error: package.lock: `flac` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: erkamyaman/blood-native
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:01:58Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: f3a1ba456d750b737e1160071610beb270596524
+  has_package_blood: true
+  subdir: template/src
+  verdict: fail
+  detail: 'error: package.blood: dependency ''native'' at ''../.blood-native/native'' does not resolve
+    to a workspace member; declare both packages in a workspace at their common ancestor'
+  tier: C-verified-stars
 - repo: ErwinPawliczek/bts
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -778,6 +1824,32 @@ results:
   subdir: examples/blood/bashkit
   verdict: pass
   detail: 'blood check passed (exit 0) [subdir: examples/blood/bashkit]'
+- repo: ExtraBinoss/awesome-blood
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:09Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 6a1b5f1cc98303270e60b8d553d61b168797ecfc
+  has_package_blood: true
+  subdir: site
+  verdict: fail
+  detail: 'error: /tmp/blood-probe-0j07bytn/repo/site/workspace.blood: member `pkg/verify` is not a directory
+    inside the checkout'
+  tier: C-verified-stars
+- repo: fahmiirsyadk/devour
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:20Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: c2608f2d1684fee2119fe5c8a3fa90e6875b4089
+  has_package_blood: true
+  subdir: blood/awatch
+  verdict: fail
+  detail: 'error: package.lock: `bsqlite` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: fbehrens/mandelblood
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -788,6 +1860,69 @@ results:
   subdir: ''
   verdict: pass
   detail: blood check passed (exit 0)
+- repo: fcaravaca/hemocharts
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:28Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 58c9d4a475e6cd40444821367fbc9bc5a70cb166
+  has_package_blood: true
+  subdir: examples/playground
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
+- repo: ferdiunal/vein
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:10Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 5874c1a26b08cb362977ea27054600e61f1a58d1
+  has_package_blood: true
+  subdir: apps/vein
+  verdict: fail
+  detail: 'error: 159 definition(s) refused'
+  tier: C-verified-stars
+- repo: francogalfre/etch
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:22Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: f18d0d142cb5719209d2cd169184c1463d70466c
+  has_package_blood: true
+  subdir: applications/etch
+  verdict: fail
+  detail: 'error: package.lock: `bsqlite` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: G-man3207/Hemoglobin
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:17Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 5b7ed9c2a6fe703c9a77f8cf82708851972515b9
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `brotli` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: G-man3207/oh-my-blood
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:37Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 7a129ad5afca1dcc7c8b4bcb1b6a7737e100a86a
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `diff` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: GabeHirakawa/bloodcraft
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -798,6 +1933,69 @@ results:
   subdir: ''
   verdict: fail
   detail: blood check reported diagnostics (exit 1)
+- repo: galfrevn/typ0
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:24Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: e5eff575ce6329dd1deea0e53dd57d3dcc7808be
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: 1 definition(s) refused'
+  tier: C-verified-stars
+- repo: gensprite-org/systole
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:19Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 994bb5388c75d09b33a5107515fabd5417429bd7
+  has_package_blood: true
+  subdir: systole/bgpu/bgpu-hal
+  verdict: fail
+  detail: 'error: 3 definition(s) refused'
+  tier: C-verified-stars
+- repo: gl00mt1t4n/bloodspark
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:36Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: b681e6432ed01ec7ea06478dd7b38d69bce3e078
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `verify` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: goamaan/Vein
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:40Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: d424598ad19921d035525526cb5b5ac1446b64b3
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `ui` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: golemcloud/blood-golem
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:48Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 67e91f008d997c3cac7a9c83eb4a631959cc7314
+  has_package_blood: true
+  subdir: tools
+  verdict: fail
+  detail: 'error: package.lock: `http` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: gothammm/bloodline
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -808,6 +2006,19 @@ results:
   subdir: ''
   verdict: pass
   detail: blood check passed (exit 0)
+- repo: govard108/awesome-blood
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:36Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: e2e1affa064832b10435b37e90a316e0e8918fa6
+  has_package_blood: false
+  subdir: ''
+  verdict: fail
+  detail: 'error: no Blood workspace or package found in /tmp/blood-probe-0fox77ux/repo (no workspace.blood
+    or package.blood); pass --db DIR to read a stored branch'
+  tier: C-verified-stars
 - repo: grisetio/blood-nix
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -818,6 +2029,18 @@ results:
   subdir: checks/fixtures/projects/unknown-pin
   verdict: fail
   detail: 'blood check reported diagnostics (exit 1) [subdir: checks/fixtures/projects/unknown-pin]'
+- repo: guizmaii-opensource/blood-aws
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:17Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 5de30f0db9b772cdb0a57a9c6670c7bf83cfda84
+  has_package_blood: true
+  subdir: aws
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
 - repo: haalp/paint2blood
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -838,6 +2061,31 @@ results:
   subdir: ''
   verdict: fail
   detail: blood check reported diagnostics (exit 1)
+- repo: hashgraph-online/awesome-blood
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:00Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 02640199757b8909e7e4875d6411131fec50a199
+  has_package_blood: false
+  subdir: ''
+  verdict: error
+  detail: no .blood files in tree
+  tier: C-verified-stars
+- repo: hashgraph-online/blood-scanner
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:01Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: bfa8c049df8c5da0cd5e455999f8b54d19e6d007
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `regex` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: heisantosh/hex
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -848,6 +2096,32 @@ results:
   subdir: site/scripts/annotate
   verdict: fail
   detail: 'blood check reported diagnostics (exit 1) [subdir: site/scripts/annotate]'
+- repo: Heman10x-NGU/llama.blood
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:12Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: c2ef2936abc53249d532e12abf95fe712cab35d7
+  has_package_blood: true
+  subdir: src
+  verdict: fail
+  detail: 'error: package.lock: `gguf` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: henrydennis/petal
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:06Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 484632390403e557b611760d9669abe2a806241a
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `motion` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: hyein-cbio/bless
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -858,6 +2132,43 @@ results:
   subdir: ''
   verdict: pass
   detail: blood check passed (exit 0)
+- repo: IgorWarzocha/zelda-blood-recomp
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:32Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 03609bc3c9821a5772c5391dda4494f837a42ed8
+  has_package_blood: true
+  subdir: tiling
+  verdict: fail
+  detail: 'error: package.lock: `image` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: Illyism/bloodtorrent
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:03:53Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: e6f5c41db02d4621ff9bdbed7156852edcf924e9
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
+- repo: ilyasakin/bloodpdf
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:00Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: e0f222c3e651498234ad2c041229b07889354ce5
+  has_package_blood: true
+  subdir: cli
+  verdict: fail
+  detail: 'error: 4 definition(s) refused'
+  tier: C-verified-stars
 - repo: indexable-inc/blaze
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -868,6 +2179,19 @@ results:
   subdir: compiler/tools/dev/bench/ansi-job
   verdict: fail
   detail: 'blood check reported diagnostics (exit 1) [subdir: compiler/tools/dev/bench/ansi-job]'
+- repo: infinitytmbots/discord.blood
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:06:17Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: e20e85a1fa9787ee57b465dd34084a002fa72c97
+  has_package_blood: true
+  subdir: discord
+  verdict: fail
+  detail: 'error: package.lock: `bsqlite` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: infinitytmbots/humanize.blood
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -878,6 +2202,44 @@ results:
   subdir: ''
   verdict: pass
   detail: blood check passed (exit 0)
+- repo: infinitytmbots/mongo.blood
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:30Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 17e00bf911c9e21b2f1f99b4f802fb7ca4d92887
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `pool` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: infinitytmbots/packages.blood
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:24Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: a404d904b6d48c4aa783c05faae27291e070e37e
+  has_package_blood: false
+  subdir: ''
+  verdict: error
+  detail: no .blood files in tree
+  tier: C-verified-stars
+- repo: intentic/intentic
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:09Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 29c6be0c62e0e7f6dabb0497ca2c8831b470906f
+  has_package_blood: true
+  subdir: _sandbox/castd
+  verdict: fail
+  detail: 'error: package.lock: `image` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: inxilpro/napkin
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -898,6 +2260,55 @@ results:
   subdir: ''
   verdict: fail
   detail: blood check reported diagnostics (exit 1)
+- repo: isbkch/bloodtv
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:03:06Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: d70b6f7506ff9d39c3294131121739daf0398218
+  has_package_blood: true
+  subdir: app
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
+- repo: ismaelosuna7824/sanguina
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:37Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: a7a161daa40399676a50d1d944477e7c38a3c9b7
+  has_package_blood: true
+  subdir: guion
+  verdict: fail
+  detail: 'error: package.lock: `image` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: isthisben/clot
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:12Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 46e4514ad0aaf4b77a4924994fc45585d5d9ac12
+  has_package_blood: true
+  subdir: src
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
+- repo: ItIsCuthNotCup/bloodbag
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:11Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: a94b6073842d018708a1effd43782897b71ea953
+  has_package_blood: true
+  subdir: skills/bloodbag/scripts/template
+  verdict: fail
+  detail: 'error: 1 definition(s) refused'
+  tier: C-verified-stars
 - repo: itsethandev/blood-flake
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -908,6 +2319,30 @@ results:
   subdir: ''
   verdict: skip
   detail: no package.blood manifest found
+- repo: ivannovazzi/moveet
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:07Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: ed674ec19a7d66b0edd0b0eac0c86da0821dd7ee
+  has_package_blood: true
+  subdir: apps/simulator/kernel
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
+- repo: jackoregankenny/mitosis
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:06:55Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 7cfd9c3307fc578748cb217a441584b6b5c81fc7
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
 - repo: JackShort/venom
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -918,6 +2353,19 @@ results:
   subdir: pkg/http
   verdict: fail
   detail: 'blood check reported diagnostics (exit 1) [subdir: pkg/http]'
+- repo: jacobabahn/bullpen
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:04:43Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 5978bcf895766654819c5ed3b56bdd876534d8e5
+  has_package_blood: true
+  subdir: blood/board
+  verdict: fail
+  detail: 'error: package.lock: `bsqlite` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: jah2488/blood-cov
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -928,6 +2376,42 @@ results:
   subdir: ''
   verdict: pass
   detail: blood check passed (exit 0)
+- repo: jamesward/blood-githttp
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:44Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 206eeb51e7e6c7087c63ad52b8ece15bad15f19d
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
+- repo: jamesward/blood-html
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:23Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: d7ed84eaf4de5984bb67ee833cb183632ee5b2f3
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
+- repo: jamesward/blood-mcp
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:03:46Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 6b5442a2fe46d0a133b1aa634200b6d14736704c
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
 - repo: jamesward/easyracer
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -942,8 +2426,8 @@ results:
   source: monikalnbo/awesome-blood (scripts/probe_compat.py)
   probe_runner: monikalnbo/awesome-blood probe.yml
   blood_version: 0.0.26
-  checked_at: '2026-12-29T10:59:58Z'
-  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506072528
+  checked_at: '2026-12-29T11:01:58Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
   head_sha: b7b5bda03d4fda1bd4eca28c291c3304890bd07a
   has_package_blood: true
   subdir: blood
@@ -1001,6 +2485,18 @@ results:
   subdir: ''
   verdict: fail
   detail: blood check reported diagnostics (exit 1)
+- repo: jonnyzzz/ij-blood
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:04:41Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: a71bbc40874d578a9d1763c7b3616a9717057e9abc02736cbc7d46bcf1d41a37
+  has_package_blood: true
+  subdir: docs/screenshots/demo
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
 - repo: jonstuebe/bloodtorch
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -1021,6 +2517,18 @@ results:
   subdir: ''
   verdict: pass
   detail: blood check passed (exit 0)
+- repo: Joseluk/bbox3d
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:14Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: d5625b17a3e9a03cb5968ef7525e9c872b1d2e57
+  has_package_blood: true
+  subdir: pkg/bbox3d-bench
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
 - repo: Joseluk/bgpu
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -1081,6 +2589,31 @@ results:
   subdir: ''
   verdict: fail
   detail: blood check reported diagnostics (exit 1)
+- repo: just-be-dev/telos
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:44Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 8419b69846d866de08d65c6375c14b314e80d0d5
+  has_package_blood: true
+  subdir: blood
+  verdict: fail
+  detail: 'error: package.lock: `binfmt` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: kaumnen/uq
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:29Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 5b548e9854fd3c61b0185e66ea7380f4f4838833b0fad54d8b089812dba04527
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
 - repo: Kevin-Mok/bssh
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -1091,6 +2624,32 @@ results:
   subdir: ''
   verdict: fail
   detail: blood check reported diagnostics (exit 1)
+- repo: khromov/yue2-web
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:04:45Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 04112195a3ef53a6767efa6b5766bb69ad1d65d7
+  has_package_blood: true
+  subdir: blood/vkcli
+  verdict: fail
+  detail: 'error: package.lock: `gguf` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: kirianL/CraftedRecomp
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:27Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: ce42b33b63616b1b9e6d47db0750c3ea426c97c5
+  has_package_blood: true
+  subdir: blood/c-abi
+  verdict: fail
+  detail: 'error: package.lock: `bsqlite` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: kkondaurov/rebound
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -1101,6 +2660,44 @@ results:
   subdir: ''
   verdict: pass
   detail: blood check passed (exit 0)
+- repo: kllymx/firecrawl-blood
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:03Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 6ca8460a73463c545cd93fd3cde8f720582da9f7
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `html` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: klownDEV/BloodTrace-Preview
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:38Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: d9c3d9d879242064b7ca70cb69b968c3897ceb26
+  has_package_blood: false
+  subdir: ''
+  verdict: error
+  detail: no .blood files in tree
+  tier: C-verified-stars
+- repo: koaning/calmcards
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:32Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: b235250eb5b6f808a25de3e7f0185bf8f79c1e69
+  has_package_blood: true
+  subdir: clients/blood
+  verdict: fail
+  detail: 'error: package.lock: `http` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: komplexkonjugat/blood-oath
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -1111,6 +2708,18 @@ results:
   subdir: ''
   verdict: fail
   detail: blood check reported diagnostics (exit 1)
+- repo: kovalang-org/kova
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:02Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 29d8ee3ba84121ec6d68a9d1854a3bd3b820d533
+  has_package_blood: true
+  subdir: bench/nbody/blood
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
 - repo: Kyza/blood-i18n
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -1121,16 +2730,31 @@ results:
   subdir: ''
   verdict: pass
   detail: blood check passed (exit 0)
+- repo: lalvarezt/workspace-launcher
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:46Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 6156ea966300481a74c32b75e3a8c2e81415d80f
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
 - repo: lassejlv/blood-blender
-  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
-  probe_runner: AkashPriyadarshii/awesome-blood compat probe
-  blood_version: 0.0.23
-  checked_at: '2026-12-26T06:50:48.642Z'
-  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51911520034
-  head_sha: de04e5c7417ca52e3402400679fbc059c57d122d
-  subdir: pkg/mask
-  verdict: infra-error
-  detail: blood pkg fetch failed (exit 1)
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:32Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 2e83d870a934cb5394f8aeae7cdf6dfb9ce48086
+  has_package_blood: true
+  subdir: app
+  verdict: fail
+  detail: 'error: app/package.blood: dependency ''wired'' is not a workspace member; add it to workspace.blood
+    or specify a source (.Blood, .Git, .Path)'
+  tier: C-verified-stars
 - repo: lassejlv/skills
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -1165,8 +2789,8 @@ results:
   source: monikalnbo/awesome-blood (scripts/probe_compat.py)
   probe_runner: monikalnbo/awesome-blood probe.yml
   blood_version: 0.0.26
-  checked_at: '2026-12-29T10:59:58Z'
-  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506072528
+  checked_at: '2026-12-29T11:02:03Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
   head_sha: 2830bd1186846b80f28300d37ca6cf8f6e3f5599
   has_package_blood: true
   subdir: cli
@@ -1177,8 +2801,8 @@ results:
   source: monikalnbo/awesome-blood (scripts/probe_compat.py)
   probe_runner: monikalnbo/awesome-blood probe.yml
   blood_version: 0.0.26
-  checked_at: '2026-12-29T10:59:58Z'
-  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506072528
+  checked_at: '2026-12-29T11:01:56Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
   head_sha: 9a7c7a701b15a99a863e99a95d83cf5f9d12eedf
   has_package_blood: true
   subdir: cli
@@ -1189,8 +2813,8 @@ results:
   source: monikalnbo/awesome-blood (scripts/probe_compat.py)
   probe_runner: monikalnbo/awesome-blood probe.yml
   blood_version: 0.0.26
-  checked_at: '2026-12-29T10:59:58Z'
-  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506072528
+  checked_at: '2026-12-29T11:01:56Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
   head_sha: 82dca151b1dec1b994f3c9b46ed117ed01ed921e
   has_package_blood: true
   subdir: cli
@@ -1201,8 +2825,8 @@ results:
   source: monikalnbo/awesome-blood (scripts/probe_compat.py)
   probe_runner: monikalnbo/awesome-blood probe.yml
   blood_version: 0.0.26
-  checked_at: '2026-12-29T11:00:00Z'
-  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506072528
+  checked_at: '2026-12-29T11:01:59Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
   head_sha: 8d8bf965620f978dfe035f6b52bef92ff1e2931e
   has_package_blood: true
   subdir: cli
@@ -1213,8 +2837,8 @@ results:
   source: monikalnbo/awesome-blood (scripts/probe_compat.py)
   probe_runner: monikalnbo/awesome-blood probe.yml
   blood_version: 0.0.26
-  checked_at: '2026-12-29T10:59:58Z'
-  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506072528
+  checked_at: '2026-12-29T11:01:56Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
   head_sha: 5fe89be277cde46f89501d2f9964050bca5095cd
   has_package_blood: true
   subdir: cli
@@ -1225,14 +2849,26 @@ results:
   source: monikalnbo/awesome-blood (scripts/probe_compat.py)
   probe_runner: monikalnbo/awesome-blood probe.yml
   blood_version: 0.0.26
-  checked_at: '2026-12-29T10:59:57Z'
-  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506072528
+  checked_at: '2026-12-29T11:01:53Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
   head_sha: 94c101cb13e5aba438b8709fc52fdf190de83558
   has_package_blood: true
   subdir: cli
   verdict: pass
   detail: 'ok: check'
   tier: A-mandatory
+- repo: letstri/chat-title
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:33Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 2a4f5bb5f32ddcbca7c5e4020ccb90239d895f7f
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
 - repo: LevitateOS/bloodloss
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -1243,6 +2879,32 @@ results:
   subdir: ''
   verdict: pass
   detail: blood check passed (exit 0)
+- repo: louishuyng/dotfiles
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:06:19Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 5d55db90f47f1654023a21d3c1169d3c08673722
+  has_package_blood: true
+  subdir: desktop/muoi
+  verdict: fail
+  detail: 'error: package.lock: `ui` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: louishuyng/muoi
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:30Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 078cac450c0ba45eb6544cbe184c1015482733cb
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `color` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: luiscleto/bloodsweeper
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -1253,6 +2915,19 @@ results:
   subdir: ''
   verdict: pass
   detail: blood check passed (exit 0)
+- repo: luiscleto/shepherdr
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:11Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: ebd510d43b68bf5816af713cd9818f0dfbc632e4
+  has_package_blood: true
+  subdir: blood/shares
+  verdict: fail
+  detail: 'error: package.lock: `brotli` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: luisfelipeluis49/blood-pdf
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -1273,6 +2948,18 @@ results:
   subdir: packages/ByteFind
   verdict: pass
   detail: 'blood check passed (exit 0) [subdir: packages/ByteFind]'
+- repo: lusor-ai/blood-phone
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:22Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 99896144675576a8953426a243f539475bbf69e0
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
 - repo: lusor-ai/lusor
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -1283,6 +2970,18 @@ results:
   subdir: experimental/lusor-blood
   verdict: pass
   detail: 'blood check passed (exit 0) [subdir: experimental/lusor-blood]'
+- repo: lusor-ai/phone-cli
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:19Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 43ab366737558786b3b1f9b7311f4bf25c44df9e
+  has_package_blood: false
+  subdir: ''
+  verdict: error
+  detail: no .blood files in tree
+  tier: C-verified-stars
 - repo: luxus/bargain_poe2
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -1293,6 +2992,18 @@ results:
   subdir: ''
   verdict: infra-error
   detail: git clone failed (exit 128)
+- repo: Majkey25/ScanIt
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:05Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: e0ef935975dab1671e078de31494e35800a96f2b
+  has_package_blood: true
+  subdir: blood
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
 - repo: manarone/bluau-lang
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -1303,6 +3014,31 @@ results:
   subdir: ''
   verdict: fail
   detail: blood check reported diagnostics (exit 1)
+- repo: maria-rcks/b3code
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:03:38Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: f15793ad410bc3da2c4431316232a035dbfe3f54
+  has_package_blood: true
+  subdir: agentproc
+  verdict: fail
+  detail: 'error: pkg/provider_claude/package.blood: dependency cycle involving ''provider_claude'' and
+    ''mcp'''
+  tier: C-verified-stars
+- repo: maria-rcks/bernel
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:39Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: b51a60bef05d6012e231017499b36f32c5ae488e
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
 - repo: MarrowMC/marrow
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -1313,6 +3049,43 @@ results:
   subdir: ''
   verdict: pass
   detail: blood check passed (exit 0)
+- repo: matsilva/bloodlings
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:04:48Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 941bbfd3d34861e2a0afde0b9060e04f10d52a2d
+  has_package_blood: true
+  subdir: runner
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
+- repo: matthewp/artery
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:03:47Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: eae225a6342b1cd187ade9f4eeac82a8507d8fce
+  has_package_blood: true
+  subdir: artery
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
+- repo: mattmartinez/Murmur
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:23Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 442994978dc8279fd6b336df26c9140524472056
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `brotli` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: maximilianpw/rex-blood
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -1333,6 +3106,31 @@ results:
   subdir: ''
   verdict: fail
   detail: blood check reported diagnostics (exit 1)
+- repo: minpeter/batuin
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:24Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 0b49c5690326057f747c68464f1230a3f99d9a50
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `fuzzy` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: minpeter/iosmux
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:03Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 12d20b59df5bcc05af1ee874679c36a132ffe6ca
+  has_package_blood: false
+  subdir: ''
+  verdict: error
+  detail: no .blood files in tree
+  tier: C-verified-stars
 - repo: mizchi/blood_libs
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -1357,8 +3155,8 @@ results:
   source: monikalnbo/awesome-blood (scripts/probe_compat.py)
   probe_runner: monikalnbo/awesome-blood probe.yml
   blood_version: 0.0.26
-  checked_at: '2026-12-29T10:59:57Z'
-  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506072528
+  checked_at: '2026-12-29T11:01:58Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
   head_sha: 6c43e5f689565017ad950bd8936c31a1a13a0b8e
   has_package_blood: true
   subdir: ''
@@ -1369,8 +3167,8 @@ results:
   source: monikalnbo/awesome-blood (scripts/probe_compat.py)
   probe_runner: monikalnbo/awesome-blood probe.yml
   blood_version: 0.0.26
-  checked_at: '2026-12-29T10:59:56Z'
-  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506072528
+  checked_at: '2026-12-29T11:01:57Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
   head_sha: bd56c2c21f4de3ee58b7c84627de8887c0a882b1
   has_package_blood: true
   subdir: ''
@@ -1381,8 +3179,8 @@ results:
   source: monikalnbo/awesome-blood (scripts/probe_compat.py)
   probe_runner: monikalnbo/awesome-blood probe.yml
   blood_version: 0.0.26
-  checked_at: '2026-12-29T10:59:58Z'
-  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506072528
+  checked_at: '2026-12-29T11:01:56Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
   head_sha: d3066de36ebd6948d4447a68326cf2825e5a7215
   has_package_blood: true
   subdir: ''
@@ -1393,8 +3191,8 @@ results:
   source: monikalnbo/awesome-blood (scripts/probe_compat.py)
   probe_runner: monikalnbo/awesome-blood probe.yml
   blood_version: 0.0.26
-  checked_at: '2026-12-29T10:59:57Z'
-  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506072528
+  checked_at: '2026-12-29T11:01:56Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
   head_sha: 2dc0414cc5202658a6cbdc99545cf111ef200643
   has_package_blood: true
   subdir: ''
@@ -1422,6 +3220,30 @@ results:
   detail: no .blood files in tree
   source: monikalnbo/awesome-blood (scripts/probe_compat.py)
   probe_runner: monikalnbo/awesome-blood probe.yml
+- repo: morluto/smokinggun
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:07Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 55ab5e55b01abe4a47df190e4d3a924dab04802e
+  has_package_blood: true
+  subdir: engine
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
+- repo: mortezaom/bloodfetch
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:37Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 2be2d76976ed06525d4cbed9cd07324463c0a81e
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
 - repo: mvanhorn/agent-tincan
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -1452,6 +3274,18 @@ results:
   subdir: blood/system_fonts
   verdict: fail
   detail: 'blood check reported diagnostics (exit 1) [subdir: blood/system_fonts]'
+- repo: mweinbach/apple-silicon-port-factory
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:51Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 4070beb643d7ead801e4586ccc879ca93cc7c490
+  has_package_blood: true
+  subdir: blood/packages/win32-winevulkan
+  verdict: error
+  detail: blood check timed out (180s)
+  tier: C-verified-stars
 - repo: mwyywm/dual-box
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -1462,6 +3296,19 @@ results:
   subdir: ''
   verdict: pass
   detail: blood check passed (exit 0)
+- repo: mysbryce/oxy
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:04:38Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 99cca4ea03a394a5c1cd25d42b9535db0156aeac
+  has_package_blood: true
+  subdir: brand
+  verdict: fail
+  detail: 'error: package.lock: `color` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: natalie-o-perret/blood-libs
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -1472,6 +3319,32 @@ results:
   subdir: ''
   verdict: fail
   detail: blood check reported diagnostics (exit 1)
+- repo: NathanFlurry/myaku
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:03:34Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 2e8fa07052d272ab35c534f3f31ec302281c2ceb
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 876 |             if cancellable { match try blocking_cancel() { went.load(std.sync.Ordering.SeqCst)
+    } { .Ok(x) => x, .Err(_) => false } }
+  tier: C-verified-stars
+- repo: nathbns/hemopty
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:04:31Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: dd1a07aab61ea70a1d9e766e26c45b4f40af6577
+  has_package_blood: true
+  subdir: tools
+  verdict: fail
+  detail: 'error: package.lock: `color` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: nazeeh111/blood-anything
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -1512,6 +3385,31 @@ results:
   subdir: ''
   verdict: fail
   detail: blood check reported diagnostics (exit 1)
+- repo: needle-tools/bloodwork
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:32Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: b031eb0af2b497b7f92f64cb3970a706eb6c2e17
+  has_package_blood: true
+  subdir: bloodwork
+  verdict: fail
+  detail: 'error: /tmp/blood-probe-n3m6b3nl/repo/workspace.blood: member `pkg/abi` is not a directory
+    inside the checkout'
+  tier: C-verified-stars
+- repo: neiii/awesome-blood
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:48Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: a41f1a85f1b807e0d838d96dbae023d718f09223
+  has_package_blood: false
+  subdir: ''
+  verdict: error
+  detail: no .blood files in tree
+  tier: C-verified-stars
 - repo: neotales/blood
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -1532,6 +3430,31 @@ results:
   subdir: ''
   verdict: pass
   detail: blood check passed (exit 0)
+- repo: nexxeln/btorrent
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:25Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 15343619d978466ff64d57cf01083bf25bb9cf0c
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `tls` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: nexxeln/torrential
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:01:55Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: c2358c4aa56744bf83c025d340bbf51d650c6389
+  has_package_blood: true
+  subdir: pkg/daemon
+  verdict: fail
+  detail: 'error: manifest missing: /tmp/blood-probe-ckk30q9m/repo/vendor/btorrent/package.blood'
+  tier: C-verified-stars
 - repo: ngutman/diskpulse
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -1542,6 +3465,18 @@ results:
   subdir: BloodCore
   verdict: pass
   detail: 'blood check passed (exit 0) [subdir: BloodCore]'
+- repo: nichochar/koma
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:37Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 2fc276197b2bd34363d7b401c1785288fc502b4a
+  has_package_blood: true
+  subdir: bridge
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
 - repo: nicolasLuduena/envbro
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -1552,6 +3487,44 @@ results:
   subdir: ''
   verdict: pass
   detail: blood check passed (exit 0)
+- repo: nicosuave/iceblood
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:03:49Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 1a996f512f44a07be9b3bba718419595e4bf09d2
+  has_package_blood: true
+  subdir: apps/bench
+  verdict: fail
+  detail: 'error: package.lock: `brotli` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: nifrajs/nifra
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:17Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 6d519c766113424190c1fb0cddc5fcbb568227c6
+  has_package_blood: true
+  subdir: examples/web-blood-search
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
+- repo: nodetool-ai/retake
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:04Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: d7f2af26ddea80a6e163bfe81ce1f3d6267567d2
+  has_package_blood: true
+  subdir: app
+  verdict: fail
+  detail: 'error: package.lock: `ui` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: normalityco/oil
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -1572,6 +3545,19 @@ results:
   subdir: ''
   verdict: fail
   detail: blood check reported diagnostics (exit 1)
+- repo: NovusEdge/serum
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:03:42Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 83e8dc17d2528c03ccff376ae61e1f2577d83d9a
+  has_package_blood: true
+  subdir: serum
+  verdict: fail
+  detail: 'error: package.lock: `image` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: obviyus/pong
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -1602,6 +3588,18 @@ results:
   subdir: ''
   verdict: infra-error
   detail: blood pkg fetch failed (exit 1)
+- repo: olostep-api/blood-sandbox
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:04:36Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: c5e548a9d8a1360311cfdb97c26764b11fa5f4df
+  has_package_blood: true
+  subdir: pkg/cli
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
 - repo: OneNoted/blood-apogee
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -1882,6 +3880,18 @@ results:
   subdir: ''
   verdict: fail
   detail: blood check reported diagnostics (exit 1)
+- repo: orhun/batatui
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:04Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 95bb3ad728ccc5aeb2da0637367935da30db513e
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
 - repo: orkuhh/bloodrdp
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -1892,6 +3902,31 @@ results:
   subdir: ''
   verdict: infra-error
   detail: blood pkg fetch failed (exit 1)
+- repo: orls0xF/blood-theme
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:41Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 45afac8c47e57d9cd8f48fecdb0e1723286ca96b
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: external dependency ''toml'' in package ''theme'' (package.blood) needs
+    blood pkg lock'
+  tier: C-verified-stars
+- repo: osfv/basalt
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:00Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 9c9b10488444e269e0d3538262fcc3e140b180a2
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
 - repo: OxFrancesco/blotion
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -1912,6 +3947,19 @@ results:
   subdir: ''
   verdict: fail
   detail: blood check reported diagnostics (exit 1)
+- repo: pablopunk/dot
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:33Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 7f6773adba3041f67ab1e7ee3784699836bf5378
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `http` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: pauldix/blood_sql
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -1952,6 +4000,31 @@ results:
   subdir: ''
   verdict: fail
   detail: blood check reported diagnostics (exit 1)
+- repo: polyvariant/blood-nix
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:03:06Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: fde5e685f0da5d20e2b9b77bd363d78e56e36e86
+  has_package_blood: true
+  subdir: template
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
+- repo: Porabuild/PoraUI
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:06Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: c56258d237a2d337f3df7895305a256aa0cb3b9f
+  has_package_blood: true
+  subdir: bindings/blood/benchmarks
+  verdict: fail
+  detail: 'error: package.lock: `color` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: postshiba/postshiba-blood
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -1982,6 +4055,30 @@ results:
   subdir: blood-graph-audit
   verdict: pass
   detail: 'blood check passed (exit 0) [subdir: blood-graph-audit]'
+- repo: psnwd/vein
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:04:51Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 81d6f5de90c9d9bf585a878c5a9b3d1d05d267e2
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
+- repo: Psycarlo/hematite
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:04:46Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: efa1567a7a9d5c3885163e6a6d30b8365fa97bac
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
 - repo: QAInsights/blood-jmeter-poc
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -2022,6 +4119,19 @@ results:
   subdir: ''
   verdict: fail
   detail: blood check reported diagnostics (exit 1)
+- repo: rastreus/bloodkit
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:18Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 0f1a4f24f92e288ed6fc4d0a697b84269fb342f4
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `objc` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: raufimusaddiq/soundloop
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -2052,6 +4162,56 @@ results:
   subdir: ''
   verdict: pass
   detail: blood check passed (exit 0)
+- repo: rbobillot/awesome-blood
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:03:52Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 68cad086d8cec38e84c5269936b67a2b76fc614b
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
+- repo: rbstxt/fastwarp
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:38Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: d0632b1105ac1e5925a39da784c68ecd989fdc04
+  has_package_blood: true
+  subdir: engine/compiler
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
+- repo: regueiroangel/arteria
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:31Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 09e16ddcef1f6de81dbb6f7010341b313a071adb
+  has_package_blood: true
+  subdir: engine
+  verdict: fail
+  detail: 'error: package.lock: `image` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: ribelo/skybleed
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:09Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 6dc82f88c532230614f4b438fd1cdc12ae03e3c9
+  has_package_blood: true
+  subdir: vendor/psychoscript
+  verdict: fail
+  detail: 'error: package.lock: `http` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: riccardomerolla/blood-replay
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -2062,6 +4222,45 @@ results:
   subdir: ''
   verdict: pass
   detail: blood check passed (exit 0)
+- repo: ricfulop/Glimmer15-Blood
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:04:35Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 8d5bb59aeceff5f26065d068be4ea2ff792098f1
+  has_package_blood: true
+  subdir: src
+  verdict: fail
+  detail: 'error: package.lock: `gguf` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: rishabhx29/serumui
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:50Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: c2787205655a828ca6da7d80706e3f366a030053
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `motion` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: robzilla1738/blood-computer-use
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:10Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 235c3af9a2e2d3779826f78eca81b601e44259f5
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `fuzzy` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: robzilla1738/blood-transfusion
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -2082,16 +4281,70 @@ results:
   subdir: ''
   verdict: skip
   detail: no package.blood manifest found
-- repo: ryuzcorp/blade
-  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
-  probe_runner: AkashPriyadarshii/awesome-blood compat probe
-  blood_version: 0.0.23
-  checked_at: '2026-12-26T06:50:39.533Z'
-  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51911520034
-  head_sha: d8e963aec851f74e176fa20b94e871f01e23f8db
+- repo: rtzll/sap
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:01:59Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 4f730b448c385edb256961015654fa223e7c8c99
+  has_package_blood: true
   subdir: ''
-  verdict: infra-error
-  detail: blood pkg fetch failed (exit 1)
+  verdict: fail
+  detail: 'error: package.lock: `verify` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: rvcas/spatter
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:04:32Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 7e1a68dfb01dbce2779e3299ffa947d6d9a753db
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `sql` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: ryanmiville/bloodtype
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:03:42Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: b2812af61d7f0aac93eb21f969ce0ae2982c7a0d
+  has_package_blood: true
+  subdir: app
+  verdict: fail
+  detail: 'error: libs/ai/package.blood: dependency ''http'' is not a workspace member; add it to workspace.blood
+    or specify a source (.Blood, .Git, .Path)'
+  tier: C-verified-stars
+- repo: ryuzcorp/blade
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:34Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: df27752c492c5a1f69380016bb2a4e8b7d7b9bcb
+  has_package_blood: true
+  subdir: pkg/egress
+  verdict: fail
+  detail: 'error: /tmp/blood-probe-9r5cfsr2/repo/workspace.blood: member `vendor/bsqlite` is not a directory
+    inside the checkout'
+  tier: C-verified-stars
+- repo: saboorsarem/Blood-Office
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:10Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: f4300824dc1cafe27977c3e99fbecfeee6b24fe8
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
 - repo: saeedvaziry/pipedown
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -2102,6 +4355,19 @@ results:
   subdir: ''
   verdict: pass
   detail: blood check passed (exit 0)
+- repo: samar-58/venule
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:27Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: d46dacf7ef270e9d53358f02997921325306cd2c
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `ui` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: SamuelMcClanahan/LocalFlow-iOS
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -2122,6 +4388,18 @@ results:
   subdir: ''
   verdict: pass
   detail: blood check passed (exit 0)
+- repo: sauryagur/bloodtop
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:23Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 710392e296b282009648eedf80eb1c875e10b855
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
 - repo: sbking/forkscript
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -2132,6 +4410,19 @@ results:
   subdir: blood/psychoscript-cli
   verdict: fail
   detail: 'blood check reported diagnostics (exit 1) [subdir: blood/psychoscript-cli]'
+- repo: sdairs/bloodhouse
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:35Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: eb1d214051b889cbc2578931fe61cbc618d103ce
+  has_package_blood: true
+  subdir: tools/wire_probe
+  verdict: fail
+  detail: 'error: package.lock: `brotli` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: sebday/evoplayer
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -2142,6 +4433,43 @@ results:
   subdir: ''
   verdict: pass
   detail: blood check passed (exit 0)
+- repo: sendilkumarn/blood-warp
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:04:36Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: ff2789176cd35447f1c718f03f5f994d3a9ebef3
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
+- repo: sergiotapia/vrakhir
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:06:58Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: a574b14a2efaade3e5d27b08c535d0c7e1fa54e7
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
+- repo: ShamanicArts/manifold
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:43Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 2e068ee791a047ad24b06daa5fa4344f85de8882
+  has_package_blood: true
+  subdir: examples/blood-tape-saturator
+  verdict: fail
+  detail: 'error: package.lock: `verify` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: ShareX/ShareX-Blood
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -2222,6 +4550,18 @@ results:
   subdir: ''
   verdict: fail
   detail: blood check reported diagnostics (exit 1)
+- repo: Skeegan123/bloodspatial
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:26Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: f9103afb1c675df58745fdc3dd090b180fa30d9d
+  has_package_blood: true
+  subdir: packages/inspection
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
 - repo: slb350/sanguine
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -2232,6 +4572,31 @@ results:
   subdir: ''
   verdict: pass
   detail: blood check passed (exit 0)
+- repo: smolcars/bloody-tsc
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:06:24Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: a7a0ad381ad7343ac8f95b2d60ff0b2a39fd7faa
+  has_package_blood: true
+  subdir: tsc
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
+- repo: SnaetWarre/pulse
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:36Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: fcfbad6db66cb25d64b04f773f61be1f6531c354
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `verify` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: snkh0111/BloodModel
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -2262,6 +4627,42 @@ results:
   subdir: ''
   verdict: pass
   detail: blood check passed (exit 0)
+- repo: spinualexandru/libwayland-blood
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:04:32Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 3237cc9efb23bb764a33bb207dd05bc254a979a6
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
+- repo: spinualexandru/raylib-blood
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:14Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 37f54aeb91ac8ce6f9aae5d3d3a4596963d54329
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
+- repo: stevepryde/sgl-blood
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:04:41Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: bcfca7157ce3b70ff97a7eb5397ac2f158c0ed9d
+  has_package_blood: true
+  subdir: examples/lighting
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
 - repo: sw1ftin/sangui
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -2272,6 +4673,19 @@ results:
   subdir: ''
   verdict: pass
   detail: blood check passed (exit 0)
+- repo: sxnzs/bloodborne
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:36Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 0a0477a40dd95a17ba7225a02173e3aa1f7b8b3a
+  has_package_blood: true
+  subdir: blood/tools
+  verdict: fail
+  detail: 'error: package.lock: `diff` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: Sygix/CleanX
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -2282,6 +4696,44 @@ results:
   subdir: ''
   verdict: fail
   detail: blood check reported diagnostics (exit 1)
+- repo: sylvanismm/bloody3d
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:04:36Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: a21498c6afcd88c57b3a94d64597ecc9f84548aa
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `image` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: sylvanismm/hermes-blood
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:06:57Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: d7f6a44f03d0cae04c633a95ab33dd4ced79ccad
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `regex` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: TechDev009/awesome-blood
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:17Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 1a09757c674cb2c04a469311e71adb45678e9042
+  has_package_blood: false
+  subdir: ''
+  verdict: error
+  detail: no .blood files in tree
+  tier: C-verified-stars
 - repo: tedin7/blood-sentencepiece
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -2302,6 +4754,19 @@ results:
   subdir: ''
   verdict: pass
   detail: blood check passed (exit 0)
+- repo: TheOrcDev/orc-blood
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:13Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 44e2e44b72d70d26dcc19f77a3057f5e24c72272
+  has_package_blood: true
+  subdir: kit
+  verdict: fail
+  detail: 'error: package.lock: `image` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: thevilledev/blood-incantation
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -2322,6 +4787,18 @@ results:
   subdir: ''
   verdict: pass
   detail: blood check passed (exit 0)
+- repo: Thimorrow/bloodwright
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:01:56Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 0c0b9c8cb3aca459f531b5804a819f0c15997a1b
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
 - repo: third774/violet-blood
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -2332,6 +4809,32 @@ results:
   subdir: ''
   verdict: pass
   detail: blood check passed (exit 0)
+- repo: TibixDev/blooddisk
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:50Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 6d7b5a77d21a5be66fce1e78bd8ed731376eabff
+  has_package_blood: true
+  subdir: tools
+  verdict: fail
+  detail: 'error: package.lock: `svg` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: tinrab/bitey
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:50Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: de2d25eca609026cf14ca797527465e1790ebe24
+  has_package_blood: true
+  subdir: template
+  verdict: fail
+  detail: 'error: /tmp/blood-probe-gxq6y3lq/repo/template/workspace.blood: 3:16: ''toolchain'' wants a
+    version pin like "0.0.16" (X.Y.Z, no leading ''v'')'
+  tier: C-verified-stars
 - repo: tobiasfoerg/blood-kit
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -2342,12 +4845,37 @@ results:
   subdir: ''
   verdict: fail
   detail: blood check reported diagnostics (exit 1)
+- repo: tonychang04/bloodbox
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:17Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: cce03df3bc5455a9139b6724f4747fe2320fb193
+  has_package_blood: true
+  subdir: blood
+  verdict: fail
+  detail: 'error: package.lock: `bsqlite` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: TPAteeq/bloodstone
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:03:55Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: bf1a2d637aee297daa53eb92b613ff0512183b86
+  has_package_blood: true
+  subdir: app
+  verdict: fail
+  detail: 'error: 3 definition(s) refused'
+  tier: C-verified-stars
 - repo: trash-boy/vein
   source: monikalnbo/awesome-blood (scripts/probe_compat.py)
   probe_runner: monikalnbo/awesome-blood probe.yml
   blood_version: 0.0.26
-  checked_at: '2026-12-29T10:59:56Z'
-  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506072528
+  checked_at: '2026-12-29T11:01:58Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
   head_sha: 80f64d084bfc1b5799965f87f84276d333daa478
   has_package_blood: true
   subdir: ''
@@ -2355,6 +4883,117 @@ results:
   detail: 'error: package.lock: `pty` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
     for toolchain 0.0.26; run blood pkg update)'
   tier: A-mandatory
+- repo: Traves-Theberge/llama.blood
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:38Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 006ea2e017a6eeb45e277791d14a5c522ef47c84
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `gguf` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: tryalan-ai/bpip
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:35Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 2c30c4bdbd46b87ab9ab783a5b34944530ccbc42
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `tar` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: TryWorld2026/vein
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:51Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 748cdc9f78e01290001c099e3f5a84d2707dc2ce
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: 3 definition(s) refused'
+  tier: C-verified-stars
+- repo: tuancookiez-hub/blood-bar
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:15Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: cef4a2a78b79351ea8a49e050963b449eeefea19
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
+- repo: tuancookiez-hub/bloodscreen
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:04:49Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 8bb79d4d9a100c7ac466024a5647416388e0481c
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
+- repo: tuancookiez-hub/bloodyframes
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:09Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 83213fe1528067d67293b2194263c8956757eaba
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
+- repo: tuancookiez-hub/bone-native
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:01Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: c93cfcf70958a81523ae0fb8c3ce2e07f9abe26f
+  has_package_blood: true
+  subdir: droid
+  verdict: fail
+  detail: 'error: package.lock: `audio` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: tunnckoCoreHQ/hyper-blood
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:03:54Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: ffa95ac597a251097622387f0447e16568506639
+  has_package_blood: true
+  subdir: bench/start
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
+- repo: Ucok23/awesome-blood
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:16Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: fffea0822f7553c0429d26df70ef3e3257b399d1
+  has_package_blood: false
+  subdir: ''
+  verdict: error
+  detail: no .blood files in tree
+  tier: C-verified-stars
 - repo: uhvesta/bloodcode
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -2375,6 +5014,55 @@ results:
   subdir: ''
   verdict: fail
   detail: blood check reported diagnostics (exit 1)
+- repo: UrosNikolic/bloodql
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:02Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: a7d91e299fddc4175b29d874f2544ed88ffcce78
+  has_package_blood: true
+  subdir: app
+  verdict: fail
+  detail: 'error: /tmp/blood-probe-61cx5gpg/repo/workspace.blood: member `pkg/abi` is not a directory
+    inside the checkout'
+  tier: C-verified-stars
+- repo: vahiidl/omarchy-cove
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:03:52Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 4129738ed6deda363a5dffb052e3c995e19daa80
+  has_package_blood: true
+  subdir: native
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
+- repo: vincentkoc/blood-anything
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:01:56Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 9c6b2f7b9c14550e84b144fc4cd941bf1a40f771
+  has_package_blood: true
+  subdir: examples/app/http
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
+- repo: vixhal-baraiya/microgpt-blood
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:06Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 4047c5838a7f32e91960b852d9f0c366e0990090
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
 - repo: vjeux/stlaplus
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -2386,15 +5074,17 @@ results:
   verdict: pass
   detail: 'blood check passed (exit 0) [subdir: cpp/z3]'
 - repo: voidfab/bloodmagic
-  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
-  probe_runner: AkashPriyadarshii/awesome-blood compat probe
-  blood_version: 0.0.23
-  checked_at: '2026-12-26T06:51:49.847Z'
-  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51911520034
-  head_sha: 37de149122b662c9ba840865568a1a6671dea3df
-  subdir: ''
-  verdict: infra-error
-  detail: blood pkg update failed (exit 1)
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:17Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 5aa557c015c676f308ec996d6fda337759191cba
+  has_package_blood: true
+  subdir: tools/bm_coast_data
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
 - repo: voidfab/bloodstream
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -2415,6 +5105,69 @@ results:
   subdir: ''
   verdict: fail
   detail: blood check reported diagnostics (exit 1)
+- repo: webprofusion/ui-toy-benchmark
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:04:34Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 6e8438a525ad95db51ef569ef20ce190d48cab32
+  has_package_blood: true
+  subdir: bench-blood
+  verdict: fail
+  detail: 'error: 8 definition(s) refused'
+  tier: C-verified-stars
+- repo: WhizzleWhizzle/whizzler
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:04Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 489c08bbc713a35f4dddfe87b7b9b0d09c388b3b
+  has_package_blood: true
+  subdir: bench/hex_pair
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
+- repo: wired-layer-co-labs/uv-blood
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:25Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 4b57c873512755be479e61352d82d4e392a5ccf5
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `http` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: withden/blood-ui
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:29Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 8e6415f5ee491d1eb2cfb272db10372e0cf69ab9
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `ui` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: withyoungblood/youngblood
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:03:41Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: ca4a340301ce68d262f07924d32c14c689b52379
+  has_package_blood: true
+  subdir: cli
+  verdict: fail
+  detail: 'error: package.lock: `html` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: wmclendon/btraceroute
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -2425,6 +5178,19 @@ results:
   subdir: ''
   verdict: pass
   detail: blood check passed (exit 0)
+- repo: WolfieLeader/coding-kit
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:03:58Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 23f3b2c5da4f7de5c5bae724bb305e2fe73132ce
+  has_package_blood: true
+  subdir: kits/blood
+  verdict: fail
+  detail: 'error: package.lock: `bsqlite` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: xirothedev/vessel
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -2435,6 +5201,67 @@ results:
   subdir: ''
   verdict: pass
   detail: blood check passed (exit 0)
+- repo: y0u-0/blood-supercluster
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:28Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 7d6986b2fc484ad39fe88b9a96b591898282a674
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
+- repo: YAN-XBT/bloodmes
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:30Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 416a648fa2c4f82b9b02da8909bf0d11bcaaa422
+  has_package_blood: false
+  subdir: ''
+  verdict: fail
+  detail: 'error: no Blood workspace or package found in /tmp/blood-probe-45vrim1y/repo (no workspace.blood
+    or package.blood); pass --db DIR to read a stored branch'
+  tier: C-verified-stars
+- repo: yanstd888/awesome-blood-agents
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:03Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 60d8292daa11b32060f3530f8df888780bb2949c
+  has_package_blood: false
+  subdir: ''
+  verdict: error
+  detail: no .blood files in tree
+  tier: C-verified-stars
+- repo: yanstd888/bloodwall
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:21Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 9005d06e4d7409b051e7d51d279c69ecbfdbc825
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
+- repo: yappologistic/Unmuze
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:19Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: bceadd0a0298fb212e847a88675eff00100bbe0a
+  has_package_blood: true
+  subdir: core
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
 - repo: yuseferi/blood-actionlint
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -2505,6 +5332,18 @@ results:
   subdir: ''
   verdict: pass
   detail: blood check passed (exit 0)
+- repo: yvescomputer/v8-blood
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:02:02Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 4ea6687dbed81d2da41e94b1e7ba8101ec476811
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: 7 definition(s) refused'
+  tier: C-verified-stars
 - repo: ZainW/dearly
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
@@ -2525,12 +5364,50 @@ results:
   subdir: ''
   verdict: pass
   detail: blood check passed (exit 0)
+- repo: zerosize-audio/spacelab
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:03:59Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 9e2b33faa49ee9498c13cc682dfb7be6a1ebfe8f
+  has_package_blood: true
+  subdir: ''
+  verdict: pass
+  detail: 'ok: check'
+  tier: C-verified-stars
+- repo: zhabinskiy/blood-patch-six
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:06:19Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 782d3875eb403a697c489fe64282f52537434566
+  has_package_blood: true
+  subdir: web
+  verdict: fail
+  detail: 'error: package.lock: `audio` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
+- repo: ZNZ-systems/boxcrane
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T11:06:18Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
+  head_sha: 4933498585dbfad022fd76e6fb70dbb097a33eab
+  has_package_blood: true
+  subdir: ''
+  verdict: fail
+  detail: 'error: package.lock: `regex` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
+  tier: C-verified-stars
 - repo: Zul-Qarnain/blood-instructor
   source: monikalnbo/awesome-blood (scripts/probe_compat.py)
   probe_runner: monikalnbo/awesome-blood probe.yml
   blood_version: 0.0.26
-  checked_at: '2026-12-29T10:59:58Z'
-  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506072528
+  checked_at: '2026-12-29T11:01:56Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52506419433
   head_sha: 1648c42e174131066a7cc63fb897eccd83eed538
   has_package_blood: true
   subdir: ''
