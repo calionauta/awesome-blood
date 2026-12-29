@@ -647,7 +647,7 @@ Filter by version locally (declared or CI-tested):
 - [blood-experiments](https://github.com/helioLJ/blood-experiments) by @helioLJ — Six visual toys written in Blood: a living garden, a fluid, a 3D reef, a piano, live shaders and a crash test
 - [blood-fm](https://github.com/kwm3354/blood-fm) by @kwm3354 — Browse folders and manage files in a GPU-rendered Linux file manager.
 - [blood-gpu-lexer](https://github.com/celeroncoder/blood-gpu-lexer) by @celeroncoder — Explore a GPU lexer with its CPU component ported to Blood and WebGPU shaders.
-- [blood-graphics](https://github.com/monikalnbo/blood-graphics) by @monikalnbo — Software graphics for Blood: render/model/ui by module, headless PPM/OBJ export. APACHENC-1.0 source-available *(maintainer's package)* — Blood 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24
+- [blood-graphics](https://github.com/monikalnbo/blood-graphics) by @monikalnbo — Software graphics for Blood: render/model/ui by module, headless PPM/OBJ export. APACHENC-1.0 source-available *(maintainer's package)* — Blood 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 / 0.0.25
 - [blood-ico](https://github.com/msalexms/blood-ico) by @msalexms — Windows icons and cursors to RGBA, for Blood programs
 - [blood-jinja](https://github.com/0xZKnw/blood-jinja) by @0xZKnw — Render bounded Jinja templates from JSON contexts with loops, conditions and expressions.
 - [blood-klokkekabal](https://github.com/balmli/blood-klokkekabal) by @balmli — Simulate clock solitaire on both the CPU and GPU of an Apple silicon Mac.
@@ -1210,7 +1210,7 @@ Filter by version locally (declared or CI-tested):
 - [bleed](https://github.com/adri-cry/bleed) by @adri-cry — Find where your AI coding agents bleed tokens. Written in pure Blood.
 - [bleed](https://github.com/Thibaultjaigu/bleed) by @Thibaultjaigu — See where your coding agent bleeds tokens. A flamegraph of your Claude Code spend, written in Blood.
 - [bleedr](https://github.com/Dukko/bleedr) by @Dukko — Bleedr — Tinder-swipe RSS reader built in Blood Native for Miniflux, Karakeep, and an AI-agent reading taste MCP server
-- [blood-agent](https://github.com/monikalnbo/blood-agent) by @monikalnbo — Agent application layer for Blood: agent/tools/memory/rag/workflow by module. APACHENC-1.0 source-available *(maintainer's package)* — Blood 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24
+- [blood-agent](https://github.com/monikalnbo/blood-agent) by @monikalnbo — Agent application layer for Blood: agent/tools/memory/rag/workflow by module. APACHENC-1.0 source-available *(maintainer's package)* — Blood 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 / 0.0.25
 - [blood-agent](https://github.com/msalexms/blood-agent) by @msalexms — Local agent API for terminal apps in Blood: AI tools drive terminals over loopback HTTP
 - [blood-attention](https://github.com/0xZKnw/blood-attention) by @0xZKnw — Run incremental and prefill grouped-query causal attention on Apple Metal with rotary embeddings and sliding windows.
 - [blood-audio](https://github.com/machillef/blood-audio) by @machillef — Design sound effects and loops in JSON and export them through the command line or MCP.
@@ -1223,7 +1223,7 @@ Filter by version locally (declared or CI-tested):
 - [blood-harness](https://github.com/krilantis/blood-harness) by @krilantis — Run a coding agent with skills and tools written in Rattle.
 - [blood-hnsw](https://github.com/adonm/blood-hnsw) by @adonm — Pure-Blood (caps: []) SIMD f32x4 vector similarity (cosine/L2/IP) and HNSW approximate nearest-neighbor index
 - [blood-hooks](https://github.com/Mouhand-Kaddo/blood-hooks) by @Mouhand-Kaddo — Add shared hooks to coding agents to correct tool calls and flag secrets in commits.
-- [blood-kit](https://github.com/monikalnbo/blood-kit) by @monikalnbo — General-purpose library for Blood (agent-written language): math/string/collections/json/time/random/log/crypto/schema/test/eval/trace by module. APACHENC-1.0 source-available *(maintainer's package)* — Blood 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24
+- [blood-kit](https://github.com/monikalnbo/blood-kit) by @monikalnbo — General-purpose library for Blood (agent-written language): math/string/collections/json/time/random/log/crypto/schema/test/eval/trace by module. APACHENC-1.0 source-available *(maintainer's package)* — Blood 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 / 0.0.25
 - [blood-lib-tokenizer](https://github.com/sankalpmukim/blood-lib-tokenizer) by @sankalpmukim — Encode text with OpenAI’s cl100k_base tokenizer in pure Blood.
 - [blood-lite](https://github.com/keonik/blood-lite) by @keonik — Run a compact coding agent from the command line.
 - [blood-llm](https://github.com/Shanmuud/blood-llm) by @Shanmuud — Deterministic LLM engine & 1-bit tamper detector in Blood + WASM — flips one weight bit, keeps the story identical, and catches the exact layer in your tab.
@@ -1239,7 +1239,7 @@ Filter by version locally (declared or CI-tested):
 - [blood-mcp-sdk](https://github.com/scaryrawr/blood-mcp-sdk) by @scaryrawr — Native Blood MCP SDK for stateless MCP 2026-07-28 over stdio, with Events, Skills, and Tasks
 - [blood-mcp-sdk](https://github.com/jhsu/blood-mcp-sdk) by @jhsu — Native Model Context Protocol server SDK for Blood, with stdio and Streamable HTTP transports.
 - [blood-meter](https://github.com/lestercrafton/blood-meter) by @lestercrafton — Overflow-safe micro-USD/token budget ledger (linear BudgetTicket), idempotent-safe retry/circuit-breaker (#1535), and JSON Schema Draft 2020-12 validator in Blood — Blood 0.0.25
-- [blood-net](https://github.com/monikalnbo/blood-net) by @monikalnbo — Networking for Blood: http/mcp/llm protocol layers by module. APACHENC-1.0 source-available *(maintainer's package)* — Blood 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24
+- [blood-net](https://github.com/monikalnbo/blood-net) by @monikalnbo — Networking for Blood: http/mcp/llm protocol layers by module. APACHENC-1.0 source-available *(maintainer's package)* — Blood 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 / 0.0.25
 - [blood-nn-metal](https://github.com/0xZKnw/blood-nn-metal) by @0xZKnw — Run Metal neural-network operators for embeddings, RMSNorm, residuals, convolution, SwiGLU and FP16 output heads.
 - [Blood-Orgy](https://github.com/Zero-State-LLC/Synorgy) by @Zero-State-LLC — Coordinate multiple AI cursors across browsers and desktops through MCP.
 - [blood-pages](https://github.com/kopenkinda/blood-pages) by @kopenkinda — Publish HTML pages over MCP and keep previous revisions under the same address.
@@ -1883,7 +1883,7 @@ Filter by version locally (declared or CI-tested):
 - [blood-mail](https://github.com/mahope/blood-mail) by @mahope — Read email through a desktop client or command line backed by a local daemon.
 - [BLOOD-ML-LAB](https://github.com/AmiraliFirouzi/BLOOD-ML-LAB) by @AmiraliFirouzi — From-scratch machine learning algorithms in Blood with reproducible cross-language benchmarks, tests, and plots.
 - [blood-nldate](https://github.com/JellyPork/blood-nldate) by @JellyPork — Finds dates and times in English and Spanish text, for the Blood programming language. Experimental.
-- [blood-pip](https://github.com/monikalnbo/blood-pip) by @monikalnbo — pip-shaped package manager for Blood ecosystem packages: local index, vendored install, workspace wiring. APACHENC-1.0 source-available *(maintainer's package)* — Blood 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24
+- [blood-pip](https://github.com/monikalnbo/blood-pip) by @monikalnbo — pip-shaped package manager for Blood ecosystem packages: local index, vendored install, workspace wiring. APACHENC-1.0 source-available *(maintainer's package)* — Blood 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 / 0.0.25
 - [blood-playground](https://github.com/audryus/blood-playground) by @audryus — Study small Blood experiments, tests and benchmarks.
 - [blood-pq](https://github.com/thevilledev/blood-pq) by @thevilledev — Post-quantum key exchange for the Blood programming language: ML-KEM (FIPS 203) and the X-Wing hybrid KEM
 - [blood-probe](https://github.com/liqdmetal/blood-probe) by @liqdmetal — Reproduce differences in Blood compiler behavior with targeted test cases.
