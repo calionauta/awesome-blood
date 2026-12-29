@@ -94,6 +94,25 @@ def main() -> int:
             for field in ("repo", "blood_version", "checked_at", "head_sha", "source", "probe_runner"):
                 if field not in r:
                     errors.append(f"compat {r.get('repo')}: missing {field}")
+            # Root-cause rule: no error downgrading. Every non-pass
+            # verdict carries error_category + suggested_fix; stale
+            # must match the doc's current Blood version; subdir
+            # verdicts must declare their scope.
+            if r.get("verdict") != "pass":
+                for field in ("error_category", "suggested_fix"):
+                    if not r.get(field):
+                        errors.append(f"compat {r.get('repo')}: missing {field}")
+            if r.get("stale") != (r.get("blood_version") != compat.get("blood_version")):
+                errors.append(f"compat {r.get('repo')}: stale flag inconsistent")
+            expect_scope = f"subdir:{r['subdir']}" if r.get("subdir") else "repo-root"
+            if r.get("scope") != expect_scope:
+                errors.append(f"compat {r.get('repo')}: scope {r.get('scope')!r} != {expect_scope!r}")
+        # No ||true-style downgrading anywhere in CI: failures stay red.
+        for wf in (ROOT / ".github/workflows").glob("*.yml"):
+            text = wf.read_text(encoding="utf-8")
+            for bad in ("|| true", "continue-on-error: true", "set +e"):
+                if bad in text:
+                    errors.append(f"{wf.name}: forbidden error downgrade {bad!r}")
     for label, text, needle in (
             ("README.md", readme, "## CI verification"),
             ("README.zh-CN.md", readme_zh, "## CI 校验"),

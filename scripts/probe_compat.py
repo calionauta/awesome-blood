@@ -20,7 +20,7 @@ Usage:
 Env: BLOOD_BIN (default: blood), BLOOD_VERSION (default 0.0.26),
      GITHUB_TOKEN for Tier C API filtering, RUN_URL for provenance.
 """
-import argparse, concurrent.futures, datetime, json, os, re, subprocess, sys, tempfile, urllib.request
+import argparse, concurrent.futures, datetime, json, os, re, shutil, subprocess, sys, tempfile, time, urllib.request
 from pathlib import Path
 import yaml
 
@@ -38,6 +38,71 @@ AKASH_SOURCE = "AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.d
 OWN_SOURCE = "monikalnbo/awesome-blood (scripts/probe_compat.py)"
 REAL = ("pass", "fail")  # infra-error/skip/error never overwrite a real verdict
 GH = re.compile(r"^https://github\.com/([\w.-]+/[\w.-]+?)(?:\.git)?/?$")
+
+# --- Root-cause error taxonomy -------------------------------------------
+# Principle (maintainer, 2026-12-29): never downgrade an error with
+# ||true / catch-and-continue. Either fix the cause in the probe and
+# re-measure, or record the root cause with an actionable suggested_fix.
+# Repo-side configuration errors are a real `fail`, not a vague
+# infra-error; `error` is reserved for probe-side failures that survive
+# retries (network, timeout after extension).
+ERROR_CATEGORIES = {
+    "timeout": "blood check exceeded the time budget even after one extended retry; profile the slowest module or split the package",
+    "dependency-conflict": "resolve conflicting dependency sources in package.blood/package.lock (one source per dependency), then re-run `blood pkg update`",
+    "dependency-fetch-failed": "a dependency could not be fetched; check the dependency ref/URL exists and is public, then re-run `blood pkg fetch`",
+    "workspace-config": "fix workspace.blood members: every path dependency must be a workspace member (or use a registry/git source instead)",
+    "lock-version-mismatch": "package.lock pins exceed package.blood edges; regenerate the lock with `blood pkg update` on the current toolchain",
+    "clone-failed": "repository could not be cloned after retries (network); re-probe later",
+    "repo-unavailable": "repository is empty, private, renamed or deleted; push code / make it public / update the index URL",
+    "no-package-blood": "no package.blood manifest found; add one at the package root (or the repo is not a Blood package)",
+    "no-blood-source": "no .blood files in the tree; push Blood source or the entry belongs on the watchlist",
+    "subdir-selection": "check ran in the wrong directory; point the probe at the shallowest package.blood directory",
+    "typecheck-failed": "blood check reported type/compile errors; fix the first error in detail and re-run `blood check` locally",
+    "unknown": "unclassified failure; read detail, fix the first reported error, and extend ERROR_CATEGORIES if it recurs",
+}
+_PATTERNS = [
+    ("timeout", r"timed out|timeout"),
+    ("lock-version-mismatch", r"package\.lock.*(exceeds|edge|pin)|lock.*version"),
+    ("dependency-conflict", r"conflicting dependency|dependency.*conflict|shadow local workspace"),
+    ("workspace-config", r"not a workspace member|workspace\.blood|workspace member"),
+    ("dependency-fetch-failed", r"pkg fetch failed|pkg update failed|failed to fetch|could not resolve.*depend"),
+    ("repo-unavailable", r"repo-unavailable|repository .*not found|authentication failed|could not read username|empty repository"),
+    ("no-package-blood", r"no package\.blood|manifest not found|no manifest"),
+    ("clone-failed", r"clone failed|git clone"),
+    ("subdir-selection", r"no package\.blood.*subdir|wrong directory"),
+]
+
+def classify_error(detail, verdict=""):
+    """Map raw error text to (error_category, suggested_fix)."""
+    text = (detail or "").lower()
+    if "no .blood files" in text:
+        cat = "no-blood-source"
+    else:
+        cat = next((c for c, pat in _PATTERNS if re.search(pat, text)), None)
+    if cat is None:
+        cat = "typecheck-failed" if verdict == "fail" else "unknown"
+    return cat, ERROR_CATEGORIES[cat]
+
+def annotate(rec, current_version):
+    """Root-cause fields + freshness tier on every record. A verdict
+    measured on an older Blood than current is stale, never presented
+    as current; subdir verdicts carry their scope."""
+    rec["stale"] = rec.get("blood_version") != current_version
+    rec["scope"] = f"subdir:{rec['subdir']}" if rec.get("subdir") else "repo-root"
+    if rec.get("verdict") == "pass":
+        rec.pop("error_category", None); rec.pop("suggested_fix", None)
+    else:
+        cat, fix = classify_error(
+            (rec.get("error_head") or "") + " " + (rec.get("detail") or ""),
+            rec.get("verdict", ""))
+        # Repo-side config errors are a real fail, not infra fog.
+        if rec.get("verdict") in ("infra-error", "skip", "error") and cat in (
+                "dependency-conflict", "dependency-fetch-failed",
+                "workspace-config", "lock-version-mismatch",
+                "no-package-blood", "no-blood-source", "repo-unavailable"):
+            rec["verdict"] = "fail"
+        rec["error_category"], rec["suggested_fix"] = cat, fix
+    return rec
 
 
 def full_name(entry):
@@ -125,6 +190,47 @@ def select(index, limit=250):
     return picked
 
 
+def _clone(full, dest):
+    """Clone with retries. Transient network failures are fixed by
+    retrying; a definitive not-found/private/empty answer is a root
+    cause, returned immediately instead of retried into fog."""
+    env = dict(os.environ, GIT_TERMINAL_PROMPT="0")
+    last = ""
+    for attempt in range(3):
+        if dest.exists():
+            shutil.rmtree(dest)
+        try:
+            r = subprocess.run(
+                ["git", "clone", "--depth", "1", "--quiet",
+                 f"https://github.com/{full}.git", str(dest)],
+                capture_output=True, text=True, timeout=180, env=env)
+        except subprocess.TimeoutExpired:
+            last = "clone timed out (180s)"
+            continue
+        if r.returncode == 0:
+            return None, attempt
+        last = (r.stderr or r.stdout).strip()
+        if re.search(r"not found|authentication failed|could not read username",
+                     last, re.I):
+            return f"repo-unavailable: {last.splitlines()[-1][:160]}", attempt
+        time.sleep(2 * (attempt + 1))
+    return f"clone failed after 3 attempts: {last.splitlines()[-1][:160] if last else 'unknown'}", 2
+
+
+def _check(blood_bin, check_dir, env):
+    """blood check; on timeout, fix by extending once and re-measuring
+    rather than downgrading to infra-error."""
+    for budget in (180, 360):
+        try:
+            r = subprocess.run([blood_bin, "check"], cwd=check_dir, env=env,
+                               capture_output=True, text=True, timeout=budget)
+            out = (r.stdout + r.stderr).strip()
+            return r.returncode, out, budget
+        except subprocess.TimeoutExpired:
+            continue
+    return None, f"blood check timed out after extended retry (360s)", 360
+
+
 def probe(full, blood_bin, version):
     rec = {"repo": full, "source": OWN_SOURCE,
            "probe_runner": "monikalnbo/awesome-blood probe.yml",
@@ -134,42 +240,64 @@ def probe(full, blood_bin, version):
            "run_url": os.environ.get("RUN_URL", "")}
     with tempfile.TemporaryDirectory(prefix="blood-probe-") as td:
         dest = Path(td) / "repo"
-        clone = subprocess.run(
-            ["git", "clone", "--depth", "1", "--quiet",
-             f"https://github.com/{full}.git", str(dest)],
-            capture_output=True, text=True, timeout=180)
-        if clone.returncode != 0:
-            rec.update(verdict="error", head_sha="",
-                       detail="clone failed (empty, private or unreachable repo)")
-            return rec
-        sha = subprocess.run(["git", "-C", str(dest), "rev-parse", "HEAD"],
-                             capture_output=True, text=True).stdout.strip()
+        err, attempts = _clone(full, dest)
+        if attempts:
+            rec["clone_attempts"] = attempts + 1
+        if err:
+            rec.update(verdict="error" if err.startswith("clone failed") else "fail",
+                       head_sha="", detail=err)
+            return annotate(rec, version)
+        rev = subprocess.run(["git", "-C", str(dest), "rev-parse", "HEAD"],
+                             capture_output=True, text=True)
+        sha = rev.stdout.strip() if rev.returncode == 0 else ""
         rec["head_sha"] = sha
+        if not sha:
+            rec.update(verdict="fail", detail="empty repository (no commits)")
+            return annotate(rec, version)
         manifests = sorted(dest.rglob("package.blood"),
                              key=lambda x: len(x.parts))
         rec["has_package_blood"] = bool(manifests)
-        # Check at root when possible, else the shallowest package dir
-        # (many Blood projects keep package.blood in a subdir).
-        check_dir = dest if (dest / "package.blood").exists() else \
-            (manifests[0].parent if manifests else dest)
-        rec["subdir"] = "" if check_dir == dest else \
-            str(check_dir.relative_to(dest))
         if not any(dest.rglob("*.blood")):
-            rec.update(verdict="error", detail="no .blood files in tree")
-            return rec
+            rec.update(verdict="fail", subdir="",
+                       detail="no .blood files in tree")
+            return annotate(rec, version)
+        # Candidate check dirs: root first when it has a manifest, else
+        # shallowest package dirs. If the first choice fails only
+        # because of directory selection (no manifest / not a workspace
+        # member), fix the selection and re-measure in the next dir
+        # instead of recording a foggy error.
+        candidates = []
+        if (dest / "package.blood").exists():
+            candidates.append(dest)
+        for m in manifests:
+            if m.parent not in candidates:
+                candidates.append(m.parent)
+        if not candidates:
+            candidates = [dest]
         env = dict(os.environ, BLOOD_CACHE_DIR=str(Path(td) / "cache"),
                    BLOOD_TOOLCHAIN="local")  # measure code vs this compiler, not pin policy
-        try:
-            r = subprocess.run([blood_bin, "check"], cwd=check_dir, env=env,
-                               capture_output=True, text=True, timeout=180)
-            rec["verdict"] = "pass" if r.returncode == 0 else "fail"
-            rec["detail"] = (r.stdout + r.stderr).strip().splitlines()[-1][:200] \
-                if (r.stdout + r.stderr).strip() else f"exit {r.returncode}"
-        except subprocess.TimeoutExpired:
-            rec.update(verdict="error", detail="blood check timed out (180s)")
-        except Exception as e:
-            rec.update(verdict="error", detail=f"probe error: {e}"[:200])
-    return rec
+        for idx, check_dir in enumerate(candidates[:5]):
+            rec["subdir"] = "" if check_dir == dest else \
+                str(check_dir.relative_to(dest))
+            code, out, budget = _check(blood_bin, check_dir, env)
+            if code is None:
+                rec.update(verdict="error", detail=out)
+                return annotate(rec, version)
+            lines = [l for l in out.splitlines() if l.strip()]
+            rec["detail"] = lines[-1][:200] if lines else f"exit {code}"
+            rec["error_head"] = "\n".join(lines[:6])[:600] if code else ""
+            if code == 0:
+                rec["verdict"] = "pass"
+                if idx:
+                    rec["detail"] = f"pass after subdir re-selection ({rec['subdir']})"
+                return annotate(rec, version)
+            cat, _ = classify_error(out, "fail")
+            if cat in ("no-package-blood", "subdir-selection") \
+                    and idx + 1 < len(candidates[:5]):
+                continue  # fix selection, re-measure
+            rec["verdict"] = "fail"
+            return annotate(rec, version)
+    return annotate(rec, version)
 
 
 def merge_records(existing, new):
@@ -207,13 +335,15 @@ def akash_records(src=AKASH_FEED):
                     "head_sha": r.get("head_sha", ""),
                     "subdir": r.get("subdir", ""),
                     "verdict": r.get("status", "error"),
-                    "detail": (r.get("summary") or "")[:200]})
+                    "detail": (r.get("summary") or "")[:200],
+                    "error_head": (r.get("error_head") or "")[:600]})
     print(f"akash feed: {len(out)} records, updated {feed.get('updated_at')}")
     return out
 
 
 def dump(records, out, version):
     for r in records:
+        annotate(r, version)
         r.setdefault("source", OWN_SOURCE)
         r.setdefault("probe_runner", "monikalnbo/awesome-blood probe.yml")
     records = sorted(records, key=lambda r: r["repo"].lower())
@@ -229,7 +359,13 @@ def dump(records, out, version):
     counts = {}
     for r in records:
         counts[r["verdict"]] = counts.get(r["verdict"], 0) + 1
-    print(f"wrote {out}: {len(records)} probed, verdicts {counts}")
+    cats = {}
+    for r in records:
+        if r.get("error_category"):
+            cats[r["error_category"]] = cats.get(r["error_category"], 0) + 1
+    print(f"wrote {out}: {len(records)} probed, verdicts {counts}, "
+          f"stale {sum(r.get('stale', False) for r in records)}, "
+          f"error_categories {cats}")
 
 
 def main():
@@ -239,6 +375,7 @@ def main():
     ap.add_argument("--selection", help="selection JSON from --select (avoids re-selecting per shard)")
     ap.add_argument("--probe", nargs="+", metavar="OWNER/REPO")
     ap.add_argument("--merge", nargs="+", metavar="SHARD.yaml")
+    ap.add_argument("--reclassify", action="store_true", help="re-annotate existing compat.yaml (root-cause fields, stale) and refresh Akash error text")
     ap.add_argument("--ingest-akash", nargs="?", const=AKASH_FEED, metavar="URL_OR_PATH")
     ap.add_argument("--limit", type=int, default=250)
     ap.add_argument("--out", default="compat.yaml")
@@ -246,6 +383,20 @@ def main():
     version = os.environ.get("BLOOD_VERSION", "0.0.26")
     blood_bin = os.environ.get("BLOOD_BIN", "blood")
     index = yaml.safe_load((ROOT / "index.yaml").read_text(encoding="utf-8"))
+    if a.reclassify:
+        existing = ROOT / "compat.yaml"
+        records = (yaml.safe_load(existing.read_text(encoding="utf-8")) or {}).get("results", [])
+        # Refresh Akash records' error text so classification uses the
+        # real error_head, keeping attribution; our records keep theirs.
+        fresh = {r["repo"].lower(): r for r in akash_records()}
+        for r in records:
+            f = fresh.get(r["repo"].lower())
+            if f and "Akash" in r.get("source", ""):
+                r["error_head"] = f.get("error_head", "")
+                if r.get("verdict") in ("infra-error", "skip"):
+                    r["detail"] = f.get("detail", r.get("detail", ""))
+        dump(records, a.out, version)
+        return 0
     if a.merge or a.ingest_akash:
         records = []
         existing = ROOT / "compat.yaml"

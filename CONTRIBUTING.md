@@ -87,6 +87,17 @@ ecosystem-adjacent sites) sit in the `watchlist:` section of
 `index.yaml`, outside the official total, and are promoted automatically
 by the sync once Blood code appears.
 
+Error handling rule: never downgrade errors (`||true`,
+`continue-on-error`, catch-and-continue are rejected by the
+validator). Fix probe-side causes and re-measure (clone retries,
+extended timeout retry, shallowest-package.blood directory
+re-selection); record repo-side configuration errors as `fail` with
+`error_category` + `suggested_fix`. Verdicts from older Blood
+versions are `stale`; subdir verdicts carry `scope`. The rotating
+probe, stamped verdicts and CC0 feed design are credited to
+AkashPriyadarshii's awesome-blood; report pages/badges are planned,
+not yet shipped.
+
 ## Inclusion bar and honesty rules
 
 - The project exists, is Blood-related, and has a README.

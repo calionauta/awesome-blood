@@ -323,7 +323,11 @@ def render(entries,lang,watchlist=()):
             m=GH_REPO.match(e['repo'])
             if m:
                 c=compat.get(f"{m.group(1)}/{m.group(2)}".lower())
-                if c: bv+=f" — {'CI 实测' if lang=='zh' else 'CI-verified'} Blood {c['blood_version']}: {c['verdict']}"
+                if c:
+                    bv+=f" — {'CI 实测' if lang=='zh' else 'CI-verified'} Blood {c['blood_version']}: {c['verdict']}"
+                    if c.get('stale'): bv+=f" ({'旧版本判定' if lang=='zh' else 'stale'})"
+                    if c.get('subdir'): bv+=f" ({'子目录' if lang=='zh' else 'subdir'}: {c['subdir']})"
+                    if c.get('error_category'): bv+=f" [{c['error_category']}]"
             text=(e.get('description_zh') or e.get('description')) if lang=='zh' else e.get('description')
             desc=f" — {text}" if text else ''
             out.append(f"- [{e['name']}]({e['repo']}){star} by @{e['author']}{desc}{mark}{unv}{bv}")
