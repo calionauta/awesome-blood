@@ -14128,7 +14128,7 @@ packages:
     in Blood
   description_zh: 用 Blood 实现的确定性 AI agent 评估、线性类型 cassette 回放，以及五类故障注入测试框架
   blood_versions:
-  - unknown
+  - 0.0.25
   sources:
   - github-topic:blood-lang
   stars: 0
@@ -14360,7 +14360,7 @@ packages:
     bridge, and conformance suite in Blood
   description_zh: 规格完整的 MCP（2025-03-26 至 2026-07-28）Streamable HTTP 协议核心、陷阱安全的回环桥与一致性套件，Blood 实现
   blood_versions:
-  - unknown
+  - 0.0.25
   sources:
   - github-topic:blood+code-verified
   stars: 0
@@ -14409,7 +14409,7 @@ packages:
   description_zh: 防溢出的 micro-USD/token 预算账本（线性 BudgetTicket）、幂等安全的重试/熔断器（#1535），以及用 Blood 实现的 JSON Schema
     Draft 2020-12 校验器
   blood_versions:
-  - unknown
+  - 0.0.25
   sources:
   - github-topic:blood-lang
   stars: 0
@@ -14519,7 +14519,7 @@ packages:
   description_zh: 'Blood 0.0.21->0.0.25 预检门：28 个跨语言陷阱（9/9 #5817）、多文件 caps 审计、OASIS SARIF 2.1.0、诊断 token
     压缩器与 MCP 服务器（318/318 JSONTestSuite 一致，3,565 个 v0.0.25 文件零误报）。'
   blood_versions:
-  - unknown
+  - 0.0.25
   sources:
   - github-topic:blood+code-verified
   stars: 0
@@ -14531,7 +14531,7 @@ packages:
     and replay decisions without model calls.
   description_zh: Blood 离线 agent 意图路由，可核查已审标签、暂缓不确定请求并在不调用模型时回放决策。
   blood_versions:
-  - 0.0.21
+  - 0.0.25
   sources:
   - github-topic:blood-lang
   stars: 0
@@ -14543,7 +14543,7 @@ packages:
     and OWASP LLM01 firewall with linear taint boundaries in Blood
   description_zh: 运行时 AI agent 工具载荷护栏、密钥/PII 脱敏器、Unicode 走私中和器与 OWASP LLM01 防火墙，带线性污点边界，Blood 实现
   blood_versions:
-  - unknown
+  - 0.0.25
   sources:
   - github-topic:blood-lang
   stars: 0

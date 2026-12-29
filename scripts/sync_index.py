@@ -389,8 +389,8 @@ def main():
         if by_ver:
             en=', '.join(f"{by_ver[v]} on Blood {v}" for v in sorted(by_ver))
             zh='，'.join(f"{by_ver[v]} 条在 Blood {v}" for v in sorted(by_ver))
-            text=re.sub(r'\d+ on Blood 0\.0\.\d+(?:, \d+ on 0\.0\.\d+)*',en,text)
-            text=re.sub(r'\d+ 条在 Blood 0\.0\.\d+(?:，\d+ 条在 0\.0\.\d+)*',zh,text)
+            text=re.sub(r'\d+ on Blood 0\.0\.\d+(?:, \d+ on Blood 0\.0\.\d+)*',en,text)
+            text=re.sub(r'\d+ 条在 Blood 0\.0\.\d+(?:，\d+ 条在 Blood 0\.0\.\d+)*',zh,text)
         if '<!-- TOC:START' in text:
             text=re.sub(r'<!-- TOC:START.*?<!-- TOC:END -->',render_toc(entries,lang),text,flags=re.S)
         i=text.index(start); j=text.index(end)
