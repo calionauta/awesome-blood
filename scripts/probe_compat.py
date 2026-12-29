@@ -64,7 +64,10 @@ def tier_c_ok(full):
         tree = api(f"repos/{full}/git/trees/{branch}?recursive=1")
         return any(x["path"].endswith("package.blood")
                    for x in tree.get("tree", []))
-    except Exception:
+    except Exception as e:
+        if not getattr(tier_c_ok, "_warned", False):
+            tier_c_ok._warned = True
+            print(f"tier_c_ok first failure {full}: {e}", file=sys.stderr)
         return False
 
 
