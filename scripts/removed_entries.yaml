@@ -66,3 +66,5 @@
   reason: Rust macOS spotlight app, name only; no .blood code (checked 2026-12-28)
 - repo: https://github.com/lassejlv/bloodcast
   reason: old name of vestergaardtechnology/bloodcast (Rust spotlight app, no .blood code); community lists still link the old name (checked 2026-12-28)
+- repo: https://github.com/you/name
+  reason: template placeholder from a community list (repo 404, "What it does" stub); removed 2026-12-29
