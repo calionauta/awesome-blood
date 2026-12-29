@@ -102,8 +102,8 @@ def select(index, limit=250):
     cands.sort(key=lambda x: (x[0].lower() in covered, -(x[1].get("stars") or 0)))
     use_api = bool(os.environ.get("GITHUB_TOKEN"))
     if use_api:
-        pool = cands[:600]
-        with concurrent.futures.ThreadPoolExecutor(16) as ex:
+        pool = cands[:320]  # 2 API calls each; stay under token rate limit
+        with concurrent.futures.ThreadPoolExecutor(8) as ex:
             oks = list(ex.map(lambda fe: tier_c_ok(fe[0]), pool))
         cands = [fe for fe, ok in zip(pool, oks) if ok]
     for f, e in cands:
