@@ -60,8 +60,10 @@ def tier_c_ok(full):
         pushed = datetime.datetime.fromisoformat(meta["pushed_at"].replace("Z", "+00:00"))
         if (datetime.datetime.now(datetime.timezone.utc) - pushed).days > 180:
             return False
-        api(f"repos/{full}/contents/package.blood")
-        return True
+        branch = meta["default_branch"]
+        tree = api(f"repos/{full}/git/trees/{branch}?recursive=1")
+        return any(x["path"].endswith("package.blood")
+                   for x in tree.get("tree", []))
     except Exception:
         return False
 
@@ -131,14 +133,22 @@ def probe(full, blood_bin, version):
         sha = subprocess.run(["git", "-C", str(dest), "rev-parse", "HEAD"],
                              capture_output=True, text=True).stdout.strip()
         rec["head_sha"] = sha
-        rec["has_package_blood"] = (dest / "package.blood").exists()
+        manifests = sorted(dest.rglob("package.blood"),
+                             key=lambda x: len(x.parts))
+        rec["has_package_blood"] = bool(manifests)
+        # Check at root when possible, else the shallowest package dir
+        # (many Blood projects keep package.blood in a subdir).
+        check_dir = dest if (dest / "package.blood").exists() else \
+            (manifests[0].parent if manifests else dest)
+        rec["subdir"] = "" if check_dir == dest else \
+            str(check_dir.relative_to(dest))
         if not any(dest.rglob("*.blood")):
             rec.update(verdict="error", detail="no .blood files in tree")
             return rec
         env = dict(os.environ, BLOOD_CACHE_DIR=str(Path(td) / "cache"),
                    BLOOD_TOOLCHAIN="local")  # measure code vs this compiler, not pin policy
         try:
-            r = subprocess.run([blood_bin, "check"], cwd=dest, env=env,
+            r = subprocess.run([blood_bin, "check"], cwd=check_dir, env=env,
                                capture_output=True, text=True, timeout=180)
             rec["verdict"] = "pass" if r.returncode == 0 else "fail"
             rec["detail"] = (r.stdout + r.stderr).strip().splitlines()[-1][:200] \
