@@ -108,7 +108,16 @@ def select(index, limit=250):
         pool = cands[:320]  # 2 API calls each; stay under token rate limit
         with concurrent.futures.ThreadPoolExecutor(8) as ex:
             oks = list(ex.map(lambda fe: tier_c_ok(fe[0]), pool))
-        cands = [fe for fe, ok in zip(pool, oks) if ok]
+        filtered = [fe for fe, ok in zip(pool, oks) if ok]
+        if filtered:
+            cands = filtered
+        else:
+            # Actions installation tokens get 403 on other repos' API;
+            # fall back to verified+uncovered+stars and let the probe
+            # itself record package.blood evidence (has_package_blood).
+            print("tier C API filter unavailable; falling back to "
+                  "verified/uncovered/stars", file=sys.stderr)
+            use_api = False
     for f, e in cands:
         if len(picked) >= limit:
             break
