@@ -4,14 +4,14 @@ If you find the index useful, feel free to drop a ⭐ on the repo!
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![CI](https://github.com/monikalnbo/awesome-blood/actions/workflows/ci.yml/badge.svg)](https://github.com/monikalnbo/awesome-blood/actions/workflows/ci.yml)
-[![Entries](https://img.shields.io/badge/entries-4452-blue)](index.yaml)
+[![Entries](https://img.shields.io/badge/entries-4453-blue)](index.yaml)
 [![License: APACHENC-1.0](https://img.shields.io/badge/license-APACHENC--1.0-lightgrey)](LICENSE)
 [![Contributing](https://img.shields.io/badge/contributing-guide-brightgreen)](CONTRIBUTING.md)
 
 English | [简体中文](README.zh-CN.md)
 
 The whole-web index of the [Blood](https://github.com/anomalyco/blood)
-ecosystem: **4452 entries** — official packages, community
+ecosystem: **4453 entries** — official packages, community
 libraries, tools, applications, games, learning resources and articles
 for the language AI agents write. Machine-readable version:
 [`index.yaml`](index.yaml) (YAML, for agents and
@@ -34,7 +34,7 @@ for the language AI agents write. Machine-readable version:
 - [Official packages (112)](#official-packages-112)
 - [Standard-library extensions (296)](#standard-library-extensions-296)
 - [Graphics and UI (294)](#graphics-and-ui-294)
-- [Networking (195)](#networking-195)
+- [Networking (196)](#networking-196)
 - [Agent infrastructure (494)](#agent-infrastructure-494)
 - [Data and databases (284)](#data-and-databases-284)
 - [Tools and package management (222)](#tools-and-package-management-222)
@@ -57,7 +57,7 @@ for the language AI agents write. Machine-readable version:
 the top of the index where everyone lands first? Contact lnbo at
 [lnbo@muse.ai](mailto:lnbo@muse.ai) to arrange a featured spot.
 
-**Sources** (updated 2026-12-29): [blood.supply/registry](https://blood.supply/registry/)
+**Sources** (updated 2026-12-30): [blood.supply/registry](https://blood.supply/registry/)
 API, GitHub topics `blood-lang` / `blood-language`, the community
 awesome lists (neiii, ExtraBinoss, hashgraph-online, ngmisl, rbobillot,
 Ucok23, AkashPriyadarshii), official issues
@@ -870,7 +870,7 @@ planned next step, not shipped half-built.
 - [ymi](https://github.com/masakiyuizzz/ymi) by @masakiyuizzz — A bilingual terminal image viewer in Blood: Kitty/Sixel/iTerm2/half-block rendering, yazi-style picker, chafa-compatible CLI, and render cache.
 - [ZenCanvas-Blood](https://github.com/vanes430/ZenCanvas-Blood) by @vanes430 — Explore a Minecraft server fork with a native stream layer written in Blood.
 
-## Networking (195)
+## Networking (196)
 
 - [wirelab](https://github.com/davidfowl/wirelab) ★193 by @davidfowl — Compare HTTP implementations in Blood and other languages against a common test suite. — CI-verified Blood 0.0.26: pass (subdir: vigil)
 - [starpc](https://github.com/aperturerobotics/starpc) ★81 by @aperturerobotics — Protobuf 3 streaming RPCs for TypeScript, Go, Rust, C++ — tested Blood 0.0.19 (pass) — CI-verified Blood 0.0.19: pass (stale) (subdir: blood)
@@ -1034,6 +1034,7 @@ planned next step, not shipped half-built.
 - [inboxjot-blood](https://github.com/inboxjot/inboxjot-blood) by @inboxjot — Experiment with an SDK for the Inboxjot transactional email API.
 - [iris](https://github.com/OrbitDynamics/iris) by @OrbitDynamics — A tiny MCP host written in Blood: spawns your stdio MCP servers and serves every tool behind one Streamable HTTP endpoint.
 - [laserio](https://github.com/MarrowMC/laserio) by @MarrowMC — Build the unofficial LaserIO mod for Minecraft with the Marrow SDK.
+- [live.blood](https://github.com/calionauta/live.blood) by @calionauta — Typed live state codec and SSE transport for Blood servers and zero-import ui.web Wasm clients, with Native and Datastar wire formats. — Blood 0.0.26
 - [money-bot](https://github.com/drew-harris/money-bot) by @drew-harris — Practice stock trading on Discord with a simulated portfolio and Yahoo Finance prices.
 - [mqtt.blood](https://github.com/rvben/mqtt.blood) by @rvben — Exchange MQTT 3.1.1 messages using your own networking layer.
 - [mrouter](https://github.com/tedin7/mrouter) by @tedin7 — Route model requests across LoRA adapters and forward TCP connections.

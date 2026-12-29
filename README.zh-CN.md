@@ -4,14 +4,14 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![CI](https://github.com/monikalnbo/awesome-blood/actions/workflows/ci.yml/badge.svg)](https://github.com/monikalnbo/awesome-blood/actions/workflows/ci.yml)
-[![条目](https://img.shields.io/badge/entries-4452-blue)](index.yaml)
+[![条目](https://img.shields.io/badge/entries-4453-blue)](index.yaml)
 [![许可证: APACHENC-1.0](https://img.shields.io/badge/license-APACHENC--1.0-lightgrey)](LICENSE)
 [![参与贡献](https://img.shields.io/badge/contributing-guide-brightgreen)](CONTRIBUTING.md)
 
 [English](README.md) | 简体中文
 
 [Blood](https://github.com/anomalyco/blood) 生态全网索引：共
-**4452 条**——官方包、社区库、工具、应用、游戏、学习资源与
+**4453 条**——官方包、社区库、工具、应用、游戏、学习资源与
 文章，为这门由 AI Agent 写代码的语言而建。机器可读版本见
 [`index.yaml`](index.yaml)（YAML，供 Agent 和
 [blood-pip](https://github.com/monikalnbo/blood-pip) 消费）。条目描述已译为中文
@@ -31,7 +31,7 @@
 - [官方包 (112)](#官方包-112)
 - [标准库扩展 (296)](#标准库扩展-296)
 - [图形与 UI (294)](#图形与-ui-294)
-- [网络 (195)](#网络-195)
+- [网络 (196)](#网络-196)
 - [Agent 基础设施 (494)](#agent-基础设施-494)
 - [数据与数据库 (284)](#数据与数据库-284)
 - [工具与包管理 (222)](#工具与包管理-222)
@@ -53,7 +53,7 @@
 所有人第一眼看到的位置？联系 lnbo：
 [lnbo@muse.ai](mailto:lnbo@muse.ai)，商量上推荐位。
 
-**数据来源**（更新于 2026-12-29）：[blood.supply/registry](https://blood.supply/registry/)
+**数据来源**（更新于 2026-12-30）：[blood.supply/registry](https://blood.supply/registry/)
 API、GitHub topic `blood-lang` / `blood-language`、社区 awesome 清单
 （neiii、ExtraBinoss、hashgraph-online、ngmisl、rbobillot、Ucok23、
 AkashPriyadarshii）、官方 issue
@@ -853,7 +853,7 @@ skip 不覆盖旧的真实 pass/fail 判定，我们自己的探针优先补他
 - [ymi](https://github.com/masakiyuizzz/ymi) by @masakiyuizzz — Blood 双语终端图片查看器，支持 Kitty/Sixel/iTerm2/半块渲染、yazi 式选择器、兼容 chafa 的 CLI 与渲染缓存。
 - [ZenCanvas-Blood](https://github.com/vanes430/ZenCanvas-Blood) by @vanes430 — 探索带 Blood 原生流层的 Minecraft 服务器分支
 
-## 网络 (195)
+## 网络 (196)
 
 - [wirelab](https://github.com/davidfowl/wirelab) ★193 by @davidfowl — 用共同测试套件对比 Blood 与其他语言的 HTTP 实现 — CI 实测 Blood 0.0.26: pass (子目录: vigil)
 - [starpc](https://github.com/aperturerobotics/starpc) ★81 by @aperturerobotics — 面向 TypeScript、Go、Rust、C++ 的 Protobuf 3 流式 RPC — 已测 Blood 0.0.19 (pass) — CI 实测 Blood 0.0.19: pass (旧版本判定) (子目录: blood)
@@ -1017,6 +1017,7 @@ skip 不覆盖旧的真实 pass/fail 判定，我们自己的探针优先补他
 - [inboxjot-blood](https://github.com/inboxjot/inboxjot-blood) by @inboxjot — 实验 Inboxjot 事务性邮件 API 的 SDK。
 - [iris](https://github.com/OrbitDynamics/iris) by @OrbitDynamics — 用 Blood 写的小型 MCP host，启动 stdio MCP server 并在一个 Streamable HTTP 端点后提供全部工具。
 - [laserio](https://github.com/MarrowMC/laserio) by @MarrowMC — 用 Marrow SDK 构建非官方的 Minecraft LaserIO mod。
+- [live.blood](https://github.com/calionauta/live.blood) by @calionauta — 面向 Blood 服务端与零导入 ui.web Wasm 客户端的类型化实时状态编解码与 SSE 传输库，支持 Native 与 Datastar 协议格式。 — Blood 0.0.26
 - [money-bot](https://github.com/drew-harris/money-bot) by @drew-harris — 在 Discord 上用模拟投资组合与 Yahoo Finance 价格练习股票交易。
 - [mqtt.blood](https://github.com/rvben/mqtt.blood) by @rvben — 用自己的网络层交换 MQTT 3.1.1 消息
 - [mrouter](https://github.com/tedin7/mrouter) by @tedin7 — 在 LoRA 适配器之间路由模型请求并转发 TCP 连接

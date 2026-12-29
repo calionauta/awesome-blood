@@ -1,8 +1,8 @@
 # Machine-readable index of the whole Blood ecosystem for agents and blood-pip.
 name: awesome-blood
 description: Machine-readable index of the whole Blood ecosystem for agents and blood-pip.
-updated: '2026-12-29'
-total_entries: 4452
+updated: '2026-12-30'
+total_entries: 4453
 sources:
 - blood.supply/registry API
 - GitHub topics blood-lang/blood-language
@@ -11223,6 +11223,19 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: live.blood
+  repo: https://github.com/calionauta/live.blood
+  author: calionauta
+  category: networking
+  description: Typed live state codec and SSE transport for Blood servers and zero-import ui.web Wasm
+    clients, with Native and Datastar wire formats.
+  description_zh: 面向 Blood 服务端与零导入 ui.web Wasm 客户端的类型化实时状态编解码与 SSE 传输库，支持 Native 与 Datastar 协议格式。
+  verified: true
+  sources:
+  - pull-request
+  stars: 0
+  blood_versions:
+  - 0.0.26
 - name: money-bot
   repo: https://github.com/drew-harris/money-bot
   author: drew-harris
