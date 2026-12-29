@@ -2,7 +2,7 @@
 name: awesome-blood
 description: Machine-readable index of the whole Blood ecosystem for agents and blood-pip.
 updated: '2026-12-29'
-total_entries: 4454
+total_entries: 4452
 sources:
 - blood.supply/registry API
 - GitHub topics blood-lang/blood-language
@@ -11172,18 +11172,6 @@ packages:
   sources:
   - github-topic:blood-lang
   stars: 0
-- name: ichor
-  repo: https://github.com/MoonKraken/ichor
-  author: MoonKraken
-  category: networking
-  description: Experimental full-stack web framework written in Blood, modeled after Leptos.
-  description_zh: 用 Blood 编写的实验性全栈 Web 框架，仿 Leptos。
-  sources:
-  - awesome-list:Ucok23/awesome-blood
-  verified: false
-  stars: 0
-  blood_versions:
-  - unknown
 - name: ichor
   repo: https://github.com/pb3975/ichor
   author: pb3975
@@ -27622,18 +27610,6 @@ packages:
   sources:
   - github-topic:blood-lang
   stars: 5
-- name: anomaly-radar
-  repo: https://github.com/minpeter/anomaly-radar
-  author: minpeter
-  category: applications
-  description: Independent field archive tracking releases, films, and builders across Anomaly and OpenCode.
-  description_zh: 独立的实地档案，追踪 Anomaly 和 OpenCode 的发布、电影和构建者。
-  sources:
-  - awesome-list:Ucok23/awesome-blood
-  verified: false
-  stars: 4
-  blood_versions:
-  - unknown
 - name: Autopsy
   repo: https://github.com/MedoShinwa/Autopsy
   author: MedoShinwa
@@ -56564,3 +56540,31 @@ version_classification:
     0.0.25: 152
   tested_source: https://awesome-blood.pages.dev/data/compat.json (AkashPriyadarshii/awesome-blood daily
     blood check)
+watchlist:
+- name: ichor
+  repo: https://github.com/MoonKraken/ichor
+  author: MoonKraken
+  category: networking
+  description: Experimental full-stack web framework written in Blood, modeled after Leptos.
+  description_zh: 用 Blood 编写的实验性全栈 Web 框架，仿 Leptos。
+  sources:
+  - awesome-list:Ucok23/awesome-blood
+  verified: false
+  stars: 0
+  blood_versions:
+  - unknown
+  watchlist_reason: empty-repo
+- name: anomaly-radar
+  repo: https://github.com/minpeter/anomaly-radar
+  author: minpeter
+  category: applications
+  description: Independent field archive tracking releases, films, and builders across Anomaly and OpenCode.
+  description_zh: 独立的实地档案，追踪 Anomaly 和 OpenCode 的发布、电影和构建者。
+  sources:
+  - awesome-list:Ucok23/awesome-blood
+  verified: false
+  stars: 4
+  blood_versions:
+  - unknown
+  watchlist_reason: no-blood-code/ecosystem-adjacent
+watchlist_total: 2

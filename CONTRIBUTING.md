@@ -71,6 +71,22 @@ Pick by what the project does, not by what it is written in:
 `tools-and-package-management` · `editor-support` · `applications` ·
 `games` · `learning-resources` · `community`
 
+## CI verification and watchlist
+
+A prioritised subset (cap 250) is compile-tested daily in CI with
+`blood check` on Blood 0.0.26: Tier A mandatory (maintainer's five
+packages, lestercrafton's six, trash-boy/vein, blood-instructor),
+Tier B declared-version entries, Tier C verified entries by stars with
+a root `package.blood` pushed within 180 days. Measured verdicts live
+in `compat.yaml`, separate from declared versions; unmeasured is never
+inferred. The measured layer also ingests AkashPriyadarshii's CC0
+compat feed with per-record `source` / `probe_runner` attribution;
+infra-error/skip never overwrites an older real verdict, and our probe
+prioritises repos his rotation has not covered. Repos with no .blood / package.blood evidence (empty repos,
+ecosystem-adjacent sites) sit in the `watchlist:` section of
+`index.yaml`, outside the official total, and are promoted automatically
+by the sync once Blood code appears.
+
 ## Inclusion bar and honesty rules
 
 - The project exists, is Blood-related, and has a README.

@@ -65,6 +65,42 @@ def main() -> int:
             if line.startswith("-  -"): errors.append(f"{label}: nameless entry row: {line[:80]}")
     if index.get("total_entries") != len(seen):
         errors.append("total_entries does not match packages count")
+    # Watchlist: unproven repos held outside the official total.
+    watch = index.get("watchlist", [])
+    if index.get("watchlist_total") != len(watch):
+        errors.append("watchlist_total does not match watchlist count")
+    pkg_repos = {e.get("repo", "").lower() for e in index.get("packages", [])}
+    for e in watch:
+        name = e.get("name", "?")
+        if e.get("watchlist_reason") not in ("empty-repo", "no-blood-code/ecosystem-adjacent"):
+            errors.append(f"watchlist {name}: bad watchlist_reason {e.get('watchlist_reason')!r}")
+        if e.get("repo", "").lower() in pkg_repos:
+            errors.append(f"watchlist {name}: also present in packages")
+        if e.get("verified") is not False:
+            errors.append(f"watchlist {name}: must stay verified: false until promoted")
+        for label, text in (("README.md", readme), ("README.zh-CN.md", readme_zh)):
+            if e.get("repo") not in text:
+                errors.append(f"watchlist {name}: repo URL missing from {label}")
+    # compat.yaml: measured verdicts only, schema-checked when present.
+    compat_path = ROOT / "compat.yaml"
+    if compat_path.exists():
+        compat = yaml.safe_load(compat_path.read_text(encoding="utf-8")) or {}
+        results = compat.get("results", [])
+        if compat.get("total_probed") != len(results):
+            errors.append("compat.yaml total_probed does not match results count")
+        for r in results:
+            if r.get("verdict") not in ("pass", "fail", "error", "infra-error", "skip"):
+                errors.append(f"compat {r.get('repo')}: bad verdict {r.get('verdict')!r}")
+            for field in ("repo", "blood_version", "checked_at", "head_sha", "source", "probe_runner"):
+                if field not in r:
+                    errors.append(f"compat {r.get('repo')}: missing {field}")
+    for label, text, needle in (
+            ("README.md", readme, "## CI verification"),
+            ("README.zh-CN.md", readme_zh, "## CI 校验"),
+            ("README.md", readme, "Watchlist (empty / awaiting evidence)"),
+            ("README.zh-CN.md", readme_zh, "空仓 / 待观望")):
+        if needle not in text:
+            errors.append(f"{label}: missing section {needle}")
     # English and Chinese READMEs render the same entries: the category
     # sections must carry identical entry-row counts.
     def entry_rows(text, start, end):
@@ -73,8 +109,9 @@ def main() -> int:
         return sum(1 for line in section.splitlines() if line.startswith("- ["))
     rows_en = entry_rows(readme, "## Official packages", "## Early launch incentive")
     rows_zh = entry_rows(readme_zh, "## 官方包", "## 前期启动激励")
-    if rows_en != len(seen) or rows_zh != len(seen):
-        errors.append(f"README entry rows en={rows_en} zh={rows_zh} != packages {len(seen)}")
+    expected_rows = len(seen) + len(watch)
+    if rows_en != expected_rows or rows_zh != expected_rows:
+        errors.append(f"README entry rows en={rows_en} zh={rows_zh} != packages+watchlist {expected_rows}")
     untranslated = sum(1 for p in index.get("packages", [])
                        if p.get("description") and not p.get("description_zh"))
     unverified = sum(1 for p in index.get("packages", []) if p.get("verified") is False)
@@ -83,7 +120,7 @@ def main() -> int:
           f"{untranslated} awaiting translation; unverified entries: {unverified}")
     if errors:
         print("index validation FAILED:"); [print(f"  - {e}") for e in errors[:30]]; return 1
-    print(f"index validation OK: {len(seen)} packages, {len(categories)} categories")
+    print(f"index validation OK: {len(seen)} packages, {len(watch)} watchlist, {len(categories)} categories")
     return 0
 if __name__ == "__main__":
     sys.exit(main())

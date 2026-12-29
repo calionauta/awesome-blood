@@ -1,0 +1,2410 @@
+# Measured CI verdicts only. Declared versions live in index.yaml;
+# a repo absent here is unmeasured, never inferred.
+blood_version: 0.0.26
+probe: blood check (exit 0 = pass)
+sources:
+- monikalnbo/awesome-blood (scripts/probe_compat.py)
+- 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+selection_cap: 250
+total_probed: 240
+results:
+- repo: 0xCydral/blood-anything
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.19
+  checked_at: '2026-12-25T16:38:17.617Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51815502884
+  head_sha: 1d273e1a86c9efce6262492b0d7cbd6e50791410
+  subdir: examples/closest
+  verdict: pass
+  detail: 'blood check passed (exit 0) [subdir: examples/closest]'
+- repo: 0xZKnw/blood-mcp
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:04:17.698Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: 2702a27ff84b5958f9dc9c8e15d71f03f9f830fb
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: 0xZKnw/blood-metal
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:37:50.653Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: bea2805845553347b49a84c7d8587ea07be5619a
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: 0xZKnw/bloodc
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:07:12.646Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: 8d243a03420f62513ece072a543bfd4ada2068ab
+  subdir: assembly
+  verdict: fail
+  detail: 'blood check reported diagnostics (exit 1) [subdir: assembly]'
+- repo: 1uv0cean/blood-hangul
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:01:43.757Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: bccf7bfe08ef94f6460b51ddda4f678cbc5bcbe1
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: 4dwaffle/bloody-teams
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:08:20.336Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: f5ede3485231f8283bd16f09d547c925add06a19
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: 8bury/remux.blood
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:04:20.473Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: 53e06be346e71e3dc84dd6f34787a2277829c9e3
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: 8bury/sync2gether
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:03:35.542Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: 954fa267c33d4f0c474342ab052f9cbc474d8311
+  subdir: blood/relay
+  verdict: fail
+  detail: 'blood check reported diagnostics (exit 1) [subdir: blood/relay]'
+- repo: acoyfellow/spore
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.19
+  checked_at: '2026-12-25T16:37:59.852Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51815502884
+  head_sha: bf35a4127fd5bcc4ea641ea6cd54d8a6f28c59cb
+  subdir: examples/blood-warden-wasm
+  verdict: pass
+  detail: 'blood check passed (exit 0) [subdir: examples/blood-warden-wasm]'
+- repo: adityavardhansharma/bloodfiles
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.23
+  checked_at: '2026-12-26T06:52:55.917Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51911520034
+  head_sha: fd368d895938fd0aa8fe0a48a8ac48ce596272ad
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: adonm/vixen
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-27T12:00:45.632Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52104876174
+  head_sha: 1aa5b62e2a21984390d094f5b975a9986ee42cbf
+  subdir: ''
+  verdict: infra-error
+  detail: blood pkg update failed (exit 1)
+- repo: AfkaraLP/transfusion
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:37:52.058Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: 9145881bd4bd1d0b7764c7c12d9e52b991d7b66b
+  subdir: pkg/cli
+  verdict: fail
+  detail: 'blood check reported diagnostics (exit 1) [subdir: pkg/cli]'
+- repo: agilajah/vein
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:05:07.332Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: 1db4cee73c1757604aead701c3932b86e1ba63a6
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: AkashPriyadarshii/blood-croniter
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:42:38.970Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52442963589
+  head_sha: a6117dbb06ac64d5a6bb26fa9f2adb606cb0dfa4
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: AkashPriyadarshii/blood-jni-android
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:42:24.572Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52442963589
+  head_sha: 07b433730aaead0b7e1a995bb67aad9926d8cdbe
+  subdir: blood
+  verdict: pass
+  detail: 'blood check passed (exit 0) [subdir: blood]'
+- repo: AkashPriyadarshii/blood-rrule
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:42:20.574Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52442963589
+  head_sha: 8180f3e7270fa881e04c2ac5c15bcf8356a3ffe4
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: AkashPriyadarshii/setup-blood
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:01:58.838Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52437668003
+  head_sha: 09ba19e4dc30781f131f4a7201eb8b51a6a42633
+  subdir: ''
+  verdict: skip
+  detail: no package.blood manifest found
+- repo: ananjaemin/bloodpack
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:05:28.439Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: 41e4682a98e1d7d4d09339d62a531b3c1da16fc7
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: Angroys/iso8601-blood
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:34:27.818Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: c8e7a83bf478163f2344cddebbf832022bdc6846
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: Angroys/jdatetime-blood
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:34:33.546Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: c248eb56139be69b11ce87ea13130414f0860482
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: Angroys/pixelmatch-blood
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:34:37.904Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: d7ee365a4d8127bf33109855a1ee3d25fce0cd3c
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: Angroys/tinysegmenter-blood
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:34:34.637Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: ae7f29131b71f4e9f45e549052e6eecae50b8aec
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: aoprisan/ccsync
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:35:43.767Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: c5181dcec07b292f5e698d8c9e50e89883f27594
+  subdir: blood
+  verdict: fail
+  detail: 'blood check reported diagnostics (exit 1) [subdir: blood]'
+- repo: aperturerobotics/starpc
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.19
+  checked_at: '2026-12-25T16:37:57.048Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51815502884
+  head_sha: 09a6e735cdc21d3ca281c4fa87a6e8121f875194
+  subdir: blood
+  verdict: pass
+  detail: 'blood check passed (exit 0) [subdir: blood]'
+- repo: arjaythedev/twelve-dollar-server-challenge
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.19
+  checked_at: '2026-12-25T16:37:39.065Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51815502884
+  head_sha: b2a8f20fe7a09b468aecd1796794099af6b93da4
+  subdir: submissions/blood-iouring-oh-meh
+  verdict: pass
+  detail: 'blood check passed (exit 0) [subdir: submissions/blood-iouring-oh-meh]'
+- repo: artisan-build/php-blood
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:38:10.856Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: 66655f27fc4d46d70cae4e0b56ce2088f6ea271e
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: atbender/blood-kernels
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:38:01.177Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: 36c6c162ae3fc8b9bd50f2d4629a7b6778d7c4e2
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: AZGDO/PROJECTNORTH
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.23
+  checked_at: '2026-12-26T06:51:35.097Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51911520034
+  head_sha: 42da99a5d0483b9f3d252f26cebfabe32ae8ad84
+  subdir: blood/north_mm
+  verdict: pass
+  detail: 'blood check passed (exit 0) [subdir: blood/north_mm]'
+- repo: baney75/power-in-the-blood
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:05:36.173Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: ef53d23326f4892718fd668a8d6cc05d10b9ba16
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: bbarker/concur-blood
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:04:34.490Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: 66faf395e3fd7da537f806dcb34921d843ab1ff9
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: beichenmc/beichenmc
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:04:12.144Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: e10db72ec5c9cdb7f40428cdf14a8c566ec76c2d
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: bentonow/bento-blood
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:38:18.083Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: 00ff501e7004ea6852311276456ba3257ebb100d
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: bigwhite/experiments
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:03:04.156Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: 78eb97b141ed89b8e396f499534a47c4491460c9
+  subdir: blood-vs-rust/blood-demo
+  verdict: pass
+  detail: 'blood check passed (exit 0) [subdir: blood-vs-rust/blood-demo]'
+- repo: bigx333/glitched-blood
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.23
+  checked_at: '2026-12-26T15:47:08.975Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51969879768
+  head_sha: 68a6be278c03b398f99f2903345a17fd1eedc484
+  subdir: ''
+  verdict: infra-error
+  detail: blood check timed out after 180s
+- repo: bikinmotion/bloodmotion
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.23
+  checked_at: '2026-12-26T15:43:47.033Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51969879768
+  head_sha: f70aad7455d25e9c97b1abc94ad450498459db17
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: binoverfl0w/senn-waybar
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.19
+  checked_at: '2026-12-24T16:31:00.589Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51625150906
+  head_sha: e807893d427e4ff85b0d99039146e3f323e46b3c
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: binoverfl0w/sennctl
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:07:22.343Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: 79fbff24091af4099d9402fa5fcda4be7c28e1cc
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: blockgameentity/Bloody
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-27T16:15:38.111Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52135530595
+  head_sha: 9abe14fa95900f6c79b6c8bfa97e0467a6756515
+  subdir: blood/fork/pkg/snappy
+  verdict: infra-error
+  detail: 'blood check timed out after 180s [subdir: blood/fork/pkg/snappy]'
+- repo: blood-grimoire/grimoire
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:05:24.081Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: 5e207763db893a3f50680a1454de962d95772151
+  subdir: welcome
+  verdict: pass
+  detail: 'blood check passed (exit 0) [subdir: welcome]'
+- repo: blood-grimoire/mark-of-blood
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:05:07.238Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: 8bd86b5a07c4157a405aba7d5139e36b119ea4d4
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: blood-grimoire/scent-of-blood
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:05:14.041Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: 8582b610a7b8223d3152f8e4c7a9ab50986080cb
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: bndnsmth/rowboat
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.23
+  checked_at: '2026-12-26T15:43:46.824Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51969879768
+  head_sha: fbf418a9191a07e5f2b1dfbf8445d12497d7f253
+  subdir: ''
+  verdict: infra-error
+  detail: blood pkg fetch failed (exit 1)
+- repo: cagatayldzz/bcode
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:04:47.648Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: d7bda6f9fa72efcd1ff60dda9c2bd4ceca4e0227
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: cameronapak/bible-sdk
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.19
+  checked_at: '2026-12-25T16:38:00.015Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51815502884
+  head_sha: 7b4b7e4747e609b30270da43ae2b1ff3b001ef10
+  subdir: experiments/concordance
+  verdict: pass
+  detail: 'blood check passed (exit 0) [subdir: experiments/concordance]'
+- repo: carterworks/wristfeel
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:04:36.783Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: e8b6d1a7b1dae644a31d794395992e4cc8d9d904
+  subdir: src/decomp_desktop
+  verdict: fail
+  detail: 'blood check reported diagnostics (exit 1) [subdir: src/decomp_desktop]'
+- repo: caspiano/blood-cloc
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:01:47.421Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: b65da5cb50234f5cc5551c38f85827b1f4e602e3
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: Charled1/marrow
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:05:25.670Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: fc89e56825edf5b5856720ee59624512d3fe1fc6
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: codecrafters-io/build-your-own-redis
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.23
+  checked_at: '2026-12-26T06:50:15.274Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51911520034
+  head_sha: a5aa8c47ffdd11ca7833c3b7feee7db32ab8aee5
+  subdir: compiled_starters/blood
+  verdict: pass
+  detail: 'blood check passed (exit 0) [subdir: compiled_starters/blood]'
+- repo: context-dot-dev/blood-browser
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.23
+  checked_at: '2026-12-26T06:50:22.125Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51911520034
+  head_sha: 7930f96fe879378198cea02b83ea434246986418
+  subdir: ''
+  verdict: infra-error
+  detail: blood pkg update failed (exit 1)
+- repo: cortesi/blu
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:05:39.550Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: b14eac93577f4f4cd481ad9643a3b0c3d4b4ef93
+  subdir: blu/bytecode
+  verdict: fail
+  detail: 'blood check reported diagnostics (exit 1) [subdir: blu/bytecode]'
+- repo: createsomethingtoday/create-something-monorepo
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:03:58.478Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: 73a6a540d12fb5a75febf1b554fd91debf342fd9
+  subdir: ''
+  verdict: skip
+  detail: no package.blood manifest found
+- repo: CtrlSpice/otel-desktop-viewer
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:38:24.685Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: 0b6fbfdb29f921035dbd3e58cb73c26ddf8818ed
+  subdir: blood/app/otel_blood_ingest
+  verdict: fail
+  detail: 'blood check reported diagnostics (exit 1) [subdir: blood/app/otel_blood_ingest]'
+- repo: cyriltovena/leech
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:03:15.473Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: 02898b0a7dcc8a77879b403d59fce06b1958830a
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: D9theCoder/blood-dm
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.23
+  checked_at: '2026-12-26T06:52:21.286Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51911520034
+  head_sha: b7fa87d9d3f9e0f83e6c8b7ead79d40478f99c5d
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: dallas-ng/bsoup
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:05:39.892Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: e323784547791b402be4202a3bd9edc5541d2a0f
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: danielbuva/birdOS
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.23
+  checked_at: '2026-12-26T06:51:58.613Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51911520034
+  head_sha: 890ac42a2500b1638c3128cb480900207ff836b2
+  subdir: tools/parts-model
+  verdict: fail
+  detail: 'blood check reported diagnostics (exit 1) [subdir: tools/parts-model]'
+- repo: danieljvdm/dracula
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:02:50.930Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: 8407c638d6681b59e8cb1a14a8643e01f18ed2ee
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: danielwh2/dormer
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:02:53.056Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: 24a24bd0fd3aab25b9b1c88c4f294203170df4eb
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: DavideCarvalho/artery
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:06:36.546Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: f53deecd683a3f7723eb0c5134a4299909ec4a90
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: Den1zzDev/gdblood
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:38:08.950Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: 89c9829856b2e66905e11bf2f270d9ed8c895b9c
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: devteapot/bloody
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:04:18.071Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: ad80dbe2fbd55e8814b2034b6781bafce3e55097
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: DiegoCraft26/blood-bindgen
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:02:07.212Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: c884fea24710be4092e1b2a2ddb76f6be2f2538b
+  subdir: examples/cairo
+  verdict: fail
+  detail: 'blood check reported diagnostics (exit 1) [subdir: examples/cairo]'
+- repo: dinhtungdu/blood-roam
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:35:42.059Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: ''
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: dishanagalawatta/voinc
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:04:43.886Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: b69409da56740d7db399379e256384dca215a576
+  subdir: site/scripts/annotate
+  verdict: fail
+  detail: 'blood check reported diagnostics (exit 1) [subdir: site/scripts/annotate]'
+- repo: distortriver/html-sanitizer.blood
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:05:16.464Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: 897e4d7d1d9a7be28b327979046cd81ddaf3d099
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: distortriver/libphonenumber.blood
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:05:31.747Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: d472d30dbb2f56f4750c1ca764da45c76887a079
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: distortriver/telegram-bot.blood
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:06:05.808Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: 24aa111de65990f7218deca2d43e07b2ae6faad5
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: dzmitrys-dev/kardio
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:05:01.309Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: c572361cd84c224e9ec0f18545fe91e33c7ca1a5
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: dzmitrys-dev/linq-blood-lang
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:05:06.091Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: 926822affc7c17e79757aa88db5d91f0d0d959be
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: elcoosp/fibrine
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:34:16.577Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: c7985ef4a12fe00a7ef32cdfd90de635605fd84d
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: elianiva/quorum
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.19
+  checked_at: '2026-12-25T16:37:58.090Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51815502884
+  head_sha: 3c775872676e7e494957835e778210111d695694
+  subdir: packages/qmc
+  verdict: pass
+  detail: 'blood check passed (exit 0) [subdir: packages/qmc]'
+- repo: elie222/rakazo
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:04:50.719Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: 5617ba80220bc259ea858f63c9bec2d978d92245
+  subdir: ''
+  verdict: skip
+  detail: no package.blood manifest found
+- repo: em4go/erex
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:04:58.704Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: 78ab899f4b389ada1a0b24374ada7b44fc84364a
+  subdir: site/scripts/annotate
+  verdict: fail
+  detail: 'blood check reported diagnostics (exit 1) [subdir: site/scripts/annotate]'
+- repo: entrptaher/bloodstro
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.23
+  checked_at: '2026-12-26T06:53:23.931Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51911520034
+  head_sha: e03e5e30ed5aefb63e472220d100155a3139bdde
+  subdir: bloodstro/loaders
+  verdict: fail
+  detail: 'blood check reported diagnostics (exit 1) [subdir: bloodstro/loaders]'
+- repo: ericjuta/omb
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.23
+  checked_at: '2026-12-26T06:54:05.332Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51911520034
+  head_sha: 54b46ef2d847acaa8df09e6cc9f80adc95f8d528
+  subdir: packages/ca_print
+  verdict: infra-error
+  detail: 'blood check timed out after 180s [subdir: packages/ca_print]'
+- repo: ErwinPawliczek/bts
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:05:39.889Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: 97e3ead3ec8b80c4907f5388f86e45778e3a9333
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: everruns/bashkit
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.19
+  checked_at: '2026-12-25T16:37:41.943Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51815502884
+  head_sha: 1ffe628824b58291352d581a074d92bcbd44a3df
+  subdir: examples/blood/bashkit
+  verdict: pass
+  detail: 'blood check passed (exit 0) [subdir: examples/blood/bashkit]'
+- repo: fbehrens/mandelblood
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:38:04.035Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: 0c40fc703caf07420e86b6c14e32c8088e8e5ce8
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: GabeHirakawa/bloodcraft
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:05:53.609Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: a58a4184e51d86ede00cf8021e53f209d5141f2d
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: gothammm/bloodline
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.23
+  checked_at: '2026-12-26T15:44:46.823Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51969879768
+  head_sha: 05e20faf908f73d714b2c9100d96a88f6b0a1ee8
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: grisetio/blood-nix
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:03:09.629Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: 39f16cf1e8253857508411dc90cf9fdd732ca3b1
+  subdir: checks/fixtures/projects/unknown-pin
+  verdict: fail
+  detail: 'blood check reported diagnostics (exit 1) [subdir: checks/fixtures/projects/unknown-pin]'
+- repo: haalp/paint2blood
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:38:28.472Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: e1367afd7bb11707ea48ad0cde809a4866c887c5
+  subdir: examples/rust/port
+  verdict: pass
+  detail: 'blood check passed (exit 0) [subdir: examples/rust/port]'
+- repo: HarjjotSinghh/bloodmpeg
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.23
+  checked_at: '2026-12-26T06:53:46.458Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51911520034
+  head_sha: 4f21fbede94689b58493070b97339d2ff9b21195
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: heisantosh/hex
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:04:58.658Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: b8c538f81349583cc2b8ccc72a35692011a74c99
+  subdir: site/scripts/annotate
+  verdict: fail
+  detail: 'blood check reported diagnostics (exit 1) [subdir: site/scripts/annotate]'
+- repo: hyein-cbio/bless
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:07:29.123Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: 8415c5b364acaac9b2143b2b87320f409ac5f9ff
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: indexable-inc/blaze
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:03:16.558Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: f51fd6da9a3414351e5177022e3ce7cdb1a6b58e
+  subdir: compiler/tools/dev/bench/ansi-job
+  verdict: fail
+  detail: 'blood check reported diagnostics (exit 1) [subdir: compiler/tools/dev/bench/ansi-job]'
+- repo: infinitytmbots/humanize.blood
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:37:27.666Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: a59987af3b2acb91f8a9b78cb3d382761d02de80
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: inxilpro/napkin
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:07:35.888Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: 0adefe99519b0817491c4048defc6585e77ccb7c
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: irlserver/bloodbond
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:03:34.140Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: 9f415b446d2d77788b3acdc535010f2508fb6994
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: itsethandev/blood-flake
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:07:39.157Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: b8dec0b156475c29e8618276f6f6edb381272b2e
+  subdir: ''
+  verdict: skip
+  detail: no package.blood manifest found
+- repo: JackShort/venom
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:06:25.973Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: e049b001b188250bd7d72a3519a55eebb0903fbd
+  subdir: pkg/http
+  verdict: fail
+  detail: 'blood check reported diagnostics (exit 1) [subdir: pkg/http]'
+- repo: jah2488/blood-cov
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:34:47.198Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: f274597ce8184689fc1d374643c7604e841975e8
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: jamesward/easyracer
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:02:49.894Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: 892765b9964a43a948347ae758a69614b4ff2ff0
+  subdir: blood-stdlib
+  verdict: fail
+  detail: 'blood check reported diagnostics (exit 1) [subdir: blood-stdlib]'
+- repo: jkindrix/blood
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.19
+  checked_at: '2026-12-25T16:37:40.527Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51815502884
+  head_sha: 3ceccbd2d0a57d43bf6d45a197fdc90d553eddf2
+  subdir: src/selfhost
+  verdict: fail
+  detail: 'blood check reported diagnostics (exit 1) [subdir: src/selfhost]'
+- repo: jlucaso1/whatsvein
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:05:19.684Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: d967fd00014cdfed15e9aa96b555166c28925592
+  subdir: parcels/parcel9-appstate
+  verdict: pass
+  detail: 'blood check passed (exit 0) [subdir: parcels/parcel9-appstate]'
+- repo: jmeyers35/temporal-blood
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-27T16:15:52.071Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52135530595
+  head_sha: b93fcdf84abba0bc5c9058a898f7ec6d29a1c4fb
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: johnafarmer/blood-bun-wilds
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:35:02.113Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: fea58766eaa09ed5f1cef9a7171db70375eedba0
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: jonathanperis/fletch
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:05:29.455Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: 7381d9de600d62c7a832fc8578f5d61ff44dc195
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: jonstuebe/bloodtorch
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.23
+  checked_at: '2026-12-26T15:44:25.762Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51969879768
+  head_sha: 4a7fdb8f7806a62947bd56a3644237736aed1053
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: jorgehn98/lowtide
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:35:04.247Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: cb1ff193bfb51b7c9245c066047a1a27b9a39deb
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: Joseluk/bgpu
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:11:03.995Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: b8861d39cbf95a7ef74e9306b3cf249878486115
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: jrcichra/blood-os
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.23
+  checked_at: '2026-12-26T15:44:46.956Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51969879768
+  head_sha: 9329869d256135e5d76077d8ed10cca7a790f7fe
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: juanbeniteza/blood-docs
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:35:01.008Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: c2bf80d6b25b11553a27853ae7544bca95c93079
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: juancgarza/khartoum
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:04:11.471Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: 3bf86c0edbd2b6df50b52c4e4b20dfedc42bfed6
+  subdir: vault
+  verdict: pass
+  detail: 'blood check passed (exit 0) [subdir: vault]'
+- repo: juanpimg/blood.3d
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.23
+  checked_at: '2026-12-26T15:45:19.794Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51969879768
+  head_sha: a0d8d5c2b28d4282dc57dcfb1ce787cffc90c255
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: just-be-dev/game-engine
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:06:24.067Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: 6b62275c561026ea47e307b23a497dea2233996b
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: Kevin-Mok/bssh
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.23
+  checked_at: '2026-12-26T15:45:09.839Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51969879768
+  head_sha: ba74dd8271f3b653849942e4c984fb1e622bc953
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: kkondaurov/rebound
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:07:38.170Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: dda98ede495e9864e20ffb2e3a3846547a121692
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: komplexkonjugat/blood-oath
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:05:01.849Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: eb0e50d614dbd8d2972611d0cee39e84217b0a90
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: Kyza/blood-i18n
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:35:02.276Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: edc62affe871b78c5a93c479299f93196aa46677
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: lassejlv/blood-blender
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.23
+  checked_at: '2026-12-26T06:50:48.642Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51911520034
+  head_sha: de04e5c7417ca52e3402400679fbc059c57d122d
+  subdir: pkg/mask
+  verdict: infra-error
+  detail: blood pkg fetch failed (exit 1)
+- repo: lassejlv/skills
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.23
+  checked_at: '2026-12-26T06:50:36.463Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51911520034
+  head_sha: 6e9f34c593324da8acaef5bec2018f4767525301
+  subdir: skills/bloodbath/examples/tui-counter
+  verdict: pass
+  detail: 'blood check passed (exit 0) [subdir: skills/bloodbath/examples/tui-counter]'
+- repo: lednhatkhanh/vein
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:05:59.025Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: 311be811bf2a4a529ad2a205fb57094cda3d51d3
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: LegacyCodeHQ/vscode-blood
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:34:33.060Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: ed220c49b0a85a58952a94d5845310b83c27a896
+  subdir: docs/demo
+  verdict: pass
+  detail: 'blood check passed (exit 0) [subdir: docs/demo]'
+- repo: lestercrafton/blood-cassette
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T10:43:14Z'
+  run_url: ''
+  head_sha: 2830bd1186846b80f28300d37ca6cf8f6e3f5599
+  has_package_blood: false
+  verdict: pass
+  detail: 'ok: check'
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+- repo: lestercrafton/blood-route
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:33:54.592Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: cccfb3519d4c7cb6bd7948a69664f72049ae7e79
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: LevitateOS/bloodloss
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:33:58.258Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: 30973e2e807cc26bfdb71c17fa70fb91f561a48e
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: luiscleto/bloodsweeper
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:08:03.784Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: b537bfec90c878eb32379e59a67eb58051fdcab2
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: luisfelipeluis49/blood-pdf
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:03:09.131Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: 0045b4415e4fe9752ac2b20e8595c709f93cd54b
+  subdir: webp
+  verdict: pass
+  detail: 'blood check passed (exit 0) [subdir: webp]'
+- repo: luizsdev/BloodKit
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:05:05.525Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: 03eee9139dd9b14357ef4d14163bedb2090110ba
+  subdir: packages/ByteFind
+  verdict: pass
+  detail: 'blood check passed (exit 0) [subdir: packages/ByteFind]'
+- repo: lusor-ai/lusor
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:03:04.720Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: 72382e6a6a9cf9d1f983e873f8b79cf5c8e29c6e
+  subdir: experimental/lusor-blood
+  verdict: pass
+  detail: 'blood check passed (exit 0) [subdir: experimental/lusor-blood]'
+- repo: luxus/bargain_poe2
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.19
+  checked_at: '2026-12-25T16:38:15.835Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51815502884
+  head_sha: ''
+  subdir: ''
+  verdict: infra-error
+  detail: git clone failed (exit 128)
+- repo: manarone/bluau-lang
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:04:34.854Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: aa941abd34a8f05df127202d8dabf7e66ce286e7
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: MarrowMC/marrow
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:09:46.880Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: b70f62bde990a06a4c751e063871f7f8643085a9
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: maximilianpw/rex-blood
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:05:48.295Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: c0453cbd8af1ebf9941ecc6812a1fd1a07ffe4d0
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: mikketa/Crimson
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:03:56.366Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: 43868ff34c44695f8bd08f24a21d1a696a03afa2
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: mizchi/blood_libs
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:35:46.189Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: f2451baa645f1622834b5a1f08140c262d58a78f
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: MoizIbnYousaf/marketing-cli
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.23
+  checked_at: '2026-12-26T06:50:29.324Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51911520034
+  head_sha: f245f865a34f50c5fc2f3e7f1f3d3a9c7cf113b8
+  subdir: blood/server
+  verdict: fail
+  detail: 'blood check reported diagnostics (exit 1) [subdir: blood/server]'
+- repo: monikalnbo/blood-kit
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T10:43:12Z'
+  run_url: ''
+  head_sha: d3066de36ebd6948d4447a68326cf2825e5a7215
+  has_package_blood: true
+  verdict: pass
+  detail: 'ok: check'
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+- repo: MoonKraken/ichor
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T10:43:19Z'
+  run_url: ''
+  head_sha: HEAD
+  has_package_blood: false
+  verdict: error
+  detail: no .blood files in tree
+  source: monikalnbo/awesome-blood (scripts/probe_compat.py)
+  probe_runner: monikalnbo/awesome-blood probe.yml
+- repo: mvanhorn/agent-tincan
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:35:01.011Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: f210fe1181b3f5f22bc29457675eb8ea5c6fd63a
+  subdir: blood
+  verdict: pass
+  detail: 'blood check passed (exit 0) [subdir: blood]'
+- repo: Mvrxel/bloody-mrkdwn
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:08:09.783Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: c331d9c3b86d02552e31636e983ff8c7ad5bcec2
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: mweinbach/agent-coworker
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:02:43.438Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: c343d373ab116d517284232d84f8bbd32b03616d
+  subdir: blood/system_fonts
+  verdict: fail
+  detail: 'blood check reported diagnostics (exit 1) [subdir: blood/system_fonts]'
+- repo: mwyywm/dual-box
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:35:28.167Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: 01ecfd45f6f7f93e3bcbd340da749f672972c3e7
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: natalie-o-perret/blood-libs
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.23
+  checked_at: '2026-12-26T15:45:47.601Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51969879768
+  head_sha: 675d7f6294f96d1bcc2cd0f6031e340e61830486
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: nazeeh111/blood-anything
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:09:21.314Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: 0234a75a9fcd7a7a0b837d7ec5cc151b1dc1a836
+  subdir: tests/probe
+  verdict: pass
+  detail: 'blood check passed (exit 0) [subdir: tests/probe]'
+- repo: nearbycoder/bloodcraft
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:08:50.334Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: 735e0beff10a8e5f8635bc85bbfbd07d5775c34b
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: nearbycoder/node-pirate
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.19
+  checked_at: '2026-12-25T16:38:25.466Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51815502884
+  head_sha: 0fb0bd4818fe1b56bb881873b23093cb8c684352
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: nearbycoder/vampi
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:09:06.636Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: 892d439c231a067d4d5845cd72b8daf1f7b959ec
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: neotales/blood
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:36:11.361Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: 7d077c26edac024216326ca0932d6540991a9480
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: Ness-alt/bloodmark
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:06:09.611Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: 2f8af5f6e1c8d2f468337fbba3205a9e6e01399f
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: ngutman/diskpulse
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.19
+  checked_at: '2026-12-25T16:38:06.143Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51815502884
+  head_sha: 122b677365e32a73e443b9c65dec88ac34e7e985
+  subdir: BloodCore
+  verdict: pass
+  detail: 'blood check passed (exit 0) [subdir: BloodCore]'
+- repo: nicolasLuduena/envbro
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:08:13.521Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: a1c7a99fe7e7e648563fb40e5165bbe0ea14786a
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: normalityco/oil
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:35:50.989Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: e9c0e8143504c4e2be9384ab7d1823d7c62ded69
+  subdir: apps/btoml
+  verdict: fail
+  detail: 'blood check reported diagnostics (exit 1) [subdir: apps/btoml]'
+- repo: notationlabs/durable
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:06:44.477Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: 8b41cfa82e28bbeb806c6c54aa12f06ba13e5185
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: obviyus/pong
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.19
+  checked_at: '2026-12-25T16:38:51.027Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51815502884
+  head_sha: 64444bd8bc1ead7891357450aac7cac7bf3932f7
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: ohernandezdev/pdfblood
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:34:10.166Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: b9cd90d238f33b6b17479e1c03d9a5ad59a2ecb7
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: oieduardorabelo/bloodgraph
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.19
+  checked_at: '2026-12-24T16:32:00.086Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51625150906
+  head_sha: af0fbf31b3c399894569c78ce651cd017710206c
+  subdir: ''
+  verdict: infra-error
+  detail: blood pkg fetch failed (exit 1)
+- repo: OneNoted/blood-apogee
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:08:04.401Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: e3a6375538aaa8687128504760788d64f572e14b
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: OneNoted/blood-atoll
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.19
+  checked_at: '2026-12-24T16:32:16.314Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51625150906
+  head_sha: b24d72b2b840f3f050b461e25dfe90e38ca131b5
+  subdir: ''
+  verdict: infra-error
+  detail: blood pkg fetch failed (exit 1)
+- repo: OneNoted/blood-bonk
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:08:30.715Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: 3924fd1c6590a6a2db35df9c23aa78159a265962
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: OneNoted/blood-cartograph
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.19
+  checked_at: '2026-12-24T16:32:27.405Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51625150906
+  head_sha: 91d113c3e9481c72983021e182aae179a6fff82a
+  subdir: ''
+  verdict: infra-error
+  detail: blood pkg fetch failed (exit 1)
+- repo: OneNoted/blood-daybook
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.19
+  checked_at: '2026-12-24T16:32:31.210Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51625150906
+  head_sha: 8112ac899acd232b409ffdd283f89f71c88c1537
+  subdir: ''
+  verdict: infra-error
+  detail: blood pkg fetch failed (exit 1)
+- repo: OneNoted/blood-etch
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.19
+  checked_at: '2026-12-24T16:32:33.341Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51625150906
+  head_sha: d746227f83a995c7a9b14c931d9dedb99e4a6e13
+  subdir: ''
+  verdict: infra-error
+  detail: blood pkg fetch failed (exit 1)
+- repo: OneNoted/blood-farad
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.19
+  checked_at: '2026-12-24T16:32:39.928Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51625150906
+  head_sha: 677012ff373d88a466bbee1b2245b5054739fe27
+  subdir: ''
+  verdict: infra-error
+  detail: blood pkg fetch failed (exit 1)
+- repo: OneNoted/blood-firefly
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.19
+  checked_at: '2026-12-24T16:33:05.337Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51625150906
+  head_sha: 02a15a133fc4882a8e97509a6d041d023787643f
+  subdir: ''
+  verdict: infra-error
+  detail: blood pkg fetch failed (exit 1)
+- repo: OneNoted/blood-folio
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.19
+  checked_at: '2026-12-24T16:32:41.840Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51625150906
+  head_sha: e4acdf9f832408872f35dd86d309bd623ec6b340
+  subdir: ''
+  verdict: infra-error
+  detail: blood pkg fetch failed (exit 1)
+- repo: OneNoted/blood-fulcrum
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:08:23.104Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: 304f84edf540ddd70368add9d241aa980e593cc4
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: OneNoted/blood-galley
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.19
+  checked_at: '2026-12-24T16:32:45.253Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51625150906
+  head_sha: 0dcf35c3f75531a6153b4f1036ab3d08fe976e4f
+  subdir: ''
+  verdict: infra-error
+  detail: blood pkg fetch failed (exit 1)
+- repo: OneNoted/blood-groove
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:08:42.566Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: 028c9f62e507dbaa78f8b328c79196a9de65fd4c
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: OneNoted/blood-hearth
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.19
+  checked_at: '2026-12-24T16:32:55.615Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51625150906
+  head_sha: 6ec1bc74ebc5d9f573d4a819cee1e86ae320152c
+  subdir: ''
+  verdict: infra-error
+  detail: blood pkg fetch failed (exit 1)
+- repo: OneNoted/blood-kestrel
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.19
+  checked_at: '2026-12-24T16:32:57.528Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51625150906
+  head_sha: afe08ec85d804d430d5aa6c0b95a8467001747e8
+  subdir: ''
+  verdict: infra-error
+  detail: blood pkg fetch failed (exit 1)
+- repo: OneNoted/blood-lantern
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.19
+  checked_at: '2026-12-24T16:33:02.839Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51625150906
+  head_sha: c02ec1ad26a9b2069f16a1e9cd27200bb7fc838a
+  subdir: ''
+  verdict: infra-error
+  detail: blood pkg fetch failed (exit 1)
+- repo: OneNoted/blood-lode
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.19
+  checked_at: '2026-12-24T16:33:14.217Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51625150906
+  head_sha: c117c8109c2981a1f4712e4184a198a6f6046a30
+  subdir: ''
+  verdict: infra-error
+  detail: blood pkg fetch failed (exit 1)
+- repo: OneNoted/blood-nightjar
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.19
+  checked_at: '2026-12-25T16:36:03.691Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51815502884
+  head_sha: cce16746e38c8eaaec8d975801a8c77762bfbbc2
+  subdir: ''
+  verdict: infra-error
+  detail: blood pkg fetch failed (exit 1)
+- repo: OneNoted/blood-optic
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.19
+  checked_at: '2026-12-25T16:36:04.162Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51815502884
+  head_sha: b97100fb5512e7ae70db902cd5b0859035a5f899
+  subdir: ''
+  verdict: infra-error
+  detail: blood pkg fetch failed (exit 1)
+- repo: OneNoted/blood-quarry
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.19
+  checked_at: '2026-12-25T16:36:04.210Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51815502884
+  head_sha: 6a971504d913092117b6c2e55e60391c5e3f35da
+  subdir: ''
+  verdict: infra-error
+  detail: blood pkg fetch failed (exit 1)
+- repo: OneNoted/blood-ridgeline
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:08:32.912Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: 325918d9b4e377e4b036308cd01d329dcd3c5296
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: OneNoted/blood-rivet
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:08:39.411Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: 5e0773db072a6c9b1e068a2fb2389ce8729e8e69
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: OneNoted/blood-shuttle
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:08:46.363Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: bade83d9b6c4eca3d9d36f4123eda5297a2bb98b
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: OneNoted/blood-soundloom
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.19
+  checked_at: '2026-12-25T16:36:20.007Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51815502884
+  head_sha: ba2d29598d341435d62855ae0891e3c56e465ffd
+  subdir: ''
+  verdict: infra-error
+  detail: blood pkg fetch failed (exit 1)
+- repo: OneNoted/blood-spruce
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.19
+  checked_at: '2026-12-25T16:36:17.405Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51815502884
+  head_sha: a833531a081e96fbd9f00fd1873db88e98f73771
+  subdir: ''
+  verdict: infra-error
+  detail: blood pkg fetch failed (exit 1)
+- repo: OneNoted/blood-strata
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.19
+  checked_at: '2026-12-25T16:36:21.108Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51815502884
+  head_sha: 3c01d72fa63f3113047b3d5f54eb0f588bcd3a95
+  subdir: ''
+  verdict: infra-error
+  detail: blood pkg fetch failed (exit 1)
+- repo: oorestisime/type-o
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:37:52.836Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: b00f02506e10f2ee028bcda2f06c4b6ded5f6430
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: OpenAgentsInc/openagents
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:02:53.773Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: f27ebab72141fee83df00db7511ce8b602a5b9da
+  subdir: ''
+  verdict: skip
+  detail: no package.blood manifest found
+- repo: Operation-Leyline/crucible-blood
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-27T11:57:27.110Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52104876174
+  head_sha: 4742b175e8105fd8303946e21541f357a843aefc
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: orkuhh/bloodrdp
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.19
+  checked_at: '2026-12-25T16:36:19.879Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51815502884
+  head_sha: 3c1dd1699f8fbdb6b59e4eaf94c9bf25fbf91a54
+  subdir: ''
+  verdict: infra-error
+  detail: blood pkg fetch failed (exit 1)
+- repo: OxFrancesco/blotion
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:09:02.481Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: 0ceb18a1d53da0a4cc0bb6bebe21515fe48d23ac
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: OxFrancesco/scar
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:05:21.975Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: 0ceb18a1d53da0a4cc0bb6bebe21515fe48d23ac
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: pauldix/blood_sql
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:37:29.987Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: fdb533d9c35adb280df31eb5ca0d900273d297cf
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: pc-style/ichor
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:36:46.150Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: 9efb932d4f88be216b8a9cb5e2cda08fb62915f7
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: pcstyleorg/bloody-markitdown
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:36:22.121Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: 0ac866327d220d85d7779438d7e86d95d9691a00
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: PierreZ/blood-foundationdb
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-27T11:57:47.564Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52104876174
+  head_sha: 01d1abeced2defc3d47d007c1d751881b27666c5
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: postshiba/postshiba-blood
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:09:18.419Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: 98423758afecb50203f086d0c45067fa8d963a0a
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: PranshuBasak/Traylit
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:36:08.046Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: 4d74edcd401357b94fdb07a81a35c09c74a1be01
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: praveenperera/bloodground
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:08:57.184Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: b1ba41883f7ae3997e868830ff1619cc62bee987
+  subdir: blood-graph-audit
+  verdict: pass
+  detail: 'blood check passed (exit 0) [subdir: blood-graph-audit]'
+- repo: QAInsights/blood-jmeter-poc
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:02:22.309Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: 760ef0fb7f55ad0a6a0e3e0987a5fdd18b848649
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: r5n-labs/vscode-extensions
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:36:02.938Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: 36b89993a070679e0277c62c306a69d9e7934b88
+  subdir: extensions/vscode-blood/integration/workspace/second
+  verdict: fail
+  detail: 'blood check reported diagnostics (exit 1) [subdir: extensions/vscode-blood/integration/workspace/second]'
+- repo: RahilBhavan/bloodbox
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:06:07.272Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: bf705abec1ea824e9ba5b3399cf25a16183d3f92
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: rassul-red/napkin-canvas
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:05:28.944Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: dbd36b0020a673338dbf359fd04d253b15a4b7ef
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: raufimusaddiq/soundloop
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:36:24.330Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: 38b3965636435772d17bd09b50046b282ee75f3c
+  subdir: blood/visual
+  verdict: fail
+  detail: 'blood check reported diagnostics (exit 1) [subdir: blood/visual]'
+- repo: raythurman2386/blood-wikilink
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:09:11.439Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: 92504e06da6a3aa7bcfb4bcf1ed1bc25eca8f201
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: raythurman2386/muninn-vault-lint
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:09:04.001Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: 8a28cdbfbf87060be3b808f44b8430f238f77f3c
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: riccardomerolla/blood-replay
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:38:37.690Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: ce1e41e147ca0ff76ecccf6d302c96eceebdc441
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: robzilla1738/blood-transfusion
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:02:14.266Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: f24e7a22d3384f22dbf46c682a323a1b9dcabf01
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: RoiSoleil/eripgrep
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:02:00.893Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: dea70d973a2a764c07ae0c5fb216984ebb30ee7c
+  subdir: ''
+  verdict: skip
+  detail: no package.blood manifest found
+- repo: ryuzcorp/blade
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.23
+  checked_at: '2026-12-26T06:50:39.533Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51911520034
+  head_sha: d8e963aec851f74e176fa20b94e871f01e23f8db
+  subdir: ''
+  verdict: infra-error
+  detail: blood pkg fetch failed (exit 1)
+- repo: saeedvaziry/pipedown
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:01:57.851Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: 5b11e75945260723d2b74aebb7a3d72d417b58f5
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: SamuelMcClanahan/LocalFlow-iOS
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:36:49.359Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: d14753c2c683d51f45e329f83d6c41e9d1c86816
+  subdir: site/scripts/annotate
+  verdict: fail
+  detail: 'blood check reported diagnostics (exit 1) [subdir: site/scripts/annotate]'
+- repo: satyakwok/runut
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:35:43.027Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: bf8c57e3bcac4b04fea07011b04029fb15daf3df
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: sbking/forkscript
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:36:10.207Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: b085b5efec574e002dd1973083acd4244a4578c9
+  subdir: blood/psychoscript-cli
+  verdict: fail
+  detail: 'blood check reported diagnostics (exit 1) [subdir: blood/psychoscript-cli]'
+- repo: sebday/evoplayer
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:37:10.237Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: 4883931258c74f0f8d966cf85225020dedba2219
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: ShareX/ShareX-Blood
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:07:36.429Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: 1667055a2f8b174471774adbe3b178749fd96f16
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: shinokamix/bloodtok
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:06:15.320Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: c55893576444f5426ba7626933ec1479b41e5c27
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: sidpremkumar/clawban
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:06:59.424Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: 9f019c6e5e5426152f77ab120ebd6a41c084e5ee
+  subdir: blood/recover/beside
+  verdict: fail
+  detail: 'blood check reported diagnostics (exit 1) [subdir: blood/recover/beside]'
+- repo: Siemko/uap-blood
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:02:42.434Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: 63da48a389ea7472069527cd31a95c384b9ccb68
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: SifG22-Team/fragua
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-27T11:58:19.297Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52104876174
+  head_sha: 482dcc6f0f51bdbebc93c66e3a0ac383aeaf0b8e
+  subdir: bench/blood
+  verdict: pass
+  detail: 'blood check passed (exit 0) [subdir: bench/blood]'
+- repo: simciudev/blood-mail
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:01:55.099Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: 52da752e1b97c0a2bb5c1418c8a6371777d36d67
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: six-tech/BAdk
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:05:18.940Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: dca59d435d7423b19f0780152b0fa855e4d87f00
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: six-tech/BJs
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-27T11:58:33.842Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52104876174
+  head_sha: 6ee3ae52edaad05aef220ebb5351d0d4ce837b3b
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: slb350/sanguine
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.19
+  checked_at: '2026-12-25T16:37:13.232Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51815502884
+  head_sha: 99ec95b3d3f054e6ecb7f6d10ecdb668257b0f16
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: snkh0111/BloodModel
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:35:21.759Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: 92642a50305d6a434c08e70fd6b1d3abd9768ccd
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: southpolesteve/first-blood
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:02:23.962Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: 60251224cf674bb407e161f469790809091fe226
+  subdir: app
+  verdict: pass
+  detail: 'blood check passed (exit 0) [subdir: app]'
+- repo: spacemandev-git/bones-games-engine
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:37:41.237Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: f7b737521dd5558f94588f183bf20d7a9a57db25
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: sw1ftin/sangui
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:06:22.899Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: 537bcbeafda5fd5738734f1b71046f1ecea6c675
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: Sygix/CleanX
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:36:31.490Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: d9098d4201f4beb47e6fd7e166bc94ad818ba406
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: tedin7/blood-sentencepiece
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:36:32.402Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: c5b2d4ae95454d2b9f1398abcc9560b3dfbc011c
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: terror/ichor
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:02:34.555Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: 7e2d45b4808f40cb87e7e7a9bd92db3be0d152bb
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: thevilledev/blood-incantation
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:06:53.695Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: 622396fc21560397f68e53954e755a32f54d70dd
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: thevilledev/blood-ontology
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:07:04.285Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: f937b465f3ade956f0fd265fcb7989f1b9eed4b1
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: third774/violet-blood
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:02:17.681Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: f33ec8e0a860f3c3915d923cad032fd1f24c1605
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: tobiasfoerg/blood-kit
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:07:19.799Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: d2773ed56c4dd70b23b360473b8223bbf4c62fd2
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: uhvesta/bloodcode
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:37:21.092Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: 9d45a9ed04a3d2e08d440c18f4710c9ec008d3de
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: uinaf/recall
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:36:42.098Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: 133dd4e0c7e032da2d38aeb1088c4edb30cdc016
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: vjeux/stlaplus
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:38:50.434Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: a610e1d4e7740d89213ead9ecfcbe8edff2cb1c6
+  subdir: cpp/z3
+  verdict: pass
+  detail: 'blood check passed (exit 0) [subdir: cpp/z3]'
+- repo: voidfab/bloodmagic
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.23
+  checked_at: '2026-12-26T06:51:49.847Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/51911520034
+  head_sha: 37de149122b662c9ba840865568a1a6671dea3df
+  subdir: ''
+  verdict: infra-error
+  detail: blood pkg update failed (exit 1)
+- repo: voidfab/bloodstream
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:40:38.801Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: a70a6dec17f2a5eb84d057070be03628e291193b
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: wcygan/bloodhound
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T03:07:03.036Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52438027979
+  head_sha: 87ac4c86bee30455a8d7c6f942383559793a7160
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: wmclendon/btraceroute
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-27T11:59:28.270Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52104876174
+  head_sha: 7bbd7a03d96fb14ad73ca3f36c7ef7b4ce708729
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: xirothedev/vessel
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:37:03.542Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: 9859f1bea4706088383c10f37b2f61db868d1046
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: yuseferi/blood-actionlint
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:05:47.459Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: 43f8e2e994b3d6c5e8f4aeeb7733ba1bb2ead402
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: yuseferi/blood-contrib
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:05:36.743Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: 09fefbc6ecaa6a2401dad9bd99e42ed51cbd7a31
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: yuseferi/blood-hadolint
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:05:51.482Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: 955b49eb710eaddb5e92f74890dcae078421f9b0
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: yuseferi/blood-load
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:06:10.343Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: 4bd9eb36d403dea1ddde2db9e19b37d5237efd65
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: yuseferi/blood-lychee
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.25
+  checked_at: '2026-12-28T20:06:10.462Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52374432453
+  head_sha: e9098725a2fb66f67afec1ede970c0e3d9f381a6
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: yuseferi/blood-repocheck
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:34:19.795Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: ed8755f43b23e8e8fda8842d9f817bd4459ffb6e
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: yuseferi/blood-watchexec
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:34:15.890Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: 360b52cb149a6ec3199ff063f49af61ccb0e5ad9
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: ZainW/dearly
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:37:13.284Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: 047d67f2f4579110503cc2f2b357adcb74e6c932
+  subdir: ''
+  verdict: fail
+  detail: blood check reported diagnostics (exit 1)
+- repo: zaydiscold/gyrase
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:37:21.085Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: c62ec4b7cf15ad0a8bd89f1527db2ad7bf99152f
+  subdir: ''
+  verdict: pass
+  detail: blood check passed (exit 0)
+- repo: zupat/related_post_gen
+  source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
+  probe_runner: AkashPriyadarshii/awesome-blood compat probe
+  blood_version: 0.0.26
+  checked_at: '2026-12-29T02:37:39.808Z'
+  run_url: https://github.com/AkashPriyadarshii/awesome-blood/actions/runs/52433975615
+  head_sha: 0284f6b98715783eed71d1c832c1ca2037e48e08
+  subdir: blood_con
+  verdict: pass
+  detail: 'blood check passed (exit 0) [subdir: blood_con]'
