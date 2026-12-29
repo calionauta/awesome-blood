@@ -6872,6 +6872,7 @@ packages:
   - 0.0.23
   - 0.0.24
   - 0.0.25
+  - 0.0.26
   verified: true
   sources:
   - github-topic:blood-lang
@@ -14038,6 +14039,7 @@ packages:
   - 0.0.23
   - 0.0.24
   - 0.0.25
+  - 0.0.26
   verified: true
   sources:
   - github-topic:blood-lang
@@ -14216,6 +14218,7 @@ packages:
   - 0.0.23
   - 0.0.24
   - 0.0.25
+  - 0.0.26
   verified: true
   sources:
   - github-topic:blood-lang
@@ -14429,6 +14432,7 @@ packages:
   - 0.0.23
   - 0.0.24
   - 0.0.25
+  - 0.0.26
   verified: true
   sources:
   - github-topic:blood-lang
@@ -22544,6 +22548,7 @@ packages:
   - 0.0.23
   - 0.0.24
   - 0.0.25
+  - 0.0.26
   verified: true
   sources:
   - github-topic:blood-lang
@@ -54756,6 +54761,7 @@ version_classification:
     0.0.24: 5
     0.0.25: 6
     unknown: 4296
+    0.0.26: 5
   tested_counts:
     0.0.19: 32
     0.0.23: 37
