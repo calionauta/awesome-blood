@@ -942,13 +942,14 @@ results:
   source: monikalnbo/awesome-blood (scripts/probe_compat.py)
   probe_runner: monikalnbo/awesome-blood probe.yml
   blood_version: 0.0.26
-  checked_at: '2026-12-29T10:50:29Z'
-  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52504552661
+  checked_at: '2026-12-29T10:53:05Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52504972860
   head_sha: b7b5bda03d4fda1bd4eca28c291c3304890bd07a
-  has_package_blood: false
+  has_package_blood: true
+  subdir: blood
   verdict: fail
-  detail: 'error: no Blood workspace or package found in /tmp/blood-probe-q4s9jfce/repo (no workspace.blood
-    or package.blood); pass --db DIR to read a stored branch'
+  detail: 'error: package.lock: `http` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
+    for toolchain 0.0.26; run blood pkg update)'
   tier: B-declared
 - repo: jkindrix/blood
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
@@ -1164,10 +1165,11 @@ results:
   source: monikalnbo/awesome-blood (scripts/probe_compat.py)
   probe_runner: monikalnbo/awesome-blood probe.yml
   blood_version: 0.0.26
-  checked_at: '2026-12-29T10:50:26Z'
-  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52504552661
+  checked_at: '2026-12-29T10:53:22Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52504972860
   head_sha: 2830bd1186846b80f28300d37ca6cf8f6e3f5599
-  has_package_blood: false
+  has_package_blood: true
+  subdir: core
   verdict: pass
   detail: 'ok: check'
   tier: A-mandatory
@@ -1175,10 +1177,11 @@ results:
   source: monikalnbo/awesome-blood (scripts/probe_compat.py)
   probe_runner: monikalnbo/awesome-blood probe.yml
   blood_version: 0.0.26
-  checked_at: '2026-12-29T10:50:50Z'
-  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52504552661
+  checked_at: '2026-12-29T10:53:02Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52504972860
   head_sha: 9a7c7a701b15a99a863e99a95d83cf5f9d12eedf
-  has_package_blood: false
+  has_package_blood: true
+  subdir: cli
   verdict: pass
   detail: 'ok: check'
   tier: A-mandatory
@@ -1186,10 +1189,11 @@ results:
   source: monikalnbo/awesome-blood (scripts/probe_compat.py)
   probe_runner: monikalnbo/awesome-blood probe.yml
   blood_version: 0.0.26
-  checked_at: '2026-12-29T10:50:26Z'
-  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52504552661
+  checked_at: '2026-12-29T10:53:06Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52504972860
   head_sha: 82dca151b1dec1b994f3c9b46ed117ed01ed921e
-  has_package_blood: false
+  has_package_blood: true
+  subdir: cli
   verdict: pass
   detail: 'ok: check'
   tier: A-mandatory
@@ -1197,10 +1201,11 @@ results:
   source: monikalnbo/awesome-blood (scripts/probe_compat.py)
   probe_runner: monikalnbo/awesome-blood probe.yml
   blood_version: 0.0.26
-  checked_at: '2026-12-29T10:50:45Z'
-  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52504552661
+  checked_at: '2026-12-29T10:53:03Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52504972860
   head_sha: 8d8bf965620f978dfe035f6b52bef92ff1e2931e
-  has_package_blood: false
+  has_package_blood: true
+  subdir: cli
   verdict: pass
   detail: 'ok: check'
   tier: A-mandatory
@@ -1208,10 +1213,11 @@ results:
   source: monikalnbo/awesome-blood (scripts/probe_compat.py)
   probe_runner: monikalnbo/awesome-blood probe.yml
   blood_version: 0.0.26
-  checked_at: '2026-12-29T10:50:28Z'
-  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52504552661
+  checked_at: '2026-12-29T10:53:08Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52504972860
   head_sha: 5fe89be277cde46f89501d2f9964050bca5095cd
-  has_package_blood: false
+  has_package_blood: true
+  subdir: core
   verdict: pass
   detail: 'ok: check'
   tier: A-mandatory
@@ -1219,10 +1225,11 @@ results:
   source: monikalnbo/awesome-blood (scripts/probe_compat.py)
   probe_runner: monikalnbo/awesome-blood probe.yml
   blood_version: 0.0.26
-  checked_at: '2026-12-29T10:50:28Z'
-  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52504552661
+  checked_at: '2026-12-29T10:53:06Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52504972860
   head_sha: 94c101cb13e5aba438b8709fc52fdf190de83558
-  has_package_blood: false
+  has_package_blood: true
+  subdir: cli
   verdict: pass
   detail: 'ok: check'
   tier: A-mandatory
@@ -1350,10 +1357,11 @@ results:
   source: monikalnbo/awesome-blood (scripts/probe_compat.py)
   probe_runner: monikalnbo/awesome-blood probe.yml
   blood_version: 0.0.26
-  checked_at: '2026-12-29T10:50:29Z'
-  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52504552661
+  checked_at: '2026-12-29T10:53:05Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52504972860
   head_sha: 6c43e5f689565017ad950bd8936c31a1a13a0b8e
   has_package_blood: true
+  subdir: ''
   verdict: pass
   detail: 'ok: check'
   tier: A-mandatory
@@ -1361,10 +1369,11 @@ results:
   source: monikalnbo/awesome-blood (scripts/probe_compat.py)
   probe_runner: monikalnbo/awesome-blood probe.yml
   blood_version: 0.0.26
-  checked_at: '2026-12-29T10:50:45Z'
-  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52504552661
+  checked_at: '2026-12-29T10:53:04Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52504972860
   head_sha: bd56c2c21f4de3ee58b7c84627de8887c0a882b1
   has_package_blood: true
+  subdir: ''
   verdict: pass
   detail: 'ok: check'
   tier: A-mandatory
@@ -1372,10 +1381,11 @@ results:
   source: monikalnbo/awesome-blood (scripts/probe_compat.py)
   probe_runner: monikalnbo/awesome-blood probe.yml
   blood_version: 0.0.26
-  checked_at: '2026-12-29T10:50:27Z'
-  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52504552661
+  checked_at: '2026-12-29T10:53:08Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52504972860
   head_sha: d3066de36ebd6948d4447a68326cf2825e5a7215
   has_package_blood: true
+  subdir: ''
   verdict: pass
   detail: 'ok: check'
   tier: A-mandatory
@@ -1383,10 +1393,11 @@ results:
   source: monikalnbo/awesome-blood (scripts/probe_compat.py)
   probe_runner: monikalnbo/awesome-blood probe.yml
   blood_version: 0.0.26
-  checked_at: '2026-12-29T10:50:27Z'
-  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52504552661
+  checked_at: '2026-12-29T10:53:05Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52504972860
   head_sha: 2dc0414cc5202658a6cbdc99545cf111ef200643
   has_package_blood: true
+  subdir: ''
   verdict: pass
   detail: 'ok: check'
   tier: A-mandatory
@@ -2335,10 +2346,11 @@ results:
   source: monikalnbo/awesome-blood (scripts/probe_compat.py)
   probe_runner: monikalnbo/awesome-blood probe.yml
   blood_version: 0.0.26
-  checked_at: '2026-12-29T10:50:45Z'
-  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52504552661
+  checked_at: '2026-12-29T10:53:05Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52504972860
   head_sha: 80f64d084bfc1b5799965f87f84276d333daa478
   has_package_blood: true
+  subdir: ''
   verdict: fail
   detail: 'error: package.lock: `pty` exceeds its package.blood edge: the ref pin (expected refs/tags/v0.0.26
     for toolchain 0.0.26; run blood pkg update)'
@@ -2517,10 +2529,11 @@ results:
   source: monikalnbo/awesome-blood (scripts/probe_compat.py)
   probe_runner: monikalnbo/awesome-blood probe.yml
   blood_version: 0.0.26
-  checked_at: '2026-12-29T10:50:28Z'
-  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52504552661
+  checked_at: '2026-12-29T10:53:05Z'
+  run_url: https://github.com/monikalnbo/awesome-blood/actions/runs/52504972860
   head_sha: 1648c42e174131066a7cc63fb897eccd83eed538
   has_package_blood: true
+  subdir: ''
   verdict: pass
   detail: 'ok: check'
   tier: A-mandatory
