@@ -20,7 +20,7 @@ Usage:
 Env: BLOOD_BIN (default: blood), BLOOD_VERSION (default 0.0.26),
      GITHUB_TOKEN for Tier C API filtering, RUN_URL for provenance.
 """
-import argparse, datetime, json, os, re, subprocess, sys, tempfile, urllib.request
+import argparse, concurrent.futures, datetime, json, os, re, subprocess, sys, tempfile, urllib.request
 from pathlib import Path
 import yaml
 
@@ -99,16 +99,14 @@ def select(index, limit=250):
     # Our probe优先补 Akash 轮换未覆盖的仓库: uncovered first, then stars.
     cands.sort(key=lambda x: (x[0].lower() in covered, -(x[1].get("stars") or 0)))
     use_api = bool(os.environ.get("GITHUB_TOKEN"))
-    checked = 0
+    if use_api:
+        pool = cands[:600]
+        with concurrent.futures.ThreadPoolExecutor(16) as ex:
+            oks = list(ex.map(lambda fe: tier_c_ok(fe[0]), pool))
+        cands = [fe for fe, ok in zip(pool, oks) if ok]
     for f, e in cands:
         if len(picked) >= limit:
             break
-        if use_api:
-            if checked >= 600:
-                break
-            checked += 1
-            if not tier_c_ok(f):
-                continue
         take(f, "C-package-blood-active" if use_api else "C-verified-stars")
     return picked
 
@@ -216,6 +214,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--select", action="store_true")
     ap.add_argument("--shard", help="i/n")
+    ap.add_argument("--selection", help="selection JSON from --select (avoids re-selecting per shard)")
     ap.add_argument("--probe", nargs="+", metavar="OWNER/REPO")
     ap.add_argument("--merge", nargs="+", metavar="SHARD.yaml")
     ap.add_argument("--ingest-akash", nargs="?", const=AKASH_FEED, metavar="URL_OR_PATH")
@@ -240,8 +239,13 @@ def main():
     if a.probe:
         dump([probe(f, blood_bin, version) for f in a.probe], a.out, version)
         return 0
-    picked = select(index, a.limit)
+    if a.selection:
+        picked = json.loads(Path(a.selection).read_text(encoding="utf-8"))
+    else:
+        picked = select(index, a.limit)
     if a.select:
+        if a.out != "compat.yaml":
+            Path(a.out).write_text(json.dumps(picked), encoding="utf-8")
         print(json.dumps(picked, indent=1))
         print(f"# selected {len(picked)}", file=sys.stderr)
         return 0
